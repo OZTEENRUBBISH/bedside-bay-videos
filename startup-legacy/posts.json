@@ -957,7 +957,13 @@
    "avg_watch_s": 4.11,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 310,
+  "likes": 6,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.11,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-23",
@@ -988,7 +994,13 @@
    "avg_watch_s": 1.46,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 93,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 1.46,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-23",
@@ -1025,7 +1037,13 @@
    "avg_watch_s": 3.59,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 197,
+  "likes": 3,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 3.59,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-23",
@@ -1059,7 +1077,13 @@
   },
   "winner": "2026-11-26: 337 views (median 150.5, bar 301)",
   "follow_up_planned": "30 Nov or later (29 Nov already has the Luxury Unlocks follow-up; 26-28 Nov were full)",
-  "followed_up": "6b0919ba049983dcfb901041"
+  "followed_up": "6b0919ba049983dcfb901041",
+  "views": 533,
+  "likes": 6,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.66,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-24",
@@ -1091,7 +1115,13 @@
    "metrics_updated": "2026-11-27T12:02:03.485Z"
   },
   "winner": "2026-11-25: 518 views at 35 h (median 175.5, bar 351)",
-  "followed_up": "2026-11-28 22:00"
+  "followed_up": "2026-11-28 22:00",
+  "views": 584,
+  "likes": 8,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 5.05,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-24",
@@ -1120,7 +1150,13 @@
    "avg_watch_s": 2.67,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 114,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 2.67,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-24",
@@ -1157,7 +1193,13 @@
    "metrics_updated": "2026-11-27T12:02:03.485Z"
   },
   "winner": "2026-11-26: 435 views at 43 h (median 150.5 of 18 posts live >=24 h, bar 301)",
-  "followed_up": "6b07c83d63939e1d0076796d"
+  "followed_up": "6b07c83d63939e1d0076796d",
+  "views": 599,
+  "likes": 8,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.24,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-25",
@@ -1192,7 +1234,13 @@
    "avg_watch_s": 1.95,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 116,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 2.02,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-25",
@@ -1222,7 +1270,14 @@
    "avg_watch_s": 3.99,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 393,
+  "likes": 5,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.16,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)",
+  "winner_pending_follow_up": "Winner 29 Nov (393 views vs 163.5 median); no slot free in the next 3 days (queue at 10). Follow up on the next run (3 Dec, Full Game slot)."
  },
  {
   "date": "2026-11-25",
@@ -1252,7 +1307,14 @@
    "avg_watch_s": 3.69,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 531,
+  "likes": 6,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.39,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)",
+  "followed_up": "6b0bbcabc2c05b6cf4cf76a7"
  },
  {
   "date": "2026-11-26",
@@ -1283,7 +1345,13 @@
    "avg_watch_s": 4.45,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 314,
+  "likes": 3,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.51,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-26",
@@ -1317,7 +1385,13 @@
    "avg_watch_s": 1.97,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 114,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 1.88,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-26",
@@ -1349,7 +1423,13 @@
    "avg_watch_s": 3.43,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 274,
+  "likes": 4,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 3.4,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-27",
@@ -1380,7 +1460,13 @@
    "avg_watch_s": 1.85,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.485Z"
-  }
+  },
+  "views": 82,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 1.79,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-27",
@@ -1411,7 +1497,13 @@
    "avg_watch_s": 3.81,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.484Z"
-  }
+  },
+  "views": 130,
+  "likes": 1,
+  "comments": 0,
+  "shares": 1,
+  "avg_watch_s": 5.29,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-27",
@@ -1447,7 +1539,13 @@
    "avg_watch_s": 1.94,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-27T12:02:03.484Z"
-  }
+  },
+  "views": 118,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 2.14,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-28",
@@ -1483,7 +1581,13 @@
    "avg_watch_s": 0,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-25T05:49:33.019Z"
-  }
+  },
+  "views": 81,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 5.08,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-28",
@@ -1513,7 +1617,13 @@
    "avg_watch_s": 0,
    "checked": "2026-11-28T16:44+11:00",
    "metrics_updated": "2026-11-25T05:49:33.664Z"
-  }
+  },
+  "views": 72,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 2.45,
+  "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)"
  },
  {
   "date": "2026-11-28",
@@ -1751,5 +1861,79 @@
   ],
   "buffer_id": "6b0a6b04eab081a3f529335d",
   "caption": "Coach, wage bill, a star signing and ticket prices: three changes that took my club to the title. What would you change? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #sports #simulationgame"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "style_group": 1,
+  "spec": "specs/2026-12-02-0600-btr-4moves.json",
+  "files": [
+   "posts/2026-12-02/btr-4moves/slide-1.jpg",
+   "posts/2026-12-02/btr-4moves/slide-2.jpg",
+   "posts/2026-12-02/btr-4moves/slide-3.jpg",
+   "posts/2026-12-02/btr-4moves/slide-4.jpg",
+   "posts/2026-12-02/btr-4moves/slide-5.jpg",
+   "posts/2026-12-02/btr-4moves/slide-6.jpg"
+  ],
+  "hook": "4 moves that got me out of one room",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "trading",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b0bbcaa5d4376bde3092b00",
+  "caption": "Four moves from one room to the house on the hill: start small, hire staff, set your prices, put the profit into shares. Free on the App Store: Startup Legacy. #entrepreneur #startup #businesstips #success #simulationgame"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "14:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style_group": 2,
+  "spec": "specs/2026-12-02-1400-club-wages.json",
+  "files": [
+   "posts/2026-12-02/club-wages.mp4"
+  ],
+  "hook": "I blew the budget on wages.",
+  "scenes": [
+   "clubmoney",
+   "stadium",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b0bbcabc2c05b6cf4cf76a7",
+  "follow_up_of": "6b02823dd864a011059d5fbd",
+  "note": "Follow-up of winner 'I spent big on a star player.' (531 views, 3.2x the 163.5 median of posts live 24 h+); same tense style and clubmoney spending-hook opening. Takes The Numbers slot (weakest model on this day, avg ~100 views over 7 days), so the day's photo set moved to 06:00.",
+  "caption": "I put the budget into wages, an elite coach and a star signing, then chased the title with ticket, merch, sponsor and TV money. Would you risk it? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #transfer #simulationgame"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "video",
+  "style_group": 1,
+  "spec": "specs/2026-12-02-2200-lux-firstcar.json",
+  "files": [
+   "posts/2026-12-02/lux-firstcar.mp4"
+  ],
+  "hook": "The day I bought my first supercar.",
+  "scenes": [
+   "cars",
+   "broke",
+   "garage",
+   "watch",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b0bbcab5d4376bde3092b4e",
+  "note": "Concrete-moment story video asked for in the 23 Nov weekly review (Luxury slot).",
+  "caption": "Five years from missing rent to the keys of my first supercar, then a gold watch and a superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #supercar #richlife #entrepreneur #simulationgame"
  }
 ]
