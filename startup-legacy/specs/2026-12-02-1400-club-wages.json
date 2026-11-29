@@ -1,0 +1,14 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {"scene": "clubmoney", "dur": 3.2, "head": ["I blew the budget", "on wages."], "hud": [3, 8600000, 3, 7300000], "voice": "I blew the whole budget on wages."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Week one:", "a 4-0 win."], "args": {"score": [4, 0], "opp": "Esterbrae"}, "hud": [3, 7300000, 3, 7700000], "voice": "Week one. A four nil win."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Week ten:", "still unbeaten."], "args": {"score": [2, 1], "opp": "Glenvarra"}, "hud": [3, 7700000, 3, 8900000], "voice": "Week ten. Still unbeaten."},
+  {"scene": "club", "dur": 3.2, "head": ["Sold-out stands,", "merch flying."], "hud": [3, 8900000, 4, 12100000], "voice": "Sold out stands. Merch flying."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Too much?", "Champions."], "hud": [4, 12100000, 4, 15200000], "voice": "Too much? Champions."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you risk it? Startup Legacy."}
+ ],
+ "caption": "I put the budget into wages, an elite coach and a star signing, then chased the title with ticket, merch, sponsor and TV money. Would you risk it? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #transfer #simulationgame"
+}

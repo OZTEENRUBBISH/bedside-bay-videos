@@ -1,0 +1,14 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "cars", "dur": 3.2, "head": ["The day I bought", "my first supercar."], "hud": [3, 9600000, 3, 9600000], "voice": "The day I bought my first supercar."},
+  {"scene": "broke", "dur": 3.0, "head": ["Five years before:", "I couldn't pay rent."], "hud": [0, 2000, 0, 2000], "tags": [[0.8, "Rent overdue", 300, 1120]], "voice": "Five years before, I couldn't pay rent."},
+  {"scene": "garage", "dur": 2.8, "head": ["One customer", "became thousands."], "hud": [0, 2000, 2, 1400000], "toasts": [[0.7, 2.4, "New customer", "+$75"]], "voice": "One customer became thousands."},
+  {"scene": "watch", "dur": 2.8, "head": ["Next came", "the gold watch."], "hud": [3, 9600000, 4, 17000000], "voice": "Next came the gold watch."},
+  {"scene": "yacht", "dur": 3.0, "head": ["Then a", "superyacht."], "hud": [4, 17000000, 4, 38000000], "voice": "Then, a superyacht."},
+  {"scene": "cta", "dur": 3.4, "voice": "What would you buy first? Startup Legacy."}
+ ],
+ "caption": "Five years from missing rent to the keys of my first supercar, then a gold watch and a superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #supercar #richlife #entrepreneur #simulationgame"
+}

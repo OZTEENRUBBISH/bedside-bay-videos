@@ -1,0 +1,13 @@
+{
+ "model": "Broke to Rich",
+ "format": "photos",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["4 moves that got me", "out of one room"], "hud": [0, 2000, 0, 2000], "tags": [[0.5, "Start: $2,000", 300, 1120]], "photo_t": 1.8},
+  {"scene": "garage", "dur": 3, "head": ["1. Start small,", "in a garage"], "hud": [1, 18000, 1, 18000], "toasts": [[0.6, 3.0, "First customer", "+$59"]], "photo_t": 2.6},
+  {"scene": "office", "dur": 3, "head": ["2. Hire staff,", "set my own prices"], "hud": [2, 860000, 2, 860000], "photo_t": 2.6},
+  {"scene": "trading", "dur": 3, "head": ["3. Put the profit", "into shares"], "hud": [3, 7400000, 3, 7400000], "photo_t": 2.6},
+  {"scene": "mansion", "dur": 3, "head": ["4. Buy the dream", "house last"], "hud": [4, 31000000, 4, 31000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Four moves from one room to the house on the hill: start small, hire staff, set your prices, put the profit into shares. Free on the App Store: Startup Legacy. #entrepreneur #startup #businesstips #success #simulationgame"
+}
