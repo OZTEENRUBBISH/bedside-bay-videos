@@ -1,15 +1,84 @@
 # bedside.bay performance
 
-Last weekly review: **2026-11-23** (Monday, Sydney time). Next review: first run on or after Monday 2026-11-30.
+Last weekly review: **2026-11-30** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-07.
 
 ## Planned extras from this review (read before choosing models for a day)
+
+| Slot (Sydney) | Replaces | Extra to make | Status |
+|---|---|---|---|
+| Fri 4 Dec, 6:00am | Case video | Broke to Rich video in the style of "The view from his window at every rank" (771 views, 32 likes: one place or thing seen at every rank, the rank name as the headline), with a new place or object. 4 Dec then has Broke to Rich at 6am and 10pm: give the 10pm one a different treatment. | To do |
+| Mon 7 Dec, 6:00am | Case video | Full Game video in the style of "The board is full" (561 views) and "Your ER just opened" (478): the whole game shown through one real ER object or place, spoken to "you", numbers on screen. 7 Dec then has Full Game at 6am and 2pm: give the 2pm one a different treatment. | To do |
+
+All other slots follow the normal rotation in CLAUDE.md.
+
+**Photo-set slot test (3–9 Dec).** Every photo set in the review week went out at 10pm, so "photo sets do worse" and "10pm does worse" cannot be told apart. Until the next review, keep one photo set a day but move it off 10pm: on 3 Dec it is the 6am Broke to Rich post (done), and from 4 Dec it is whichever model holds the 2pm slot. 10pm gets a video. The next review should compare photo sets at 6am/2pm with videos at 10pm.
+
+**Case patients.** After the 3 Dec post (Josh Nguyen), only Lucy Grant and Bob Harris in `kit/cases.json` have not had a Case post. Once they are used, reuse the patients posted longest ago (starting with Graham Peters, 13 Nov) with a new hook, or ask Max for more cases from the game's library.
+
+The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is. No posts went out on 28 Nov at 6am or 2pm (no run on 25–27 Nov).
+
+## Review of 23–29 Nov (metrics from Buffer, updated 2026-11-29 18:42 UTC)
+
+18 posts, about 6,320 views in total (the week before: about 4,640 across 21 posts). The two newest posts (29 Nov 2pm and 10pm) had under a day of data and are listed but left out of the averages. The 30 Nov posts had no data yet.
+
+| Rank | Views | Likes | Avg watch | Posted (Sydney) | Model | Format | Hook |
+|---|---|---|---|---|---|---|---|
+| 1 | 771 | 32 | 6.4 s | 24 Nov 6am | Broke to Rich | video | The view from his window at every rank. |
+| 2 | 602 | 12 | 4.7 s | 24 Nov 2pm | Case | video | Dr Smith, come in. (Ben Taylor) |
+| 3 | 592 | 3 | 10.7 s | 26 Nov 10pm | Case | photos | Note from triage. (Nina Kaur) |
+| 4 | 565 | 8 | 6.1 s | 27 Nov 6am | Broke to Rich | video | Every doctor starts as a common card. |
+| 5 | 561 | 3 | 5.1 s | 23 Nov 6am | Full Game | video | The board is full. |
+| 6 | 478 | 9 | 5.3 s | 26 Nov 6am | Full Game | video | Your ER just opened. |
+| 7 | 443 | 6 | 6.6 s | 26 Nov 2pm | Broke to Rich | video | Dr John Smith's coffee at every rank. |
+| 8 | 434 | 12 | 4.7 s | 29 Nov 6am | Broke to Rich | video | Dr John Smith's phone at every rank. |
+| 9 | 289 | 2 | 3.9 s | 27 Nov 2pm | Case | video | Zoe searched the symptoms first. (Zoe Martin) |
+| 10 | 270 | 3 | 4.3 s | 25 Nov 6am | Case | video | Case file: unsolved. (Nina Castillo) |
+| 11 | 267 | 2 | 6.4 s | 28 Nov 10pm | Broke to Rich | photos | What's in his fridge? Dr John Smith. Every rank. |
+| 12 | 206 | 4 | 7.0 s | 29 Nov 2pm | Broke to Rich | video | Same 24 hours. Intern vs ED Director. About 16 h of data |
+| 13 | 179 | 2 | 4.5 s | 25 Nov 10pm | Broke to Rich | photos | Rating every bed Dr John Smith has slept in. |
+| 14 | 156 | 0 | 4.0 s | 27 Nov 10pm | Case | photos | What's wrong with Mark? (Mark Ellis) |
+| 15 | 150 | 0 | 3.4 s | 23 Nov 2pm | Broke to Rich | video | Going up. |
+| 16 | 150 | 1 | 3.9 s | 24 Nov 10pm | Full Game | photos | Pop quiz: ER orientation. |
+| 17 | 135 | 1 | 2.2 s | 23 Nov 10pm | Case | photos | Now serving: number 47. (Rita Alvarez) |
+| 18 | 74 | 0 | 2.6 s | 29 Nov 10pm | Case | photos | 3 clues. 1 patient. (Joan Harper). About 8 h of data |
+
+Late numbers for the week before: "Triage 1. Drop everything." (Victor Petrov, 22 Nov 6am) grew from 168 to 665 views after that review, which makes it that week's second-best post.
+
+### By model (16 posts with about a day of data or more)
+
+| Model | Posts | Mean views | Median | Notes |
+|---|---|---|---|---|
+| Broke to Rich | 7 | 401 | 434 | The best post again (window, 771, and the most likes of any post so far at 32). Four of its five videos are above 430; "Going up" (elevator, 150) is the miss. |
+| Full Game | 3 | 396 | 478 | Only three posts (one errored in Buffer, two slots went to extras). Both setting-led videos did well (561, 478); the quiz photo set did not (150). |
+| Case | 6 | 341 | 280 | Two of the top three posts (radio call 602, sticky-note photo set 592) but four posts under 300. |
+
+### By format and slot (same 16 posts)
+
+| Group | Posts | Mean views | Median |
+|---|---|---|---|
+| Videos | 10 | 456 | 460 |
+| Photo sets | 6 | 246 | 168 |
+| 6am | 6 | 513 | 520 |
+| 2pm | 4 | 371 | 366 |
+| 10pm | 6 | 246 | 168 |
+
+### What this says, and how sure it is
+
+- Views per post rose from about 220 to about 350, and eight posts passed 430 (three did the week before). The sample is still 16 posts, so these are leads, not rules.
+- The biggest gap this week is not between models (341 to 401) but between 6am videos (mean 513) and 10pm photo sets (mean 246). All six photo sets were at 10pm, so this review cannot say whether the format or the slot is the cause. The photo-set slot test above is meant to answer that.
+- Broke to Rich "one thing at every rank" keeps working as a video: window 771, coffee 443, phone 434, after "eats" at 773 the week before. As photo sets the same idea gets 180 to 270.
+- Full Game recovered once it stopped being a list of numbers on a plain background: a real place with the numbers in it (whiteboard, neon signs) did two to five times the document-style photo sets.
+- Case: the two winners both open on something happening to the viewer (a radio call for Dr Smith, a note from triage) with the patient's quote right behind it. Quote-first on its own was not enough ("What's wrong with Mark?" 156, "Zoe searched the symptoms" 289).
+- Weakest model: Case, narrowly and for the first time (mean 341, median 280). It gives up two 6am slots to the extras above. This is a close call: if the three models stay this close next week, skip the swap rather than rotate it for its own sake.
+- The extras from the 23 Nov review: the phone video reached 434 in a day; the split screen "Same 24 hours" had 206 after 16 hours; the Mark Ellis photo set got 156.
+
+### Extras planned at the 23 Nov review (all done)
 
 | Slot (Sydney) | Replaces | Extra to make | Status |
 |---|---|---|---|
 | Fri 27 Nov, 10:00pm | Full Game photos | Case photo set in the style of "Would you catch this?" (612 views: the patient's quote in a speech bubble on slide 1, then the chart with the diagnosis row locked), with a patient not used before. It is that day's photo set. 27 Nov then has Case at 2pm and 10pm: different patients and treatments. | Done 24 Nov: "What's wrong with Mark?" (Mark Ellis), `kit/variants/case_photos_06_whats_wrong.py` |
 | Sun 29 Nov, 6:00am | Full Game video | Broke to Rich video in the style of "What Dr John Smith eats at every rank" (773 views: one everyday thing upgrading rank by rank, rank name as the headline), with a new object. 29 Nov then has Broke to Rich at 6am and 2pm: give the 2pm one a different treatment, such as a split-screen comparison like "Mattress or mansion?" (612 views). | Done 28 Nov: "Dr John Smith's phone at every rank", `kit/variants/b2r_18_phone.py`; the 2pm post is the split screen "Same 24 hours. Intern vs ED Director." |
 
-All other slots follow the normal rotation in CLAUDE.md. Note: no run happened on 25–27 Nov, so the 28 Nov 6am and 2pm slots went unfilled; the 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is in Buffer with status error and was left as it is. The run on 28 Nov filled 28 Nov 10pm to 1 Dec 10pm (10 posts, the queue limit). The posts already queued for 24 and 25 Nov were left as they are.
 
 ## Review of 16–22 Nov (metrics from Buffer, updated 2026-11-22 16:02 UTC)
 
