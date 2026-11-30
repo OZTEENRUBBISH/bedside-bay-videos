@@ -1,0 +1,13 @@
+{
+ "model": "Club Owner",
+ "format": "photos",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["Club owner checklist", "before match day:"], "args": {"score": [0, 0], "opp": "Brammerholt"}, "photo_t": 2.0},
+  {"scene": "clubmoney", "dur": 3.0, "head": ["1. Set the", "ticket price"], "photo_t": 2.6},
+  {"scene": "club", "dur": 3.0, "head": ["2. Check the", "league table"], "photo_t": 2.8},
+  {"scene": "stadium", "dur": 3.0, "head": ["3. Watch the star", "signing score"], "args": {"score": [2, 0], "opp": "Brammerholt"}, "photo_t": 2.4},
+  {"scene": "trophy", "dur": 3.0, "head": ["4. Chase", "the title"], "hud": [4, 12600000, 4, 12600000], "photo_t": 2.0},
+  {"scene": "cta", "dur": 3.4, "photo_t": 2.5}
+ ],
+ "caption": "Ticket prices, the league table, a star signing and a title chase: my match-day checklist as a club owner. What's on yours? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #matchday #simulationgame"
+}

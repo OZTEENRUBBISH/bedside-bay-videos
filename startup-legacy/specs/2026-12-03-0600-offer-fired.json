@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["Fired on Monday.", "$2,000 left."], "hud": [0, 2000, 0, 2000], "voice": "Fired on Monday. Two thousand left."},
+  {"scene": "offer", "dur": 3.0, "head": ["Wednesday:", "an offer came in."], "args": {"title": "Sales Associate", "pay": "$4,300 / month", "who": "Requires: a phone", "tag_": "NEW OFFER"}, "voice": "Wednesday, an offer came in."},
+  {"scene": "office", "dur": 3.0, "head": ["I took it. Then", "I ran the floor."], "hud": [1, 18000, 2, 160000], "voice": "I took it. Then I ran the floor."},
+  {"scene": "offer", "dur": 3.2, "head": ["Year three:", "a headhunter called."], "args": {"title": "Chief Executive Officer", "pay": "$58,000 / month", "who": "Requires: jet charter", "tag_": "HEADHUNTER"}, "voice": "Year three, a headhunter called."},
+  {"scene": "jet", "dur": 3.2, "head": ["The role needed", "a jet. So I got one."], "hud": [3, 4800000, 3, 9600000], "voice": "The role needed a jet. So I got one."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Fired on Monday, a new offer by Wednesday, and three years later a headhunter with a CEO role that needed a jet. Free on the App Store: Startup Legacy. #career #jobs #ceo #comeback #simulationgame"
+}

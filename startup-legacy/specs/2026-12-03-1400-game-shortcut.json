@@ -1,0 +1,15 @@
+{
+ "model": "Full Game",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "office", "dur": 3.0, "head": ["Take the shortcut", "or do it right?"], "hud": [1, 60000, 2, 420000], "toasts": [[0.8, 2.4, "Ethics check", "Choose wisely"]], "voice": "Take the shortcut, or do it right?"},
+  {"scene": "garage", "dur": 3.0, "head": ["29 industries.", "Pick yours."], "voice": "Twenty nine industries. Pick yours."},
+  {"scene": "trading", "dur": 3.2, "head": ["Every headline", "moves your shares."], "hud": [2, 420000, 3, 2600000], "voice": "Every headline moves your shares."},
+  {"scene": "jet", "dur": 3.0, "head": ["A private jet", "is in the shop."], "hud": [3, 2600000, 3, 9800000], "voice": "A private jet is in the shop."},
+  {"scene": "mansion", "dur": 3.2, "head": ["Four difficulty", "levels to beat."], "hud": [3, 9800000, 4, 36000000], "voice": "Four difficulty levels to beat."},
+  {"scene": "cta", "dur": 3.4, "voice": "Shortcut, or the right way? Startup Legacy."}
+ ],
+ "caption": "Shortcut or do it right? Moral choices, 29 industries, a share market that reacts to the news and a private jet in the shop. Four difficulty levels. Free on the App Store: Startup Legacy. #entrepreneur #businessgame #startup #moralchoices #simulationgame",
+ "follow_up_of": "6b02823c0247969092288a57"
+}
