@@ -1277,7 +1277,8 @@
   "shares": 0,
   "avg_watch_s": 4.16,
   "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)",
-  "winner_pending_follow_up": "Winner 29 Nov (393 views vs 163.5 median); no slot free in the next 3 days (queue at 10). Follow up on the next run (3 Dec, Full Game slot)."
+  "winner_pending_follow_up": "Winner 29 Nov (393 views vs 163.5 median); no slot free in the next 3 days (queue at 10). Follow up on the next run (3 Dec, Full Game slot).",
+  "followed_up": "6b0d0e5929c771e7200fcfe1"
  },
  {
   "date": "2026-11-25",
@@ -1989,5 +1990,71 @@
   "buffer_id": "6b0bbcab5d4376bde3092b4e",
   "note": "Concrete-moment story video asked for in the 23 Nov weekly review (Luxury slot).",
   "caption": "Five years from missing rent to the keys of my first supercar, then a gold watch and a superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #supercar #richlife #entrepreneur #simulationgame"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "video",
+  "spec": "specs/2026-12-03-0600-offer-fired.json",
+  "files": [
+   "posts/2026-12-03/offer-fired.mp4"
+  ],
+  "hook": "Fired on Monday. $2,000 left.",
+  "buffer_id": "6b0d0e58f861a56d875e3385",
+  "scenes": [
+   "broke",
+   "offer",
+   "office",
+   "offer",
+   "jet",
+   "cta"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "video",
+  "spec": "specs/2026-12-03-1400-game-shortcut.json",
+  "files": [
+   "posts/2026-12-03/game-shortcut.mp4"
+  ],
+  "hook": "Take the shortcut or do it right?",
+  "buffer_id": "6b0d0e5929c771e7200fcfe1",
+  "follow_up_of": "6b02823c0247969092288a57",
+  "scenes": [
+   "office",
+   "garage",
+   "trading",
+   "jet",
+   "mansion",
+   "cta"
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "photos",
+  "spec": "specs/2026-12-03-2200-club-checklist.json",
+  "files": [
+   "posts/2026-12-03/club-checklist/slide-1.jpg",
+   "posts/2026-12-03/club-checklist/slide-2.jpg",
+   "posts/2026-12-03/club-checklist/slide-3.jpg",
+   "posts/2026-12-03/club-checklist/slide-4.jpg",
+   "posts/2026-12-03/club-checklist/slide-5.jpg",
+   "posts/2026-12-03/club-checklist/slide-6.jpg"
+  ],
+  "hook": "Club owner checklist before match day:",
+  "buffer_id": "6b0d0e59fdca5b4894390b67",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "club",
+   "stadium",
+   "trophy",
+   "cta"
+  ]
  }
 ]

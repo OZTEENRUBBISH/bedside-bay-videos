@@ -70,3 +70,40 @@ Takeaways: views flattened into a 90–195 band; no post broke out. Story videos
 Weekly-review extras for the next 7 days:
 - 26 Nov 22:00 (Luxury slot): Full Game "Breaking news. Every stock is green." (6b03d3c4d5eabfb8cc0b6e6d), modelled on the #1 post (tense style, trading-screen opening, news hook).
 - One more in a later Luxury Unlocks slot (28 Nov onwards): a concrete-moment story video in the style of "I own this club. We're losing." or "A rich week". Next review: first run on or after Mon 30 Nov.
+
+## Review 2026-11-30 (Mon; weekly review)
+Sent posts 23 Nov 22:00 – 30 Nov 14:00, views as Buffer reported them at 16:44 Sydney, 30 Nov (metrics refreshed 29 Nov 19:38 UTC). Median of the 18 posts live 24 h or more = 153 views, so the winner bar is 306.
+
+| Rank | Posted (Sydney) | Model | Format | Style | Hook | Views | Likes | Avg watch |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 24 Nov 22:00 | Luxury Unlocks | photos | 1 | Things I never thought I'd own | 633 | 8 | 4.3 s |
+| 2 | 24 Nov 06:00 | Broke to Rich | video | 1 | Everyone said: get a real job. | 585 | 8 | 5.0 s |
+| 3 | 25 Nov 22:00 | Club Owner | video | 2 | I spent big on a star player. | 572 | 6 | 4.6 s |
+| 4 | 23 Nov 22:00 | Club Owner | video | 2 | Year one: bottom of the league. | 533 | 6 | 4.7 s |
+| 5 | 28 Nov 22:00 | Broke to Rich | video | 1 | My boss said: you'll never be rich. | 506 | 13 | 4.8 s |
+| 6 | 25 Nov 14:00 | Full Game | video | 1 | Cut corners or play fair? | 497 | 7 | 4.3 s |
+| 7 | 26 Nov 06:00 | Broke to Rich | video | 1 | Day job by day. Startup by night. | 314 | 3 | 4.5 s |
+| 8 | 26 Nov 22:00 | Full Game | video | 1 | Breaking news. Every stock is green. | 292 | 4 | 3.7 s |
+| 9 | 27 Nov 14:00 | Full Game | video | 1 | Broke to rich in 4 steps. | 166 | 3 | 5.2 s |
+| 10 | 27 Nov 22:00 | Club Owner | photos | 2 | My club's season in 5 slides | 140 | 0 | 2.3 s |
+| 11 | 29 Nov 06:00 | Luxury Unlocks | photos | 1 | Things I swore I'd never afford | 126 | 0 | 4.2 s |
+| 12 | 28 Nov 06:00 | Broke to Rich | photos | 1 | My bank balance, year by year | 121 | 0 | 6.1 s |
+| 13 | 25 Nov 06:00 | Job Offer | photos | 2 | My pay, offer by offer. | 116 | 0 | 2.0 s |
+| 14 | 26 Nov 14:00 | The Numbers | photos | 2 | 3 numbers decide my monthly profit | 115 | 1 | 1.9 s |
+| 15 | 24 Nov 14:00 | The Numbers | video | 2 | I started with $500 of ads. | 114 | 1 | 2.7 s |
+| 16 | 29 Nov 14:00 | Full Game | video | 1 | Pick your difficulty. Four levels. | 110 | 1 | 4.3 s |
+| 17 | 28 Nov 14:00 | The Numbers | video | 2 | I tested every price from $19 to $99. | 96 | 0 | 2.4 s |
+| 18 | 27 Nov 06:00 | Job Offer | video | 2 | Two offers. Same morning. | 85 | 0 | 1.8 s |
+| – | 29 Nov 22:00 | Club Owner | video | 2 | Where my club's money comes from. | 81 (live < 24 h) | 0 | 1.8 s |
+| – | 30 Nov 06:00 / 14:00 | Broke to Rich / Club Owner | video | | (no metrics yet) | 0 | 0 | |
+
+Average views by model (posts live ≥ 24 h): Broke to Rich 381, Luxury Unlocks 380, Club Owner 415 (videos 553, photos 140), Full Game 266, The Numbers 108, Job Offer 101 (weakest).
+
+Takeaways: a clear step up from last week (median 153 vs 128.5; six posts above 490). Story videos that open on a concrete moment or a doubter's line ("Everyone said: get a real job", "My boss said…", "Year one: bottom of the league", "I spent big on a star player", "Cut corners or play fair?") lead, all with 4.3–5 s average watch. Photo sets and the dashboard-led style-2 models (The Numbers, Job Offer) sit near 100 views and lose viewers within ~2 s.
+
+Winners (≥ 306 views, live ≥ 24 h):
+- Luxury "Things I never thought I'd own", BTR "Everyone said: get a real job", Club "I spent big on a star player", Club "Year one: bottom of the league": already followed up (29 Nov 06:00, 28 Nov 22:00, 2 Dec 14:00, 30 Nov 14:00).
+- Full Game "Cut corners or play fair?" (6b02823c0247969092288a57): followed up by "Take the shortcut or do it right?" (3 Dec 14:00, 6b0d0e5929c771e7200fcfe1).
+- BTR "My boss said: you'll never be rich." (6b0676ee22dfb7833a836e0c) and BTR "Day job by day. Startup by night." (6b03d3c2d864a0110524a9c2): not yet followed up. 1–3 Dec already carry a follow-up each, so these go to 4 Dec and 5 Dec, in Job Offer / The Numbers slots.
+
+Weekly-review extras for the next 7 days: the two BTR follow-ups above (in the weakest models' slots). Job Offer's 3 Dec post tries a concrete-moment story opening ("Fired on Monday.") instead of a phone dashboard to test whether the hook, not the model, is the problem. Next review: first run on or after Mon 7 Dec.
