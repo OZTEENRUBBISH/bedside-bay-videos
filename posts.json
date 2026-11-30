@@ -1045,5 +1045,47 @@
   "case_id": "mark-duval",
   "script": "kit/variants/case_photos_08_triage_guess.py",
   "buffer_id": "6b0ba9ac5d4376bde302e120"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-1.jpg",
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-2.jpg",
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-3.jpg",
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-4.jpg",
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-5.jpg",
+   "posts/2026-12-03/broke-to-rich-23-front-door-at-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's front door. Every rank. (one front door per rank with him standing beside it: apartment 4B with a RENT DUE notice and three locks, a shared apartment with four names on the buzzer, his own blue door with SMITH on the mailbox, a green door with a brass knocker, the mansion's black and gold double doors; photo set moved to 6am for the photo-slot test)",
+  "script": "kit/variants/b2r_23_door_photos.py",
+  "buffer_id": "6b0cfbeaccd88670285d8397"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-03/case-josh-nguyen-call-button.mp4"
+  ],
+  "hook": "Bay 6 just pressed the call button. (quote first: the patient's words in a speech bubble from the first frame under a bedside call button being pressed and a flashing BAY 6 call light; then his portrait with the quote read word by word, the four moves as four big buttons on a bedside panel: Which one first?)",
+  "case_id": "josh-nguyen",
+  "script": "kit/variants/case_12_call_button.py",
+  "buffer_id": "6b0cfbea3e3c740122171e64"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-03/full-game-16-your-locker-is-ready.mp4"
+  ],
+  "hook": "Your locker is ready. Day 1, Dr John Smith. (the game found inside a new doctor's staff locker: the door with his INTERN name plate swings open, today's list of 163 patients with every diagnosis blank, the 4 moves as tags on the rail, the name plate reprinted through 5 ranks, the 4 modes as stickers with Career marked START HERE)",
+  "script": "kit/variants/fullgame_16_locker.py",
+  "buffer_id": "6b0cfbebf3fb620256994258"
  }
 ]
