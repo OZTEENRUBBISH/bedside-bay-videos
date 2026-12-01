@@ -1087,5 +1087,46 @@
   "hook": "Your locker is ready. Day 1, Dr John Smith. (the game found inside a new doctor's staff locker: the door with his INTERN name plate swings open, today's list of 163 patients with every diagnosis blank, the 4 moves as tags on the rail, the name plate reprinted through 5 ranks, the 4 modes as stickers with Career marked START HERE)",
   "script": "kit/variants/fullgame_16_locker.py",
   "buffer_id": "6b0cfbebf3fb620256994258"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-04/broke-to-rich-24-desk-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's desk at every rank. (planned extra from the 30 Nov review, in the style of the window video, replacing the Case slot: one place per rank with the rank name as the headline: a cardboard box with a borrowed textbook, a shared desk buried in sticky notes and cold coffee, his own desk and mug, dark wood with a brass lamp and a diploma, a marble desk with a gold ED DIRECTOR name plate in front of the skyline; music bright)",
+  "script": "kit/variants/b2r_24_desk.py",
+  "buffer_id": "6b0e4c72cf30ce2bf03cd694"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-04/full-game-17-er-map-1.jpg",
+   "posts/2026-12-04/full-game-17-er-map-2.jpg",
+   "posts/2026-12-04/full-game-17-er-map-3.jpg",
+   "posts/2026-12-04/full-game-17-er-map-4.jpg",
+   "posts/2026-12-04/full-game-17-er-map-5.jpg",
+   "posts/2026-12-04/full-game-17-er-map-6.jpg"
+  ],
+  "hook": "Day 1 in the ER. Here's the map. (the game as a hospital wayfinding map with a red YOU ARE HERE pin: four colour-coded rooms seen from above, Room A waiting room 163 patients, Room B treatment bays 4 moves, Room C staff stairs 5 ranks, Room D the doors 4 ways to play with Career marked START HERE; a mini-map moves the pin as you swipe; photo set at 2pm for the photo-slot test)",
+  "script": "kit/variants/fullgame_17_map_photos.py",
+  "buffer_id": "6b0e4c7210c83b182a8e434f"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-04/broke-to-rich-25-intern-in-the-mirror.mp4"
+  ],
+  "hook": "The broke Intern looks in the mirror. (the real Dr John Smith stays in his bare Day 1 room while the standing mirror shows who he becomes: a shine sweeps the glass on every cut and the reflection is promoted, Resident 1 promotion away, Registrar 2, Consultant 3, ED Director 4, then Same doctor.; music upbeat)",
+  "script": "kit/variants/b2r_25_mirror.py",
+  "buffer_id": "6b0e4c7348bc0a8b6edc9c0e"
  }
 ]

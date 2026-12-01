@@ -6,7 +6,7 @@ Last weekly review: **2026-11-30** (Monday, Sydney time). Next review: first run
 
 | Slot (Sydney) | Replaces | Extra to make | Status |
 |---|---|---|---|
-| Fri 4 Dec, 6:00am | Case video | Broke to Rich video in the style of "The view from his window at every rank" (771 views, 32 likes: one place or thing seen at every rank, the rank name as the headline), with a new place or object. 4 Dec then has Broke to Rich at 6am and 10pm: give the 10pm one a different treatment. | To do |
+| Fri 4 Dec, 6:00am | Case video | Broke to Rich video in the style of "The view from his window at every rank" (771 views, 32 likes: one place or thing seen at every rank, the rank name as the headline), with a new place or object. 4 Dec then has Broke to Rich at 6am and 10pm: give the 10pm one a different treatment. | Done 1 Dec: "Dr John Smith's desk at every rank" queued for 6am; the 10pm post is the mirror video (a different treatment) |
 | Mon 7 Dec, 6:00am | Case video | Full Game video in the style of "The board is full" (561 views) and "Your ER just opened" (478): the whole game shown through one real ER object or place, spoken to "you", numbers on screen. 7 Dec then has Full Game at 6am and 2pm: give the 2pm one a different treatment. | To do |
 
 All other slots follow the normal rotation in CLAUDE.md.
