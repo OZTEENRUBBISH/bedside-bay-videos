@@ -107,3 +107,7 @@ Winners (≥ 306 views, live ≥ 24 h):
 - BTR "My boss said: you'll never be rich." (6b0676ee22dfb7833a836e0c) and BTR "Day job by day. Startup by night." (6b03d3c2d864a0110524a9c2): not yet followed up. 1–3 Dec already carry a follow-up each, so these go to 4 Dec and 5 Dec, in Job Offer / The Numbers slots.
 
 Weekly-review extras for the next 7 days: the two BTR follow-ups above (in the weakest models' slots). Job Offer's 3 Dec post tries a concrete-moment story opening ("Fired on Monday.") instead of a phone dashboard to test whether the hook, not the model, is the problem. Next review: first run on or after Mon 7 Dec.
+
+### Daily check 2026-12-01 (16:44 Sydney)
+Sent posts 24 Nov 22:00 – 1 Dec 14:00 (Buffer metrics refreshed 30 Nov 09:05 UTC). Median of the 18 posts live 24 h or more = 159.5 views, bar 319.
+Winners not yet followed up: BTR "My boss said: you'll never be rich." (513) → followed up by "My landlord said: pay up or get out." (4 Dec 06:00, 6b0e60260da1630b29c97486). Still waiting for a follow-up slot (one per day): BTR "Day job by day. Startup by night." (324), Full Game "Breaking news. Every stock is green." (321), BTR "Age 20: one room, no money." (320). Suggested order: 5 Dec, 6 Dec, 7 Dec.

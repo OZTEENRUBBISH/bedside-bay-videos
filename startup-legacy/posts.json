@@ -1661,7 +1661,7 @@
    "metrics_updated": "2026-11-30T09:05:04.588Z"
   },
   "views": 513,
-  "followed_up": "2026-12-04 06:00 btr-landlord",
+  "followed_up": "6b0e60260da1630b29c97486",
   "winner": "2026-12-01: 513 views at 67 h (median 159.5 of 18 posts live >=24 h, bar 319)"
  },
  {
@@ -2097,5 +2097,77 @@
    "trophy",
    "cta"
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style_group": 1,
+  "spec": "specs/2026-12-04-0600-btr-landlord.json",
+  "files": [
+   "posts/2026-12-04/btr-landlord.mp4"
+  ],
+  "hook": "My landlord said: pay up or get out.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "mansion",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b0e60260da1630b29c97486",
+  "caption": "My landlord said pay up or get out, so I started selling from a garage. Years later I own the house. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #success #simulationgame",
+  "follow_up_of": "6b0676ee22dfb7833a836e0c"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "14:00",
+  "model": "The Numbers",
+  "format": "video",
+  "style_group": 2,
+  "spec": "specs/2026-12-04-1400-num-lostmonth.json",
+  "files": [
+   "posts/2026-12-04/num-lostmonth.mp4"
+  ],
+  "hook": "Month 1: I lost $4,200.",
+  "scenes": [
+   "pnl",
+   "marketing",
+   "pricing",
+   "unit",
+   "pnl",
+   "cta"
+  ],
+  "buffer_id": "6b0e603010c83b182a965976",
+  "caption": "Month one was a $4,200 loss. Tracking every ad dollar, a price test and the cost per customer turned it around. Could you? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #finance #simulationgame"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "photos",
+  "style_group": 1,
+  "spec": "specs/2026-12-04-2200-lux-year10.json",
+  "files": [
+   "posts/2026-12-04/lux-year10/slide-1.jpg",
+   "posts/2026-12-04/lux-year10/slide-2.jpg",
+   "posts/2026-12-04/lux-year10/slide-3.jpg",
+   "posts/2026-12-04/lux-year10/slide-4.jpg",
+   "posts/2026-12-04/lux-year10/slide-5.jpg",
+   "posts/2026-12-04/lux-year10/slide-6.jpg"
+  ],
+  "hook": "Year 1: this room. Year 10? Swipe.",
+  "scenes": [
+   "broke",
+   "jet",
+   "mansion",
+   "cars",
+   "wedding",
+   "cta"
+  ],
+  "buffer_id": "6b0e6031cf30ce2bf044a07e",
+  "caption": "Year one was a broke room. Year ten: a private jet, a house on the hill and a garage of supercars. Which would you want first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #motivation #simulationgame"
  }
 ]
