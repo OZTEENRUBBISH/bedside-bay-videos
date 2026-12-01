@@ -1,0 +1,14 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "pnl", "dur": 3.2, "head": ["Month 1:", "I lost $4,200."], "args": {"rows": [["Revenue", 18400], ["Cost of goods", -5200], ["Wages + super", -9100], ["Rent", -3800], ["Marketing", -4500]]}, "hud": [1, 2000, 1, 2000], "voice": "Month one. I lost forty two hundred dollars."},
+  {"scene": "marketing", "dur": 2.8, "head": ["So I tracked what", "every ad brought in."], "hud": [1, 2000, 1, 60000], "voice": "So I tracked what every ad brought in."},
+  {"scene": "pricing", "dur": 2.8, "head": ["Then I tested", "a higher price."], "hud": [1, 60000, 2, 240000], "voice": "Then I tested a higher price."},
+  {"scene": "unit", "dur": 3.4, "head": ["$52 per customer.", "$468 back."], "args": {"cac": "$52", "ltv": "$468", "payback": "3.1 months", "ratio": "9x", "foot": "Every $1 of ads brings back $9"}, "hud": [2, 240000, 2, 610000], "voice": "Fifty two dollars per customer. Four sixty eight back."},
+  {"scene": "pnl", "dur": 3.2, "head": ["Month 12:", "$31,300 profit."], "args": {"rows": [["Revenue", 104000], ["Cost of goods", -20800], ["Wages + super", -27400], ["Rent", -6200], ["Marketing", -9000], ["Tax", -9300]]}, "hud": [2, 610000, 3, 1500000], "voice": "Month twelve. Thirty one thousand profit."},
+  {"scene": "cta", "dur": 3.4, "voice": "Could you turn it around? Startup Legacy."}
+ ],
+ "caption": "Month one was a $4,200 loss. Tracking every ad dollar, a price test and the cost per customer turned it around. Could you? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #finance #simulationgame"
+}

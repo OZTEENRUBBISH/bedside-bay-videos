@@ -98,7 +98,11 @@ def pnl(c, t, rows=None, profit=None):
     k = pop(clamp((t - 1.8) / .45))
     if k > 0:
         c.save(); c.translate(540, 1130); c.scale(k, k)
-        rr(c, -440, -50, 880, 100, 50, P(GREEN)); text(c, 'Profit', -400, 18, 44, '#ffffff', 900); num(c, '+' + money(profit), 400, 20, 52, '#ffffff', 'r'); c.restore()
+        if profit >= 0:
+            rr(c, -440, -50, 880, 100, 50, P(GREEN)); text(c, 'Profit', -400, 18, 44, '#ffffff', 900); num(c, '+' + money(profit), 400, 20, 52, '#ffffff', 'r')
+        else:
+            rr(c, -440, -50, 880, 100, 50, P(RED)); text(c, 'Loss', -400, 18, 44, '#ffffff', 900); num(c, '-' + money(-profit), 400, 20, 52, '#ffffff', 'r')
+        c.restore()
 
 
 # ---------------------------------------------------------------- price vs demand
