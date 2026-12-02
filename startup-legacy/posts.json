@@ -2200,5 +2200,75 @@
   ],
   "buffer_id": "6b0e6031cf30ce2bf044a07e",
   "caption": "Year one was a broke room. Year ten: a private jet, a house on the hill and a garage of supercars. Which would you want first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #motivation #simulationgame"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style_group": 1,
+  "spec": "specs/2026-12-05-0600-btr-age19.json",
+  "files": [
+   "posts/2026-12-05/btr-age19.mp4"
+  ],
+  "hook": "Age 19: a mattress, no plan.",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "cars",
+   "jet",
+   "cta"
+  ],
+  "buffer_id": "6b0fb112c64318af52708cc7",
+  "follow_up_of": "6b0919b9658222306ce6e36d",
+  "note": "Follow-up of winner 'Age 20: one room, no money.' (460 views, 2.6x the 177.5 median of posts live 24 h+); same upbeat age-timeline hook and broke-room opening. Takes the Job Offer slot (weakest model, 85 views on its only post this week)."
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "style_group": 1,
+  "spec": "specs/2026-12-05-1400-game-didntexpect.json",
+  "files": [
+   "posts/2026-12-05/game-didntexpect/slide-1.jpg",
+   "posts/2026-12-05/game-didntexpect/slide-2.jpg",
+   "posts/2026-12-05/game-didntexpect/slide-3.jpg",
+   "posts/2026-12-05/game-didntexpect/slide-4.jpg",
+   "posts/2026-12-05/game-didntexpect/slide-5.jpg",
+   "posts/2026-12-05/game-didntexpect/slide-6.jpg"
+  ],
+  "hook": "I didn't expect a business game to...",
+  "scenes": [
+   "garage",
+   "trading",
+   "office",
+   "stadium",
+   "jet",
+   "cta"
+  ],
+  "buffer_id": "6b0fb1134d8d8b8a736a2c3a"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style_group": 2,
+  "spec": "specs/2026-12-05-2200-club-derby.json",
+  "files": [
+   "posts/2026-12-05/club-derby.mp4"
+  ],
+  "hook": "Derby night. 0-1 at half time.",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b0fb1134d8d8b8a736a2c6c"
  }
 ]
