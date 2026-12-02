@@ -1,0 +1,13 @@
+{
+ "model": "Full Game",
+ "format": "photos",
+ "scenes": [
+  {"scene": "garage", "dur": 3.0, "head": ["I didn't expect a", "business game to..."], "hud": [1, 30000, 1, 30000], "photo_t": 2.4},
+  {"scene": "trading", "dur": 3.0, "head": ["...have a share market", "that reacts to news"], "hud": [3, 4200000, 3, 4200000], "photo_t": 2.6},
+  {"scene": "office", "dur": 3.0, "head": ["...let me hire staff", "and set every price"], "hud": [2, 900000, 2, 900000], "photo_t": 2.6},
+  {"scene": "stadium", "dur": 3.0, "head": ["...let me buy", "a sports club"], "args": {"score": [2, 0], "opp": "Sandrevale"}, "photo_t": 2.4},
+  {"scene": "jet", "dur": 3.0, "head": ["...sell me a", "private jet"], "hud": [4, 27000000, 4, 27000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3.4, "photo_t": 2.5}
+ ],
+ "caption": "A share market that reacts to news, staff to hire, every price to set, a sports club to buy and a private jet in the shop. Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #startup #simulationgame"
+}

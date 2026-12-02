@@ -1,0 +1,15 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b0919b9658222306ce6e36d",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["Age 19:", "a mattress, no plan."], "hud": [0, 2000, 0, 2000], "voice": "Age nineteen. A mattress, no plan."},
+  {"scene": "garage", "dur": 2.8, "head": ["Age 21:", "my first business."], "hud": [0, 2000, 1, 24000], "toasts": [[0.7, 2.3, "First sale", "+$85"]], "voice": "Age twenty one. My first business."},
+  {"scene": "office", "dur": 2.9, "head": ["Age 24:", "my first ten staff."], "hud": [1, 24000, 2, 1300000], "voice": "Age twenty four. My first ten staff."},
+  {"scene": "cars", "dur": 2.9, "head": ["Age 28:", "a garage of supercars."], "hud": [2, 1300000, 3, 9800000], "voice": "Age twenty eight. A garage of supercars."},
+  {"scene": "jet", "dur": 3.0, "head": ["Age 32:", "my own private jet."], "hud": [3, 9800000, 4, 36000000], "voice": "Age thirty two. My own private jet."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Age 19 on a mattress with no plan. Age 32 boarding my own private jet. What age would you make it? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

@@ -1,0 +1,14 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["Derby night.", "0-1 at half time."], "args": {"score": [0, 1], "opp": "Corvenhall"}, "hud": [3, 6400000, 3, 6400000], "voice": "Derby night. Down at half time."},
+  {"scene": "clubmoney", "dur": 3.0, "head": ["Monday:", "I signed a striker."], "hud": [3, 6400000, 3, 5100000], "voice": "Monday. I signed a new striker."},
+  {"scene": "stadium", "dur": 3.0, "head": ["The rematch:", "3-1 to us."], "args": {"score": [3, 1], "opp": "Corvenhall"}, "hud": [3, 5100000, 3, 6900000], "voice": "The rematch. Three one to us."},
+  {"scene": "club", "dur": 3.2, "head": ["Top of the table.", "Fans pouring in."], "hud": [3, 6900000, 4, 11800000], "voice": "Top of the table. Fans pouring in."},
+  {"scene": "trophy", "dur": 3.0, "head": ["And the title", "is ours."], "hud": [4, 11800000, 4, 14600000], "voice": "And the title is ours."},
+  {"scene": "cta", "dur": 3.4, "voice": "Could you run a club? Startup Legacy."}
+ ],
+ "caption": "Lost the derby, signed a striker, won the rematch and chased the title. Wage bill, ticket prices and the league table are yours to run. Free on the App Store: Startup Legacy. #football #clubowner #derby #sportsbusiness #simulationgame"
+}

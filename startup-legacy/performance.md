@@ -111,3 +111,8 @@ Weekly-review extras for the next 7 days: the two BTR follow-ups above (in the w
 ### Daily check 2026-12-01 (16:44 Sydney)
 Sent posts 24 Nov 22:00 – 1 Dec 14:00 (Buffer metrics refreshed 30 Nov 09:05 UTC). Median of the 18 posts live 24 h or more = 159.5 views, bar 319.
 Winners not yet followed up: BTR "My boss said: you'll never be rich." (513) → followed up by "My landlord said: pay up or get out." (4 Dec 06:00, 6b0e60260da1630b29c97486). Still waiting for a follow-up slot (one per day): BTR "Day job by day. Startup by night." (324), Full Game "Breaking news. Every stock is green." (321), BTR "Age 20: one room, no money." (320). Suggested order: 5 Dec, 6 Dec, 7 Dec.
+
+### Daily check 2026-12-02 (16:44 Sydney)
+Sent posts 26 Nov 22:00 – 2 Dec 14:00 (Buffer metrics refreshed 1 Dec 08:06 UTC). Median of the 18 posts live 24 h or more = 177.5 views, bar 355.
+Over the bar: Club "I spent big on a star player." (573, followed up 2 Dec), BTR "My boss said: you'll never be rich." (561, followed up 4 Dec), BTR "Age 20: one room, no money." (460, new winner) → followed up by "Age 19: a mattress, no plan." (5 Dec 06:00 video, takes the Job Offer slot; Job Offer is the weakest model, 85 views on its only post this week).
+BTR "Day job by day. Startup by night." (324) and Full Game "Breaking news. Every stock is green." (321) no longer clear today's bar, so they get no follow-up for now.
