@@ -13,7 +13,7 @@ All other slots follow the normal rotation in CLAUDE.md.
 
 **Photo-set slot test (3–9 Dec).** Every photo set in the review week went out at 10pm, so "photo sets do worse" and "10pm does worse" cannot be told apart. Until the next review, keep one photo set a day but move it off 10pm: on 3 Dec it is the 6am Broke to Rich post (queued: front door at every rank), and from 4 Dec it is whichever model holds the 2pm slot. 10pm gets a video. The next review should compare photo sets at 6am/2pm with videos at 10pm.
 
-**Case patients.** After the 3 Dec post (Josh Nguyen), only Lucy Grant and Bob Harris in `kit/cases.json` have not had a Case post. Once they are used, reuse the patients posted longest ago (starting with Graham Peters, 13 Nov) with a new hook, or ask Max for more cases from the game's library.
+**Case patients.** After the 5 Dec post (Lucy Grant), only Bob Harris in `kit/cases.json` has not had a Case post. Once he is used, reuse the patients posted longest ago (starting with Graham Peters, 13 Nov) with a new hook, or ask Max for more cases from the game's library.
 
 The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is. No posts went out on 28 Nov at 6am or 2pm (no run on 25–27 Nov).
 

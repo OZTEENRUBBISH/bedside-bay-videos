@@ -1128,5 +1128,47 @@
   "hook": "The broke Intern looks in the mirror. (the real Dr John Smith stays in his bare Day 1 room while the standing mirror shows who he becomes: a shine sweeps the glass on every cut and the reflection is promoted, Resident 1 promotion away, Registrar 2, Consultant 3, ED Director 4, then Same doctor.; music upbeat)",
   "script": "kit/variants/b2r_25_mirror.py",
   "buffer_id": "6b0e4c7348bc0a8b6edc9c0e"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-05/full-game-18-four-drawers.mp4"
+  ],
+  "hook": "Four drawers. The whole job is inside. (the game as the four drawers of a red ER cart: the cart rolls in beside Dr John Smith with its drawers rattling, then each drawer is pulled open and seen from above: drawer 1 the 163 patients as faces with triage dots and +152 more, drawer 2 the four moves, drawer 3 five rank badges lighting up Intern to ED Director while his outfit upgrades, drawer 4 the four ways to play with Career in gold; music tense)",
+  "script": "kit/variants/fullgame_18_cart.py",
+  "buffer_id": "6b0f9f6ac64318af5269d7f4"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-1.jpg",
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-2.jpg",
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-3.jpg",
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-4.jpg",
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-5.jpg",
+   "posts/2026-12-05/broke-to-rich-26-keys-at-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's keys. Every rank. (one key ring per rank hanging by the door: one worn 4B key and a bike-lock key on a bent nail, hook 3 of 4 in the shared apartment with a 2A tag and staff locker tag, his own front door 27 with a first car key, a brass key with a car remote and an office tag, then the gold set with the ED Director master key, a supercar key and a Smith Estate tag; photo set at 2pm per the photo-set slot test)",
+  "script": "kit/variants/b2r_26_keys_photos.py",
+  "buffer_id": "6b0f9f6bf77e1a4f4aaec1fb"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-05/case-lucy-grant-how-it-started.mp4"
+  ],
+  "hook": "How it started: Lucy was making the bed. How it's going: Bay 9. Your ER. (a before and after in two panels: an ordinary bedroom with the bed half made and a pillow in the air, an OW! burst, then a curtained bay with the patient in a hospital bed and her quote read word by word; the four moves slide in as four bars, Four moves. Your call.; music upbeat)",
+  "case_id": "lucy-grant",
+  "script": "kit/variants/case_13_started.py",
+  "buffer_id": "6b0f9f6c667b9591ec0d9f33"
  }
 ]
