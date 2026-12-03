@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["They laughed at", "my first idea."], "hud": [0, 2000, 0, 2000], "voice": "They laughed at my first idea."},
+  {"scene": "garage", "dur": 2.9, "head": ["I built it anyway.", "Night after night."], "hud": [0, 2000, 1, 18000], "toasts": [[0.8, 2.4, "First order", "+$60"]], "voice": "I built it anyway. Night after night."},
+  {"scene": "office", "dur": 2.9, "head": ["Then came", "my first 20 staff."], "hud": [1, 18000, 2, 1100000], "voice": "Then came my first twenty staff."},
+  {"scene": "trading", "dur": 2.9, "head": ["Then my share", "price took off."], "hud": [2, 1100000, 3, 8700000], "voice": "Then my share price took off."},
+  {"scene": "yacht", "dur": 3.0, "head": ["Nobody's laughing", "on my superyacht."], "hud": [3, 8700000, 4, 41000000], "voice": "Nobody's laughing on my superyacht."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "They laughed at my first idea. Twenty staff, a share price that took off and a superyacht later, nobody's laughing. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b07c83ff13f49a925951d31",
+ "scenes": [
+  {"scene": "club", "dur": 3.2, "head": ["Follow my club's", "money for a season."], "hud": [3, 7600000, 3, 8100000], "voice": "Follow my club's money for a season."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Home game:", "a full stadium."], "args": {"score": [2, 2], "opp": "Sandrevale"}, "hud": [3, 8100000, 3, 8600000], "voice": "Home game. A full stadium."},
+  {"scene": "clubmoney", "dur": 3.2, "head": ["Out: the wage bill", "and a star signing."], "hud": [3, 8600000, 3, 7900000], "voice": "Out. The wage bill, and a star signing."},
+  {"scene": "stadium", "dur": 3.0, "head": ["He scores.", "Shirt sales jump."], "args": {"score": [3, 0], "opp": "Corvenhall"}, "hud": [3, 7900000, 4, 10400000], "voice": "He scores. Shirt sales jump."},
+  {"scene": "trophy", "dur": 3.2, "head": ["In: sponsors, TV,", "and a league title."], "hud": [4, 10400000, 4, 13600000], "voice": "In. Sponsors, T.V., and a league title."},
+  {"scene": "cta", "dur": 3.4, "voice": "Could you balance the books? Startup Legacy."}
+ ],
+ "caption": "Ticket money from a full stadium, a wage bill and a star signing going out, then merch, sponsors, TV and a league title coming in. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #entrepreneur #simulationgame"
+}

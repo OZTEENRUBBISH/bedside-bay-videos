@@ -1,0 +1,13 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "scenes": [
+  {"scene": "watch", "dur": 3, "head": ["Rate what I bought", "out of 10. Swipe."], "hud": [4, 47000000, 4, 47000000], "photo_t": 2.4},
+  {"scene": "cars", "dur": 3, "head": ["The supercars:", "?/10"], "hud": [4, 47000000, 4, 47000000], "photo_t": 2.6},
+  {"scene": "yacht", "dur": 3, "head": ["The superyacht:", "?/10"], "hud": [4, 47000000, 4, 47000000], "photo_t": 2.6},
+  {"scene": "jet", "dur": 3, "head": ["The private jet:", "?/10"], "hud": [4, 47000000, 4, 47000000], "photo_t": 2.6},
+  {"scene": "mansion", "car_in": false, "dur": 3, "head": ["The mansion:", "?/10"], "hud": [4, 47000000, 4, 47000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "A gold watch, supercars, a superyacht, a private jet and a mansion. Rate each one out of 10 in the comments. Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #supercars #simulationgame"
+}
