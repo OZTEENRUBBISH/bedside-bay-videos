@@ -1170,5 +1170,46 @@
   "case_id": "lucy-grant",
   "script": "kit/variants/case_13_started.py",
   "buffer_id": "6b0f9f6c667b9591ec0d9f33"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-06/broke-to-rich-27-plant-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's plant at every rank. (the climb told through the one plant he owns, growing out of its pot on every cut: a dead cactus in a noodle cup on a crate, the staff room's plastic plant with a DO NOT WATER note, his own fern still alive on a wooden stand, a fig tree in a brass pot, a palm tree indoors in a gold pot in front of the skyline; music upbeat)",
+  "script": "kit/variants/b2r_27_plant.py",
+  "buffer_id": "6b10effef0f85dd52c5553b7"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-06/case-bob-harris-half-an-hour-1.jpg",
+   "posts/2026-12-06/case-bob-harris-half-an-hour-2.jpg",
+   "posts/2026-12-06/case-bob-harris-half-an-hour-3.jpg",
+   "posts/2026-12-06/case-bob-harris-half-an-hour-4.jpg",
+   "posts/2026-12-06/case-bob-harris-half-an-hour-5.jpg"
+  ],
+  "hook": "Half an hour. Still bleeding. (the time in the patient's own quote as the hook: a wall clock with 30 minutes shaded red over the quote in a speech bubble; then the triage form on a clipboard with everything the game gives you and the diagnosis line stamped NOT GIVEN; Rated Beginner. So what's wrong with Bob? with Dr John Smith thinking; then a poll of the four moves as A, B, C, D: Which one first? Comment A, B, C or D; photo set at 2pm per the photo-set slot test)",
+  "case_id": "bob-harris",
+  "script": "kit/variants/case_photos_09_half_hour.py",
+  "buffer_id": "6b10efff6393f7b525dc7801"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-06/full-game-19-four-floors-at-night.mp4"
+  ],
+  "hook": "One hospital. Four floors. Tonight it's all yours. (the game as a hospital building at night seen from the street: the windows light up floor by floor and the ER roof sign flickers on while Dr John Smith waves from the pavement, then the camera climbs the wall and looks in through the lit windows: floor 1 the 163 patients with five real ones by first name and age and +158 more, floor 2 the four moves, floor 3 the four ways to play with Career in the big gold window, top floor the five ranks with one window each and the career card climbing; music bright)",
+  "script": "kit/variants/fullgame_19_night.py",
+  "buffer_id": "6b10f0005b599d9ceaa95e72"
  }
 ]
