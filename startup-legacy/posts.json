@@ -1423,8 +1423,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.43,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.200Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.675Z"
   },
   "views": 321,
   "likes": 4,
@@ -1432,7 +1432,7 @@
   "shares": 0,
   "avg_watch_s": 3.4,
   "metrics_at": "2026-11-29 16:43 Sydney (Buffer refresh 2026-11-28 11:03 UTC)",
-  "winner": "2026-12-01: 321 views at 115 h (median 159.5 of 18 posts live >=24 h, bar 319)"
+  "winner": "2026-12-03: 321 views at 163 h (median 147, bar 294); follow-up pending (one per day, 6 Dec already has one)"
  },
  {
   "date": "2026-11-27",
@@ -1461,8 +1461,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 1.75,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.200Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.675Z"
   },
   "views": 85,
   "likes": 0,
@@ -1497,9 +1497,9 @@
    "likes": 3,
    "comments": 0,
    "shares": 2,
-   "avg_watch_s": 5.17,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.200Z"
+   "avg_watch_s": 5.16,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.675Z"
   },
   "views": 166,
   "likes": 1,
@@ -1540,8 +1540,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 2.28,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.675Z"
   },
   "views": 141,
   "likes": 0,
@@ -1577,15 +1577,15 @@
   "buffer_id": "6b0676ed40e1d58d1200812b",
   "caption": "My bank balance, year by year, from broke to a private jet. Swipe to year 10. Free on the App Store: Startup Legacy. #entrepreneur #startup #moneytok #success #simulationgame",
   "metrics": {
-   "views": 128,
+   "views": 129,
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 5.82,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 5.79,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.675Z"
   },
-  "views": 128,
+  "views": 129,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -1618,8 +1618,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 2.38,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
   "views": 96,
   "likes": 0,
@@ -1657,8 +1657,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 5.17,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
   "views": 561,
   "followed_up": "6b0e60260da1630b29c97486",
@@ -1698,8 +1698,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 3.79,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
   "views": 153
  },
@@ -1730,8 +1730,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.77,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
   "views": 198
  },
@@ -1757,15 +1757,17 @@
   "buffer_id": "6b07c83ff13f49a925951d31",
   "caption": "Ticket sales, merch, sponsors and TV money coming in, wages and a coach going out, and a league table to climb. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #entrepreneur #simulationgame",
   "metrics": {
-   "views": 189,
-   "likes": 4,
+   "views": 365,
+   "likes": 10,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 2.34,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 2.91,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 189
+  "views": 365,
+  "followed_up": "6b1102826393f7b525e3cf09",
+  "winner": "2026-12-03: 365 views at 91 h (median 147 of 18 posts live >=24 h, bar 294)"
  },
  {
   "date": "2026-11-30",
@@ -1788,15 +1790,15 @@
   ],
   "buffer_id": "6b0919b9658222306ce6e36d",
   "metrics": {
-   "views": 460,
+   "views": 494,
    "likes": 9,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 4.13,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 4.12,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 460,
+  "views": 494,
   "winner": "2026-12-01: 320 views at 35 h (median 159.5 of 18 posts live >=24 h, bar 319); 2026-12-02: 460 views (median 177.5 of 18 posts live >=24 h, bar 355)",
   "followed_up": "2026-12-05 06:00 btr-age19"
  },
@@ -1828,8 +1830,8 @@
    "comments": 0,
    "shares": 0,
    "avg_watch_s": 4.69,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
   "views": 197
  },
@@ -1859,15 +1861,15 @@
   ],
   "buffer_id": "6b0919ba062ed764a8e97a97",
   "metrics": {
-   "views": 94,
+   "views": 125,
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.08,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 3.28,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 94
+  "views": 125
  },
  {
   "date": "2026-12-01",
@@ -1892,15 +1894,15 @@
   "follow_up_of": "6afe8d9cf6b6aa0cd4a541cf",
   "note": "Follow-up of winner '$38 in. $412 back.' (522 views, 2.5x the 212 median of posts live 24 h+); takes the Job Offer slot (weakest model, avg ~95 views over 7 days), so the day's photo set moved to 22:00.",
   "metrics": {
-   "views": 192,
-   "likes": 1,
+   "views": 234,
+   "likes": 2,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.5,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 3.47,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 192
+  "views": 234
  },
  {
   "date": "2026-12-01",
@@ -1924,15 +1926,15 @@
   "buffer_id": "6b0a6b0323fb5b7700224fa6",
   "caption": "Start a company or buy one that already runs, set prices and ad spend, ride a share market that reacts to news, then buy a private jet. Free on the App Store: Startup Legacy. #entrepreneur #businessgame #startup #mobilegames #simulationgame",
   "metrics": {
-   "views": 59,
-   "likes": 0,
+   "views": 141,
+   "likes": 2,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 3.35,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-12-01T08:06:02.199Z"
+   "avg_watch_s": 4,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 59
+  "views": 141
  },
  {
   "date": "2026-12-01",
@@ -1959,15 +1961,15 @@
   "buffer_id": "6b0a6b04eab081a3f529335d",
   "caption": "Coach, wage bill, a star signing and ticket prices: three changes that took my club to the title. What would you change? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #sports #simulationgame",
   "metrics": {
-   "views": 0,
+   "views": 89,
    "likes": 0,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 0,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-11-28T05:47:48.624Z"
+   "avg_watch_s": 6.03,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 0
+  "views": 89
  },
  {
   "date": "2026-12-02",
@@ -1996,15 +1998,15 @@
   "buffer_id": "6b0bbcaa5d4376bde3092b00",
   "caption": "Four moves from one room to the house on the hill: start small, hire staff, set your prices, put the profit into shares. Free on the App Store: Startup Legacy. #entrepreneur #startup #businesstips #success #simulationgame",
   "metrics": {
-   "views": 0,
-   "likes": 0,
+   "views": 123,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 0,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-11-29T05:48:26.444Z"
+   "avg_watch_s": 25.13,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 0
+  "views": 123
  },
  {
   "date": "2026-12-02",
@@ -2030,15 +2032,15 @@
   "note": "Follow-up of winner 'I spent big on a star player.' (531 views, 3.2x the 163.5 median of posts live 24 h+); same tense style and clubmoney spending-hook opening. Takes The Numbers slot (weakest model on this day, avg ~100 views over 7 days), so the day's photo set moved to 06:00.",
   "caption": "I put the budget into wages, an elite coach and a star signing, then chased the title with ticket, merch, sponsor and TV money. Would you risk it? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #transfer #simulationgame",
   "metrics": {
-   "views": 0,
-   "likes": 0,
+   "views": 58,
+   "likes": 1,
    "comments": 0,
    "shares": 0,
-   "avg_watch_s": 0,
-   "checked": "2026-12-02T16:44+11:00",
-   "metrics_updated": "2026-11-29T05:48:27.090Z"
+   "avg_watch_s": 3.69,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-12-02T07:07:05.674Z"
   },
-  "views": 0
+  "views": 58
  },
  {
   "date": "2026-12-02",
@@ -2061,7 +2063,17 @@
   ],
   "buffer_id": "6b0bbcab5d4376bde3092b4e",
   "note": "Concrete-moment story video asked for in the 23 Nov weekly review (Luxury slot).",
-  "caption": "Five years from missing rent to the keys of my first supercar, then a gold watch and a superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #supercar #richlife #entrepreneur #simulationgame"
+  "caption": "Five years from missing rent to the keys of my first supercar, then a gold watch and a superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #supercar #richlife #entrepreneur #simulationgame",
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 0,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-11-29T05:48:27.726Z"
+  },
+  "views": 0
  },
  {
   "date": "2026-12-03",
@@ -2081,7 +2093,17 @@
    "offer",
    "jet",
    "cta"
-  ]
+  ],
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 0,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-11-30T05:49:12.263Z"
+  },
+  "views": 0
  },
  {
   "date": "2026-12-03",
@@ -2102,7 +2124,17 @@
    "jet",
    "mansion",
    "cta"
-  ]
+  ],
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "avg_watch_s": 0,
+   "checked": "2026-12-03T16:44+11:00",
+   "metrics_updated": "2026-11-30T05:49:13.067Z"
+  },
+  "views": 0
  },
  {
   "date": "2026-12-03",
@@ -2270,5 +2302,78 @@
    "cta"
   ],
   "buffer_id": "6b0fb1134d8d8b8a736a2c6c"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style_group": 1,
+  "spec": "specs/2026-12-06-0600-btr-laughed.json",
+  "files": [
+   "posts/2026-12-06/btr-laughed.mp4"
+  ],
+  "hook": "They laughed at my first idea.",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "trading",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b110281d3dcc50e951b8f2e",
+  "caption": "They laughed at my first idea. Twenty staff, a share price that took off and a superyacht later, nobody's laughing. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "14:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style_group": 2,
+  "spec": "specs/2026-12-06-1400-club-followmoney.json",
+  "files": [
+   "posts/2026-12-06/club-followmoney.mp4"
+  ],
+  "hook": "Follow my club's money for a season.",
+  "scenes": [
+   "club",
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b1102826393f7b525e3cf09",
+  "caption": "Ticket money from a full stadium, a wage bill and a star signing going out, then merch, sponsors, TV and a league title coming in. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #entrepreneur #simulationgame",
+  "follow_up_of": "6b07c83ff13f49a925951d31",
+  "note": "Follow-up of winner 'Where my club's money comes from.' (365 views, 2.5x the 147 median of posts live 24 h+); same upbeat style and club-dashboard money-hook opening. Takes The Numbers slot (weak model, ~140 avg views this week)."
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "photos",
+  "style_group": 1,
+  "spec": "specs/2026-12-06-2200-lux-rate10.json",
+  "files": [
+   "posts/2026-12-06/lux-rate10/slide-1.jpg",
+   "posts/2026-12-06/lux-rate10/slide-2.jpg",
+   "posts/2026-12-06/lux-rate10/slide-3.jpg",
+   "posts/2026-12-06/lux-rate10/slide-4.jpg",
+   "posts/2026-12-06/lux-rate10/slide-5.jpg",
+   "posts/2026-12-06/lux-rate10/slide-6.jpg"
+  ],
+  "hook": "Rate what I bought out of 10. Swipe.",
+  "scenes": [
+   "watch",
+   "cars",
+   "yacht",
+   "jet",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b1102836393f7b525e3cf3a",
+  "caption": "A gold watch, supercars, a superyacht, a private jet and a mansion. Rate each one out of 10 in the comments. Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #supercars #simulationgame"
  }
 ]
