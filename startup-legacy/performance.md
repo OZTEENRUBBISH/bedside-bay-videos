@@ -120,3 +120,8 @@ BTR "Day job by day. Startup by night." (324) and Full Game "Breaking news. Ever
 ### Daily check 2026-12-03 (16:44 Sydney)
 Sent posts 26 Nov 22:00 – 3 Dec 14:00 (Buffer metrics refreshed 2 Dec 07:07 UTC). Median of the 18 posts live 24 h or more = 147 views, bar 294.
 Over the bar: BTR "My boss said: you'll never be rich." (561, followed up 4 Dec), BTR "Age 20: one room, no money." (494, followed up 5 Dec), Club "Where my club's money comes from." (365, new winner) → followed up by "Follow my club's money for a season." (6 Dec 14:00 video, takes The Numbers slot), Full Game "Breaking news. Every stock is green." (321, back over the bar) → not yet followed up; 6 Dec already carries one follow-up, so it goes to 7 Dec (next run).
+
+### Daily check 2026-12-04 (16:44 Sydney)
+Sent posts 27 Nov 22:00 – 4 Dec 14:00 (Buffer metrics refreshed 4 Dec 05:09 UTC). Median of the 18 posts live 24 h or more = 175.5 views, bar 351.
+Over the bar: Club "Where my club's money comes from." (772, followed up 6 Dec), Club "I blew the budget on wages." (700, new winner) → followed up by "I bet the season on an elite coach." (7 Dec 22:00 video, the Club Owner slot that day; same tense style, clubmoney opener and confession hook), BTR "Age 20: one room, no money." (635, followed up 5 Dec), BTR "My boss said: you'll never be rich." (562, followed up 4 Dec). BTR "My landlord said: pay up or get out." (440 after 11 h) is not 24 h old yet; check it next run.
+Full Game "Breaking news. Every stock is green." is now outside the 7-day window and was under today's bar, so it gets no follow-up.

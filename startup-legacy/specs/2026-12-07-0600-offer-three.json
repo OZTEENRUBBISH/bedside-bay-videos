@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["Broke at 23.", "Then 3 offers came."], "hud": [0, 1800, 0, 1800], "photo_t": 2.0},
+  {"scene": "offer", "dur": 3, "head": ["Offer 1: it", "needed a laptop."], "args": {"title": "Junior Designer", "pay": "$4,100 / month", "who": "Requires: a laptop", "tag_": "OFFER 1"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["Offer 2: it", "needed a car."], "args": {"title": "Regional Manager", "pay": "$11,600 / month", "who": "Requires: a car", "tag_": "OFFER 2"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["Offer 3:", "the CEO chair."], "args": {"title": "Chief Executive Officer", "pay": "$61,000 / month", "who": "Headhunter: proven record", "tag_": "HEADHUNTER"}, "photo_t": 1.0},
+  {"scene": "ladder", "dur": 3, "head": ["$4,100 to", "$61,000 a month."], "args": {"roles": [["Junior Designer", "$4,100/mo"], ["Regional Manager", "$11,600/mo"], ["CEO", "$61,000/mo"]]}, "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Broke at 23, then three offers: one needed a laptop, one needed a car, and a headhunter came with the CEO chair. Which would you take? Free on the App Store: Startup Legacy. #career #jobs #ceo #success #simulationgame"
+}

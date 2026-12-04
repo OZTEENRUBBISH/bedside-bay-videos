@@ -1,0 +1,14 @@
+{
+ "model": "Full Game",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "mansion", "car_in": false, "dur": 3.0, "head": ["The game ends with", "your life report."], "hud": [4, 42000000, 4, 42000000], "toasts": [[0.7, 2.6, "Life report", "Your whole story"]], "voice": "The game ends with your life report."},
+  {"scene": "broke", "dur": 3.0, "head": ["It starts in", "one cheap room."], "hud": [0, 2000, 0, 2000], "voice": "It starts in one cheap room."},
+  {"scene": "garage", "dur": 3.0, "head": ["Pick one of", "29 industries."], "hud": [1, 2000, 1, 38000], "voice": "Pick one of twenty nine industries."},
+  {"scene": "stadium", "dur": 3.2, "head": ["Buy a club. Set", "the wage bill."], "args": {"score": [2, 0], "opp": "Sandrevale"}, "hud": [3, 2400000, 3, 5200000], "voice": "Buy a club. Set the wage bill."},
+  {"scene": "yacht", "dur": 3.0, "head": ["A superyacht?", "It's in the shop."], "hud": [3, 5200000, 4, 19000000], "voice": "A superyacht? It's in the shop."},
+  {"scene": "cta", "dur": 3.4, "voice": "How will your story end? Startup Legacy."}
+ ],
+ "caption": "Start in one cheap room, pick one of 29 industries, buy a sports club and shop for a superyacht. At the end you get a full life report. How will yours read? Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #startup #simulationgame"
+}
