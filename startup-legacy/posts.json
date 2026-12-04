@@ -2469,5 +2469,74 @@
   ],
   "buffer_id": "6b1102836393f7b525e3cf3a",
   "caption": "A gold watch, supercars, a superyacht, a private jet and a mansion. Rate each one out of 10 in the comments. Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #supercars #simulationgame"
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "photos",
+  "style": "bright",
+  "spec": "specs/2026-12-07-0600-offer-three.json",
+  "files": [
+   "posts/2026-12-07/offer-three/slide-1.jpg",
+   "posts/2026-12-07/offer-three/slide-2.jpg",
+   "posts/2026-12-07/offer-three/slide-3.jpg",
+   "posts/2026-12-07/offer-three/slide-4.jpg",
+   "posts/2026-12-07/offer-three/slide-5.jpg",
+   "posts/2026-12-07/offer-three/slide-6.jpg"
+  ],
+  "hook": "Broke at 23. Then 3 offers came.",
+  "buffer_id": "6b12540ca18c5738a01b1b7d",
+  "scenes": [
+   "broke",
+   "offer",
+   "offer",
+   "offer",
+   "ladder",
+   "cta"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "video",
+  "style": "upbeat",
+  "spec": "specs/2026-12-07-1400-game-lifereport.json",
+  "files": [
+   "posts/2026-12-07/game-lifereport.mp4"
+  ],
+  "hook": "The game ends with your life report.",
+  "buffer_id": "6b12540c7081b199b509178f",
+  "scenes": [
+   "mansion",
+   "broke",
+   "garage",
+   "stadium",
+   "yacht",
+   "cta"
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style": "tense",
+  "spec": "specs/2026-12-07-2200-club-coach.json",
+  "files": [
+   "posts/2026-12-07/club-coach.mp4"
+  ],
+  "hook": "I bet the season on an elite coach.",
+  "buffer_id": "6b12540da18c5738a01b1be9",
+  "follow_up_of": "6b0bbcabc2c05b6cf4cf76a7",
+  "scenes": [
+   "clubmoney",
+   "stadium",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ]
  }
 ]
