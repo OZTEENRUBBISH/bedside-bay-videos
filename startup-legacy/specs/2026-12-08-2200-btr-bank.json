@@ -1,0 +1,17 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "tense",
+ "follow_up_of": "6b0e60260da1630b29c97486",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["The bank said:", "no loan for you."], "hud": [0, 2000, 0, 2000],
+   "tags": [[0.8, "Loan: declined", 300, 1120]], "voice": "The bank said, no loan for you."},
+  {"scene": "garage", "dur": 2.8, "head": ["So I started", "with $2,000."], "hud": [0, 2000, 1, 24000],
+   "toasts": [[0.7, 2.4, "First sale", "+$85"]], "voice": "So I started with two thousand dollars."},
+  {"scene": "office", "dur": 2.8, "head": ["Year 3:", "my own office."], "hud": [1, 24000, 2, 900000], "voice": "Year three. My own office."},
+  {"scene": "jet", "dur": 3.0, "head": ["Year 6:", "I fly private."], "hud": [2, 900000, 4, 19000000], "voice": "Year six. I fly private."},
+  {"scene": "mansion", "dur": 3.0, "head": ["Year 8:", "no loan needed."], "hud": [4, 19000000, 4, 33000000], "voice": "Year eight. No loan needed."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "The bank said no loan, so I started with $2,000. A few years later I fly private and the house needed no loan. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #success #simulationgame"
+}

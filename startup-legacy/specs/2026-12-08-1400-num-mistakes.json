@@ -1,0 +1,12 @@
+{
+ "model": "The Numbers",
+ "format": "photos",
+ "scenes": [
+  {"scene": "marketing", "dur": 3, "head": ["3 money mistakes", "I made early"], "hud": [1, 2000, 1, 2000], "photo_t": 2.9},
+  {"scene": "pricing", "dur": 3, "head": ["1. I set my price", "by guessing"], "hud": [1, 2000, 1, 2000], "photo_t": 2.6},
+  {"scene": "unit", "dur": 3, "head": ["2. I never checked", "cost per customer"], "args": {"cac": "$61", "ltv": "$390", "payback": "3.8 months", "ratio": "6.4x", "foot": "Now I check it every month"}, "hud": [2, 85000, 2, 85000], "photo_t": 2.6},
+  {"scene": "pnl", "dur": 3, "head": ["3. I forgot", "super and tax"], "args": {"rows": [["Revenue", 52000], ["Cost of goods", -11400], ["Wages + super", -16300], ["Rent", -4200], ["Marketing", -6000], ["Tax", -4230]]}, "hud": [2, 85000, 2, 85000], "photo_t": 2.9},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Guessing the price, never checking cost per customer, forgetting super and tax. Which one would catch you out? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #moneytips #simulationgame"
+}

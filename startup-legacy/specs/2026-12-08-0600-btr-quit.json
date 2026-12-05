@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "garage", "dur": 3.0, "head": ["I quit my job", "to sell from a garage."], "hud": [0, 2000, 0, 2000], "toasts": [[1.2, 2.7, "Savings", "$2,000"]], "voice": "I quit my job to sell from a garage."},
+  {"scene": "office", "dur": 2.9, "head": ["Month 9:", "I'm the one hiring."], "hud": [0, 2000, 2, 640000], "voice": "Month nine. I'm the one hiring."},
+  {"scene": "trading", "dur": 2.9, "head": ["Year 3:", "my shares climb."], "hud": [2, 640000, 3, 5200000], "voice": "Year three. My shares climb."},
+  {"scene": "watch", "dur": 2.9, "head": ["Year 5:", "a gold watch."], "hud": [3, 5200000, 3, 12000000], "voice": "Year five. A gold watch."},
+  {"scene": "cars", "dur": 3.0, "head": ["Year 6:", "best decision ever."], "hud": [3, 12000000, 4, 27000000], "voice": "Year six. Best decision ever."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "I quit my job to sell from a garage. A few years, the share market and a gold watch later, best decision ever. Free on the App Store: Startup Legacy. #entrepreneur #quitmyjob #startup #brokentorich #simulationgame"
+}
