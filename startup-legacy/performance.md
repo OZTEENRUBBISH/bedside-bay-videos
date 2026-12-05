@@ -125,3 +125,8 @@ Over the bar: BTR "My boss said: you'll never be rich." (561, followed up 4 Dec)
 Sent posts 27 Nov 22:00 – 4 Dec 14:00 (Buffer metrics refreshed 4 Dec 05:09 UTC). Median of the 18 posts live 24 h or more = 175.5 views, bar 351.
 Over the bar: Club "Where my club's money comes from." (772, followed up 6 Dec), Club "I blew the budget on wages." (700, new winner) → followed up by "I bet the season on an elite coach." (7 Dec 22:00 video, the Club Owner slot that day; same tense style, clubmoney opener and confession hook), BTR "Age 20: one room, no money." (635, followed up 5 Dec), BTR "My boss said: you'll never be rich." (562, followed up 4 Dec). BTR "My landlord said: pay up or get out." (440 after 11 h) is not 24 h old yet; check it next run.
 Full Game "Breaking news. Every stock is green." is now outside the 7-day window and was under today's bar, so it gets no follow-up.
+
+### Daily check 2026-12-05 (16:44 Sydney)
+Sent posts 28 Nov 22:00 – 5 Dec 14:00 (Buffer metrics refreshed 5 Dec 04:10 UTC). Median of the 18 posts live 24 h or more = 183.5 views, bar 367.
+Over the bar: Club "Where my club's money comes from." (772, followed up 6 Dec), Club "I blew the budget on wages." (700, followed up 7 Dec), BTR "Age 20: one room, no money." (642, followed up 5 Dec), BTR "My boss said: you'll never be rich." (562, followed up 4 Dec), BTR "My landlord said: pay up or get out." (560 after 35 h, new winner; 6.2 s avg watch, best on the account) → followed up by "The bank said: no loan for you." (8 Dec 22:00 video, tense, broke-room opener; takes the Luxury Unlocks slot, weakest model this week at ~105 avg views across four posts).
+Early read: BTR "Age 19: a mattress, no plan." has 254 views after 11 h; check it next run.
