@@ -1,0 +1,13 @@
+{
+ "model": "Club Owner",
+ "format": "photos",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["I bought the worst", "club in the league."], "args": {"score": [0, 4], "opp": "Sandrevale"}, "photo_t": 2.0},
+  {"scene": "clubmoney", "dur": 3.0, "head": ["Cheaper tickets.", "A better coach."], "photo_t": 2.6},
+  {"scene": "stadium", "dur": 3.0, "head": ["Then one star", "signing. 3-1."], "args": {"score": [3, 1], "opp": "Sandrevale"}, "photo_t": 2.4},
+  {"scene": "club", "dur": 3.0, "head": ["Season 3: fans,", "sponsors, TV money."], "photo_t": 2.8},
+  {"scene": "trophy", "dur": 3.0, "head": ["Worst to", "champions."], "hud": [4, 13200000, 4, 13200000], "photo_t": 2.0},
+  {"scene": "cta", "dur": 3.4, "photo_t": 2.5}
+ ],
+ "caption": "I bought the worst club in the league, fixed the ticket price, the coach and the wage bill, and turned them into champions. Could you? Free on the App Store: Startup Legacy. #football #clubowner #underdog #sportsbusiness #simulationgame"
+}

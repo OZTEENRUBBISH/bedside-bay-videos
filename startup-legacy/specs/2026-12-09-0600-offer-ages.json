@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "offer", "dur": 3.0, "head": ["Age 22:", "my first job offer."], "args": {"title": "Junior Analyst", "pay": "$3,900 / month", "who": "Requires: a laptop", "tag_": "NEW OFFER"}, "voice": "Age twenty two. My first job offer."},
+  {"scene": "office", "dur": 2.9, "head": ["Age 25:", "I ran the whole team."], "voice": "Age twenty five. I ran the whole team."},
+  {"scene": "offer", "dur": 3.0, "head": ["Age 28:", "it came with a car."], "args": {"title": "Operations Director", "pay": "$14,200 / month", "who": "Requires: a car", "tag_": "NEW OFFER"}, "voice": "Age twenty eight. It came with a car."},
+  {"scene": "offer", "dur": 3.1, "head": ["Age 31:", "a headhunter called."], "args": {"title": "Chief Executive Officer", "pay": "$52,000 / month", "who": "Executive search firm", "tag_": "HEADHUNTER"}, "voice": "Age thirty one. A headhunter called."},
+  {"scene": "ladder", "dur": 3.0, "head": ["From $3,900", "to the CEO chair."], "args": {"roles": [["Junior Analyst", "$3,900/mo"], ["Team Lead", "$7,800/mo"], ["Operations Director", "$14,200/mo"], ["CEO", "$52,000/mo"]]}, "voice": "From junior analyst to the top job."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Age 22: a junior analyst offer. Age 31: a headhunter with the CEO chair. Which offer would you take first? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame"
+}

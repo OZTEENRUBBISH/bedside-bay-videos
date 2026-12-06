@@ -1,0 +1,15 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b0fb112c64318af52708cc7",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["Age 18:", "a camp bed, $2,000."], "hud": [0, 2000, 0, 2000], "voice": "Age eighteen. A camp bed and two grand."},
+  {"scene": "garage", "dur": 2.9, "head": ["Age 20:", "selling from a garage."], "hud": [0, 2000, 1, 31000], "toasts": [[0.7, 2.3, "First sale", "+$120"]], "voice": "Age twenty. Selling from a garage."},
+  {"scene": "trading", "dur": 2.9, "head": ["Age 23:", "my shares took off."], "hud": [1, 31000, 2, 2400000], "voice": "Age twenty three. My shares took off."},
+  {"scene": "watch", "dur": 2.9, "head": ["Age 26:", "a solid gold watch."], "hud": [2, 2400000, 3, 8100000], "voice": "Age twenty six. A solid gold watch."},
+  {"scene": "mansion", "dur": 3.0, "head": ["Age 30:", "the house on the hill."], "hud": [3, 8100000, 4, 29000000], "voice": "Age thirty. The house on the hill."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Age 18 on a camp bed with $2,000. Age 30 in the house on the hill. Where would you be at 30? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}
