@@ -2361,7 +2361,8 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.58,
-  "metrics_at": "2026-12-06 16:44 Sydney"
+  "metrics_at": "2026-12-06 16:44 Sydney",
+  "followed_up": "6b14f6f9917a597feb90bd68"
  },
  {
   "date": "2026-12-05",
@@ -2649,5 +2650,78 @@
   "buffer_id": "6b13a58b553e4aa09cf0a7ed",
   "follow_up_of": "6b0e60260da1630b29c97486",
   "note": "Follow-up of winner 'My landlord said: pay up or get out.' (560 views, 3.1x the 183.5 median of posts live 24 h+); same tense doubter's-quote hook and broke-room opening. Takes the Luxury Unlocks slot (weakest model this week, ~105 avg views)."
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 2,
+  "spec": "specs/2026-12-09-0600-offer-ages.json",
+  "files": [
+   "posts/2026-12-09/offer-ages.mp4"
+  ],
+  "hook": "Age 22: my first job offer.",
+  "scenes": [
+   "offer",
+   "office",
+   "offer",
+   "offer",
+   "ladder",
+   "cta"
+  ],
+  "buffer_id": "6b14f6f9b4760ec00e4ca1b5"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 1,
+  "spec": "specs/2026-12-09-1400-btr-age18.json",
+  "files": [
+   "posts/2026-12-09/btr-age18.mp4"
+  ],
+  "hook": "Age 18: a camp bed, $2,000.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "watch",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b14f6f9917a597feb90bd68",
+  "follow_up_of": "6b0fb112c64318af52708cc7",
+  "note": "Follow-up of winner 'Age 19: a mattress, no plan.' (598 views after 35 h, 3.1x the 191 median of posts live 24 h+); same upbeat age-timeline hook and broke-room opening. Takes the Full Game slot (weakest model this week, ~146 avg views)."
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "photos",
+  "style": "",
+  "style_group": 2,
+  "spec": "specs/2026-12-09-2200-club-worst.json",
+  "files": [
+   "posts/2026-12-09/club-worst/slide-1.jpg",
+   "posts/2026-12-09/club-worst/slide-2.jpg",
+   "posts/2026-12-09/club-worst/slide-3.jpg",
+   "posts/2026-12-09/club-worst/slide-4.jpg",
+   "posts/2026-12-09/club-worst/slide-5.jpg",
+   "posts/2026-12-09/club-worst/slide-6.jpg"
+  ],
+  "hook": "I bought the worst club in the league.",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b14f6fa1c202fc1dc599be4"
  }
 ]
