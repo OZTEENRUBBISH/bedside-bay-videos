@@ -70,7 +70,7 @@ Late numbers for the week before: "Same 24 hours. Intern vs ED Director." (29 No
 
 ### What this says, and how sure it is
 
-- Views per post rose again, from about 350 to about 370, and six posts passed 600 (two did the week before). Still 20 posts, so these are leads, not rules.
+- Views per post rose again, from about 350 to about 380, and six posts passed 600 (two did the week before). Still 20 posts, so these are leads, not rules.
 - The format gap is now clear of the slot: videos average about twice what photo sets do in every slot. With photo sets taken out, the three slots are close (389, 560, 506), and 6am is no longer the best slot.
 - Case led for the first time. What the two winners share is the patient's quote on screen from the first frame with almost nothing else ("Someone in bed 7 just said this.", "He said one sentence."). Case videos that open on a device instead (call button 390, how it started 432) did less.
 - Full Game works when it challenges the viewer and keeps moving (12 seconds, How far would you get: both about 610 with 14 to 18 likes). A static object holding the four numbers was hit and miss (locker 484, cart drawers 183).
