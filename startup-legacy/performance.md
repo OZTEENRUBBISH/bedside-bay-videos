@@ -135,3 +135,42 @@ Early read: BTR "Age 19: a mattress, no plan." has 254 views after 11 h; check i
 Sent posts 29 Nov 22:00 – 6 Dec 14:00 (Buffer metrics refreshed 6 Dec 03:11 UTC). Median of the 18 posts live 24 h or more = 191 views, bar 382.
 Over the bar: Club "Where my club's money comes from." (772, followed up 6 Dec), Club "I blew the budget on wages." (700, followed up 7 Dec), BTR "Age 20: one room, no money." (642, followed up 5 Dec), BTR "My landlord said: pay up or get out." (560, followed up 8 Dec), BTR "Age 19: a mattress, no plan." (598 after 35 h, 5.6 s avg watch, new winner) → followed up by "Age 18: a camp bed, $2,000." (9 Dec 14:00 video, upbeat age timeline, broke-room opener; takes the Full Game slot, weakest model this week at ~146 avg views).
 Near the bar: Luxury photos "Year 1: this room. Year 10? Swipe." (363). Early read: Full Game photos "I didn't expect a business game to..." still weak (82 after 27 h).
+
+## Review 2026-12-07 (Mon; weekly review)
+Sent posts 30 Nov 22:00 – 7 Dec 14:00, views as Buffer reported them at 16:44 Sydney, 7 Dec (metrics refreshed 7 Dec 02:12 UTC). Median of the 18 posts live 24 h or more = 178 views, so the winner bar is 356.
+
+| Rank | Posted (Sydney) | Model | Format | Hook | Views | Likes | Avg watch |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 Dec 14:00 | Club Owner | video | I blew the budget on wages. | 700 | 10 | 5.1 s |
+| 2 | 5 Dec 06:00 | Broke to Rich | video | Age 19: a mattress, no plan. | 599 | 15 | 5.6 s |
+| 3 | 4 Dec 06:00 | Broke to Rich | video | My landlord said: pay up or get out. | 560 | 15 | 6.2 s |
+| 4 | 4 Dec 22:00 | Luxury Unlocks | photos | Year 1: this room. Year 10? Swipe. | 510 | 3 | 4.1 s |
+| 5 | 1 Dec 06:00 | The Numbers | video | $45 per customer. $540 back. | 291 | 2 | 3.6 s |
+| 6 | 4 Dec 14:00 | The Numbers | video | Month 1: I lost $4,200. | 227 | 4 | 4.4 s |
+| 7 | 6 Dec 06:00 | Broke to Rich | video | They laughed at my first idea. | 199 | 5 | 4.8 s |
+| 8 | 1 Dec 14:00 | Full Game | video | Why start from zero? Buy a business. | 185 | 2 | 4.1 s |
+| 9 | 2 Dec 06:00 | Broke to Rich | photos | 4 moves that got me out of one room | 182 | 2 | 18.1 s |
+| 10 | 5 Dec 22:00 | Club Owner | video | Derby night. 0-1 at half time. | 174 | 0 | 4.1 s |
+| 11 | 3 Dec 14:00 | Full Game | video | Take the shortcut or do it right? | 170 | 0 | 4.3 s |
+| 12 | 3 Dec 06:00 | Job Offer | video | Fired on Monday. $2,000 left. | 156 | 1 | 4.9 s |
+| 13 | 1 Dec 22:00 | Club Owner | photos | We won the league. 3 things I changed: | 136 | 1 | 4.9 s |
+| 14 | 30 Nov 22:00 | Luxury Unlocks | photos | A day in my rich life. 7am: the yacht. | 131 | 0 | 3.4 s |
+| 15 | 6 Dec 14:00 | Club Owner | video | Follow my club's money for a season. | 121 | 0 | 2.2 s |
+| 16 | 3 Dec 22:00 | Club Owner | photos | Club owner checklist before match day: | 101 | 0 | 2.0 s |
+| 17 | 7 Dec 06:00 | Job Offer | photos | Broke at 23. Then 3 offers came. | 88 | 1 | 5.5 s (live < 24 h) |
+| 18 | 6 Dec 22:00 | Luxury Unlocks | photos | Rate what I bought out of 10. Swipe. | 86 | 0 | 1.9 s (live < 24 h) |
+| 19 | 5 Dec 14:00 | Full Game | photos | I didn't expect a business game to... | 85 | 0 | 7.1 s |
+| 20 | 2 Dec 22:00 | Luxury Unlocks | video | The day I bought my first supercar. | 53 | 0 | 2.3 s |
+| 21 | 7 Dec 14:00 | Full Game | video | The game ends with your life report. | 0 | 0 | 0.0 s (live < 24 h) |
+
+Average views by model (posts live 24 h+): Broke to Rich 385 (4), The Numbers 259 (2), Club Owner 246 (5), Luxury Unlocks 231 (3), Job Offer 156 (1), Full Game 147 (3).
+
+Takeaways: Broke to Rich story videos with a concrete opening line (an age, or a doubter's quote) still lead, with the longest watch times (5–6 s). One Club Owner confession hook ("I blew the budget on wages.") is the top post, but other Club posts sit at 100–175, and the club follow-up "Follow my club's money for a season." only reached 121. The Luxury "Year 1 / Year 10? Swipe." photo set is the only Luxury post over the bar; the other Luxury posts are weak (53–131). Full Game is the weakest model (147 avg) and Job Offer is second weakest (156, one post live).
+
+Winners (≥ 356 views, live ≥ 24 h):
+- Club "I blew the budget on wages." (700): followed up 7 Dec 22:00.
+- BTR "Age 19: a mattress, no plan." (599): followed up 9 Dec 14:00.
+- BTR "My landlord said: pay up or get out." (560): followed up 8 Dec 22:00.
+- Luxury photos "Year 1: this room. Year 10? Swipe." (510, new winner) → followed up by "Year 1: noodles. Year 10? Swipe." (10 Dec 22:00 photo set, same broke-room opener and "The ___:" reveal slides). 10 Dec's 10pm slot was already Luxury (the weakest model on the day), so no other model lost a slot.
+
+Weekly-review extras for the next 7 days: the Luxury follow-up above, plus one more BTR story video (age timeline or doubter's quote, new content) in a Full Game slot later in the week (Full Game is the weakest model). Next review: first run on or after Mon 14 Dec.

@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "trading", "dur": 3.0, "head": ["One news headline.", "My shares took off."], "hud": [2, 900000, 2, 3100000], "voice": "One news headline. My shares took off."},
+  {"scene": "broke", "dur": 2.9, "head": ["Three years before:", "$2,000 to my name."], "hud": [0, 2000, 0, 2000], "voice": "Three years before, I had two grand."},
+  {"scene": "garage", "dur": 2.9, "head": ["I sold from", "my garage."], "hud": [0, 2000, 1, 40000], "toasts": [[0.7, 2.3, "First order", "+$85"]], "voice": "I sold from my garage."},
+  {"scene": "office", "dur": 2.9, "head": ["Then a real office.", "Then real staff."], "hud": [1, 40000, 2, 900000], "voice": "Then a real office. Then real staff."},
+  {"scene": "yacht", "dur": 3.0, "head": ["Now the weekends", "look like this."], "hud": [3, 3100000, 4, 22000000], "voice": "Now the weekends look like this."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "One news headline sent my shares flying. Three years earlier I had $2,000 and a garage. Free on the App Store: Startup Legacy. #entrepreneur #stockmarket #brokentorich #startup #simulationgame"
+}

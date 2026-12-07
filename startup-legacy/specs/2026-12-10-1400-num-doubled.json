@@ -1,0 +1,14 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {"scene": "marketing", "dur": 3.0, "head": ["I doubled my ads.", "Profit went down."], "hud": [2, 300000, 2, 300000], "voice": "I doubled my ads. Profit went down."},
+  {"scene": "pnl", "dur": 3.2, "head": ["Marketing ate", "the whole month."], "args": {"rows": [["Revenue", 62000], ["Cost of goods", -12400], ["Wages + super", -21800], ["Rent", -5400], ["Marketing", -24000]]}, "hud": [2, 300000, 2, 280000], "voice": "Marketing ate the whole month."},
+  {"scene": "unit", "dur": 3.2, "head": ["Each new customer", "cost me $96."], "args": {"cac": "$96", "ltv": "$140", "payback": "11 months", "ratio": "1.5x", "foot": "Every $1 of ads brings back $1.50"}, "hud": [2, 280000, 2, 280000], "voice": "Each new customer cost me ninety six dollars."},
+  {"scene": "pricing", "dur": 2.9, "head": ["So I fixed the price", "and cut the ads."], "hud": [2, 280000, 2, 420000], "voice": "So I fixed the price and cut the ads."},
+  {"scene": "pnl", "dur": 3.2, "head": ["Next month:", "$18,700 profit."], "args": {"rows": [["Revenue", 71000], ["Cost of goods", -13500], ["Wages + super", -21800], ["Rent", -5400], ["Marketing", -8000], ["Tax", -3600]]}, "hud": [2, 420000, 3, 900000], "voice": "Next month, eighteen thousand profit."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you spot it? Startup Legacy."}
+ ],
+ "caption": "I doubled my marketing and profit went down. The cost per customer told me why. Would you spot it? Free on the App Store: Startup Legacy. #entrepreneur #marketing #smallbusiness #business #simulationgame"
+}

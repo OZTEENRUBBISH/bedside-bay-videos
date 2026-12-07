@@ -1,0 +1,14 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "follow_up_of": "6b0e6031cf30ce2bf044a07e",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["Year 1: noodles.", "Year 10? Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 1.8},
+  {"scene": "yacht", "dur": 3, "head": ["Dinner now:", "on a superyacht"], "hud": [4, 61000000, 4, 61000000], "photo_t": 2.6},
+  {"scene": "watch", "dur": 3, "head": ["On my wrist:", "solid gold"], "hud": [4, 61000000, 4, 61000000], "photo_t": 2.6},
+  {"scene": "cars", "dur": 3, "head": ["In the garage:", "a supercar for each day"], "hud": [4, 61000000, 4, 61000000], "photo_t": 2.6},
+  {"scene": "mansion", "car_in": false, "dur": 3, "head": ["And home:", "the view from the top"], "hud": [4, 61000000, 4, 61000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Year one was noodles in a broke room. Year ten: dinner on a superyacht, a gold watch and a garage full of supercars. Which comes first for you? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #entrepreneur #motivation #simulationgame"
+}
