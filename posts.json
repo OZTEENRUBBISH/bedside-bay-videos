@@ -889,10 +889,10 @@
   "script": "kit/variants/b2r_19_same_day.py",
   "music": "bright",
   "buffer_id": "6b0a5ae8eada83daa6c5bb1f",
-  "views": 206,
-  "likes": 4,
-  "avg_watch_s": 7.0,
-  "metrics_as_of": "2026-11-29T18:42Z"
+  "views": 714,
+  "likes": 14,
+  "avg_watch_s": 6.23,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-11-29",
@@ -910,10 +910,10 @@
   "case_id": "joan-harper",
   "script": "kit/variants/case_photos_07_clues.py",
   "buffer_id": "6b0a5ae923fb5b77001c665e",
-  "views": 74,
-  "likes": 0,
-  "avg_watch_s": 2.6,
-  "metrics_as_of": "2026-11-29T18:42Z"
+  "views": 230,
+  "likes": 1,
+  "avg_watch_s": 8.48,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-11-30",
@@ -926,7 +926,11 @@
   "hook": "Dr John Smith's wish list. Day 1. (a torn notebook page taped to the broke Intern's wall lists A real bed, A car that starts, A gold watch, The mansion; each promotion puts the thing beside him and lands a tick and strike-through on that line; List complete.)",
   "script": "kit/variants/b2r_21_wishlist.py",
   "music": "upbeat",
-  "buffer_id": "6b0a5aea2a2e4f66cafcb82a"
+  "buffer_id": "6b0a5aea2a2e4f66cafcb82a",
+  "views": 172,
+  "likes": 2,
+  "avg_watch_s": 2.49,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-11-30",
@@ -940,7 +944,11 @@
   "case_id": "ethan-brooks",
   "script": "kit/variants/case_10_handover.py",
   "music": "tense",
-  "buffer_id": "6b0a5aebeada83daa6c5bc99"
+  "buffer_id": "6b0a5aebeada83daa6c5bc99",
+  "views": 640,
+  "likes": 6,
+  "avg_watch_s": 4.78,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-11-30",
@@ -957,7 +965,11 @@
   ],
   "hook": "4 numbers. One job. Can you guess them? (163, 4, 5, 4 as four giant colour blocks, then one full-colour slide per number: 163 patients, 4 moves, 5 ranks, 4 ways to play with Career first; a strip along the bottom fills in as you swipe)",
   "script": "kit/variants/fullgame_13_four_numbers_photos.py",
-  "buffer_id": "6b0a5aec23fb5b77001c674f"
+  "buffer_id": "6b0a5aec23fb5b77001c674f",
+  "views": 150,
+  "likes": 2,
+  "avg_watch_s": 2.91,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-01",
@@ -971,7 +983,11 @@
   "case_id": "kai-tanaka",
   "script": "kit/variants/case_11_lights_on.py",
   "music": "upbeat",
-  "buffer_id": "6b0a5aeceada83daa6c5bcf0"
+  "buffer_id": "6b0a5aeceada83daa6c5bcf0",
+  "views": 646,
+  "likes": 8,
+  "avg_watch_s": 4.73,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-01",
@@ -984,7 +1000,11 @@
   "hook": "How far would you get in the ER? (the game as one hospital corridor scrolling past Dr John Smith as he jogs from the START line: 163 patients in curtained bays, 4 moves as four doors, 5 ranks as five doors with his outfit upgrading, 4 ways to play as hanging signs with Career marked START HERE)",
   "script": "kit/variants/fullgame_14_corridor.py",
   "music": "upbeat",
-  "buffer_id": "6b0a5aed2a2e4f66cafcb956"
+  "buffer_id": "6b0a5aed2a2e4f66cafcb956",
+  "views": 607,
+  "likes": 14,
+  "avg_watch_s": 5.97,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-01",
@@ -1001,7 +1021,11 @@
   ],
   "hook": "What's in Dr John Smith's bag? Every rank. (top-down flat-lay per rank with taped labels: worn backpack with a bus pass and 2 coins, gym duffel, messenger bag, leather satchel, designer briefcase with supercar key, gold watch and mansion keys; the career card climbing)",
   "script": "kit/variants/b2r_20_bag_photos.py",
-  "buffer_id": "6b0a5aee23fb5b77001c67b7"
+  "buffer_id": "6b0a5aee23fb5b77001c67b7",
+  "views": 376,
+  "likes": 1,
+  "avg_watch_s": 5.47,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-02",
@@ -1014,7 +1038,11 @@
   "hook": "The whole game in 12 seconds. Go. (a speed-run against a stopwatch: a timer bar under the brand pill runs from 12.0 to 0.0 in real time, turning gold then red, while four number cards go by: 163 patients with faces popping in, 4 moves, 5 ranks with Dr John Smith climbing five steps, 4 ways to play with Career marked START HERE; ends on TIME!)",
   "script": "kit/variants/fullgame_15_stopwatch.py",
   "music": "tense",
-  "buffer_id": "6b0ba9ab5e276ead9ffcaa0d"
+  "buffer_id": "6b0ba9ab5e276ead9ffcaa0d",
+  "views": 610,
+  "likes": 18,
+  "avg_watch_s": 6.15,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-02",
@@ -1027,7 +1055,11 @@
   "hook": "Dr John Smith's shoes at every rank. (a zoom lens on his feet beside him, upgrading rank by rank: taped-up sneakers with the sole peeling, coffee-stained hospital clogs, fresh running shoes, polished leather lace-ups, handmade loafers with gold buckles on marble; room, outfit and career card upgrade too)",
   "script": "kit/variants/b2r_22_shoes.py",
   "music": "upbeat",
-  "buffer_id": "6b0ba9ab64285fb337614a0c"
+  "buffer_id": "6b0ba9ab64285fb337614a0c",
+  "views": 603,
+  "likes": 17,
+  "avg_watch_s": 7.48,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-02",
@@ -1044,7 +1076,11 @@
   "hook": "How urgent is this? Triage 1 to 5. Guess. (quote first: the patient's words in a speech bubble over five triage buttons; slide 2 the patient card, slide 3 reveals Triage 4 and the difficulty, slide 4 Now the hard part: locked diagnosis and the four moves)",
   "case_id": "mark-duval",
   "script": "kit/variants/case_photos_08_triage_guess.py",
-  "buffer_id": "6b0ba9ac5d4376bde302e120"
+  "buffer_id": "6b0ba9ac5d4376bde302e120",
+  "views": 177,
+  "likes": 2,
+  "avg_watch_s": 4.1,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-03",
@@ -1061,7 +1097,11 @@
   ],
   "hook": "Dr John Smith's front door. Every rank. (one front door per rank with him standing beside it: apartment 4B with a RENT DUE notice and three locks, a shared apartment with four names on the buzzer, his own blue door with SMITH on the mailbox, a green door with a brass knocker, the mansion's black and gold double doors; photo set moved to 6am for the photo-slot test)",
   "script": "kit/variants/b2r_23_door_photos.py",
-  "buffer_id": "6b0cfbeaccd88670285d8397"
+  "buffer_id": "6b0cfbeaccd88670285d8397",
+  "views": 190,
+  "likes": 3,
+  "avg_watch_s": 4.63,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-03",
@@ -1074,7 +1114,11 @@
   "hook": "Bay 6 just pressed the call button. (quote first: the patient's words in a speech bubble from the first frame under a bedside call button being pressed and a flashing BAY 6 call light; then his portrait with the quote read word by word, the four moves as four big buttons on a bedside panel: Which one first?)",
   "case_id": "josh-nguyen",
   "script": "kit/variants/case_12_call_button.py",
-  "buffer_id": "6b0cfbea3e3c740122171e64"
+  "buffer_id": "6b0cfbea3e3c740122171e64",
+  "views": 390,
+  "likes": 6,
+  "avg_watch_s": 6.16,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-03",
@@ -1086,7 +1130,11 @@
   ],
   "hook": "Your locker is ready. Day 1, Dr John Smith. (the game found inside a new doctor's staff locker: the door with his INTERN name plate swings open, today's list of 163 patients with every diagnosis blank, the 4 moves as tags on the rail, the name plate reprinted through 5 ranks, the 4 modes as stickers with Career marked START HERE)",
   "script": "kit/variants/fullgame_16_locker.py",
-  "buffer_id": "6b0cfbebf3fb620256994258"
+  "buffer_id": "6b0cfbebf3fb620256994258",
+  "views": 484,
+  "likes": 8,
+  "avg_watch_s": 5.85,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-04",
@@ -1098,7 +1146,11 @@
   ],
   "hook": "Dr John Smith's desk at every rank. (planned extra from the 30 Nov review, in the style of the window video, replacing the Case slot: one place per rank with the rank name as the headline: a cardboard box with a borrowed textbook, a shared desk buried in sticky notes and cold coffee, his own desk and mug, dark wood with a brass lamp and a diploma, a marble desk with a gold ED DIRECTOR name plate in front of the skyline; music bright)",
   "script": "kit/variants/b2r_24_desk.py",
-  "buffer_id": "6b0e4c72cf30ce2bf03cd694"
+  "buffer_id": "6b0e4c72cf30ce2bf03cd694",
+  "views": 327,
+  "likes": 1,
+  "avg_watch_s": 5.43,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-04",
@@ -1115,7 +1167,11 @@
   ],
   "hook": "Day 1 in the ER. Here's the map. (the game as a hospital wayfinding map with a red YOU ARE HERE pin: four colour-coded rooms seen from above, Room A waiting room 163 patients, Room B treatment bays 4 moves, Room C staff stairs 5 ranks, Room D the doors 4 ways to play with Career marked START HERE; a mini-map moves the pin as you swipe; photo set at 2pm for the photo-slot test)",
   "script": "kit/variants/fullgame_17_map_photos.py",
-  "buffer_id": "6b0e4c7210c83b182a8e434f"
+  "buffer_id": "6b0e4c7210c83b182a8e434f",
+  "views": 138,
+  "likes": 0,
+  "avg_watch_s": 4.44,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-04",
@@ -1127,7 +1183,11 @@
   ],
   "hook": "The broke Intern looks in the mirror. (the real Dr John Smith stays in his bare Day 1 room while the standing mirror shows who he becomes: a shine sweeps the glass on every cut and the reflection is promoted, Resident 1 promotion away, Registrar 2, Consultant 3, ED Director 4, then Same doctor.; music upbeat)",
   "script": "kit/variants/b2r_25_mirror.py",
-  "buffer_id": "6b0e4c7348bc0a8b6edc9c0e"
+  "buffer_id": "6b0e4c7348bc0a8b6edc9c0e",
+  "views": 601,
+  "likes": 10,
+  "avg_watch_s": 7.37,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-05",
@@ -1139,7 +1199,11 @@
   ],
   "hook": "Four drawers. The whole job is inside. (the game as the four drawers of a red ER cart: the cart rolls in beside Dr John Smith with its drawers rattling, then each drawer is pulled open and seen from above: drawer 1 the 163 patients as faces with triage dots and +152 more, drawer 2 the four moves, drawer 3 five rank badges lighting up Intern to ED Director while his outfit upgrades, drawer 4 the four ways to play with Career in gold; music tense)",
   "script": "kit/variants/fullgame_18_cart.py",
-  "buffer_id": "6b0f9f6ac64318af5269d7f4"
+  "buffer_id": "6b0f9f6ac64318af5269d7f4",
+  "views": 183,
+  "likes": 1,
+  "avg_watch_s": 3.96,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-05",
@@ -1156,7 +1220,11 @@
   ],
   "hook": "Dr John Smith's keys. Every rank. (one key ring per rank hanging by the door: one worn 4B key and a bike-lock key on a bent nail, hook 3 of 4 in the shared apartment with a 2A tag and staff locker tag, his own front door 27 with a first car key, a brass key with a car remote and an office tag, then the gold set with the ED Director master key, a supercar key and a Smith Estate tag; photo set at 2pm per the photo-set slot test)",
   "script": "kit/variants/b2r_26_keys_photos.py",
-  "buffer_id": "6b0f9f6bf77e1a4f4aaec1fb"
+  "buffer_id": "6b0f9f6bf77e1a4f4aaec1fb",
+  "views": 121,
+  "likes": 0,
+  "avg_watch_s": 3.44,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-05",
@@ -1169,7 +1237,11 @@
   "hook": "How it started: Lucy was making the bed. How it's going: Bay 9. Your ER. (a before and after in two panels: an ordinary bedroom with the bed half made and a pillow in the air, an OW! burst, then a curtained bay with the patient in a hospital bed and her quote read word by word; the four moves slide in as four bars, Four moves. Your call.; music upbeat)",
   "case_id": "lucy-grant",
   "script": "kit/variants/case_13_started.py",
-  "buffer_id": "6b0f9f6c667b9591ec0d9f33"
+  "buffer_id": "6b0f9f6c667b9591ec0d9f33",
+  "views": 432,
+  "likes": 4,
+  "avg_watch_s": 6.67,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-06",
@@ -1181,7 +1253,11 @@
   ],
   "hook": "Dr John Smith's plant at every rank. (the climb told through the one plant he owns, growing out of its pot on every cut: a dead cactus in a noodle cup on a crate, the staff room's plastic plant with a DO NOT WATER note, his own fern still alive on a wooden stand, a fig tree in a brass pot, a palm tree indoors in a gold pot in front of the skyline; music upbeat)",
   "script": "kit/variants/b2r_27_plant.py",
-  "buffer_id": "6b10effef0f85dd52c5553b7"
+  "buffer_id": "6b10effef0f85dd52c5553b7",
+  "views": 396,
+  "likes": 8,
+  "avg_watch_s": 6.24,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-06",
@@ -1198,7 +1274,11 @@
   "hook": "Half an hour. Still bleeding. (the time in the patient's own quote as the hook: a wall clock with 30 minutes shaded red over the quote in a speech bubble; then the triage form on a clipboard with everything the game gives you and the diagnosis line stamped NOT GIVEN; Rated Beginner. So what's wrong with Bob? with Dr John Smith thinking; then a poll of the four moves as A, B, C, D: Which one first? Comment A, B, C or D; photo set at 2pm per the photo-set slot test)",
   "case_id": "bob-harris",
   "script": "kit/variants/case_photos_09_half_hour.py",
-  "buffer_id": "6b10efff6393f7b525dc7801"
+  "buffer_id": "6b10efff6393f7b525dc7801",
+  "views": 410,
+  "likes": 7,
+  "avg_watch_s": 5.27,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-06",
@@ -1210,7 +1290,11 @@
   ],
   "hook": "One hospital. Four floors. Tonight it's all yours. (the game as a hospital building at night seen from the street: the windows light up floor by floor and the ER roof sign flickers on while Dr John Smith waves from the pavement, then the camera climbs the wall and looks in through the lit windows: floor 1 the 163 patients with five real ones by first name and age and +158 more, floor 2 the four moves, floor 3 the four ways to play with Career in the big gold window, top floor the five ranks with one window each and the career card climbing; music bright)",
   "script": "kit/variants/fullgame_19_night.py",
-  "buffer_id": "6b10f0005b599d9ceaa95e72"
+  "buffer_id": "6b10f0005b599d9ceaa95e72",
+  "views": 127,
+  "likes": 2,
+  "avg_watch_s": 3.89,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-07",
@@ -1222,7 +1306,11 @@
   ],
   "hook": "Read the monitor. That's your whole job. (planned extra from the 30 Nov review, in the style of \"The board is full\" and \"Your ER just opened\", replacing the Case slot: the whole game as the four readout lines of a bedside monitor that switches on in a dark bay while Dr John Smith points at it, each line a labelled game fact, not a vital sign: PATIENTS 163, MOVES 4, RANKS 5, MODES 4; then the screen zooms to one line per scene: seven patient faces with +156 more and DIAGNOSIS: NOT GIVEN, the four moves, signal bars lighting from Intern to ED Director with his outfit upgrading, Career as a gold START HERE card with the other three modes; music tense)",
   "script": "kit/variants/fullgame_20_monitor.py",
-  "buffer_id": "6b139362eaa13026b63bb7f1"
+  "buffer_id": "6b139362eaa13026b63bb7f1",
+  "views": 83,
+  "likes": 1,
+  "avg_watch_s": 5.69,
+  "metrics_as_of": "2026-12-07T01:17Z"
  },
  {
   "date": "2026-12-07",
@@ -1336,5 +1424,47 @@
   "hook": "Bored tonight? Here's your prescription. (the game written on Dr John Smith's prescription pad, For: You, When: Tonight; one line per scene is written in blue ink with a drawing under it: 163 patients with DIAGNOSIS: NOT GIVEN, 4 moves each, climb 5 ranks as a staircase he climbs, 4 ways to play with Career marked START HERE, then stamped PRICE: FREE and signed; a playful prop only, no medicine or health advice; music bright)",
   "script": "kit/variants/fullgame_23_prescription.py",
   "buffer_id": "6b14e3c91c202fc1dc527f0a"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-10/case-priya-sharma-skipped-the-line.mp4"
+  ],
+  "hook": "She just skipped the whole line. Triage 1. (the case arrives through the waiting room: four patients wait in line behind a rope with their triage numbers, then Priya flies over all of them to the front with a red Triage 1 badge while Dr John Smith waves her in, The line waits.; then a close-up with her quote read word by word in a speech bubble; then what the game gives you as four tiles, age, problem, triage, case level, and a fifth tile locked with a padlock: DIAGNOSIS; then the four moves as four round buttons lettered A to D round her portrait, Which one first? Comment A, B, C or D; second post for Priya Sharma, first was 15 Nov; music tense)",
+  "case_id": "priya-sharma",
+  "script": "kit/variants/case_15_skip_line.py",
+  "buffer_id": "6b163556214dac02093be350"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-1.jpg",
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-2.jpg",
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-3.jpg",
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-4.jpg",
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-5.jpg",
+   "posts/2026-12-10/full-game-24-which-doctor-are-you-6.jpg"
+  ],
+  "hook": "Which doctor are you? Pick your first move. (the four moves as a pick-one question: slide 1 four big cards lettered A to D, Talk, Examine, Tests, Treat, with Comment A, B, C or D; then one full-colour slide per pick with a playful nickname, The Listener, The Detective, The Scientist, The Fixer, and Dr John Smith one rank higher on each; last slide Plot twist: every patient needs all four, with 163 patients, 5 ranks Intern to ED Director, 4 ways to play starting with Career, Play free; a comment-poll photo set modelled on the Bob Harris poll, the best photo set of the 30 Nov to 6 Dec week)",
+  "script": "kit/variants/fullgame_24_which_doctor_photos.py",
+  "buffer_id": "6b163557c706e62d563006e5"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-10/broke-to-rich-31-alarm-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's alarm at every rank. (the climb told through what wakes him up and when: the clock by his bed rings in the middle of the frame, the sky in the window behind it gets lighter with every promotion and the career card climbs on every cut: Intern 4:30 AM on a cracked phone on a crate at night, Resident 5:15 AM on a plastic clock on a pile of textbooks, Registrar 6:00 AM on a clock radio at dawn, Consultant 7:00 AM on a sunrise lamp, ED Director no alarm at all with full morning over the skyline; times are illustrative; music bright)",
+  "script": "kit/variants/b2r_31_alarm.py",
+  "buffer_id": "6b16355833eb5c4cdc7104be"
  }
 ]

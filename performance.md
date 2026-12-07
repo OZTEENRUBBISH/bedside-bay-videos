@@ -1,21 +1,89 @@
 # bedside.bay performance
 
-Last weekly review: **2026-11-30** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-07.
+Last weekly review: **2026-12-07** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-14.
 
 ## Planned extras from this review (read before choosing models for a day)
 
 | Slot (Sydney) | Replaces | Extra to make | Status |
 |---|---|---|---|
-| Fri 4 Dec, 6:00am | Case video | Broke to Rich video in the style of "The view from his window at every rank" (771 views, 32 likes: one place or thing seen at every rank, the rank name as the headline), with a new place or object. 4 Dec then has Broke to Rich at 6am and 10pm: give the 10pm one a different treatment. | Done 1 Dec: "Dr John Smith's desk at every rank" queued for 6am; the 10pm post is the mirror video (a different treatment) |
-| Mon 7 Dec, 6:00am | Case video | Full Game video in the style of "The board is full" (561 views) and "Your ER just opened" (478): the whole game shown through one real ER object or place, spoken to "you", numbers on screen. 7 Dec then has Full Game at 6am and 2pm: give the 2pm one a different treatment. | Done 5 Dec: "Read the monitor. That's your whole job." queued for 6am (`kit/variants/fullgame_20_monitor.py`); the 2pm post is the photo set "5 things nobody tells you before Day 1 in the ER" (a different treatment) |
+| Sat 12 Dec, 6:00am | Broke to Rich video | Case video in the style of "Someone in bed 7 just said this." (646 views) and "He said one sentence." (640): the patient's own quote on screen from the very first frame, arriving word by word, before anything else is explained. Use the next patient posted longest ago (Chloe Marsh, 16 Nov). 12 Dec then has Case at 6am and 2pm: different patients and treatments (the 2pm Case post is that day's photo set). | To do |
+| Sun 13 Dec, 10:00pm | Broke to Rich video | Full Game video in the style of "The whole game in 12 seconds. Go." (610 views, 18 likes, 2 shares) and "How far would you get in the ER?" (607): a challenge put to the viewer with something moving the whole time (a timer, a run), the four numbers going by. 13 Dec then has Full Game at 2pm (that day's photo set) and 10pm: different treatments. | To do |
 
 All other slots follow the normal rotation in CLAUDE.md.
 
-**Photo-set slot test (3–9 Dec).** Every photo set in the review week went out at 10pm, so "photo sets do worse" and "10pm does worse" cannot be told apart. Until the next review, keep one photo set a day but move it off 10pm: on 3 Dec it is the 6am Broke to Rich post (queued: front door at every rank), and from 4 Dec it is whichever model holds the 2pm slot. 10pm gets a video. The next review should compare photo sets at 6am/2pm with videos at 10pm.
+**Photo sets: result of the slot test (3–9 Dec).** Moving the photo set off 10pm did not help: photo sets at 6am or 2pm on 3–6 Dec got 190, 138, 121 and 410 views (mean 215), while the videos that took the 10pm slot on 3–5 Dec got 484, 601 and 432 (mean 506). So the gap is the format, not the slot. The test is over: the daily photo set goes back to whichever model's turn it is (rotation Full Game, Broke to Rich, Case; Full Game on 10 Dec), in that model's normal slot. Only two photo sets passed 350 this week, and both ask the viewer something or show a flat-lay of objects: the Bob Harris poll ("Which one first? Comment A, B, C or D", 410) and the bag flat-lay (376). Build photo sets that way. **For Max:** photo sets get about half the views of videos (mean 223 against 469 this week, 246 against 456 the week before). The playbook asks for one a day; making that one every second or third day would probably lift total views. That is a change to CLAUDE.md, so it is left as it is until you say.
 
-**Case patients.** Bob Harris is queued for 6 Dec 2pm, so every patient in `kit/cases.json` has now had a Case post. From here, reuse the patients posted longest ago (starting with Graham Peters, 13 Nov) with a new hook, or ask Max for more cases from the game's library. Second round so far: Graham Peters (8 Dec 10pm, "They just called your name."); Megan Lewis (9 Dec 2pm, photo set "Triage just messaged you."); next longest ago are Priya Sharma (15 Nov) and Chloe Marsh (16 Nov).
+**Case patients.** Every patient in `kit/cases.json` has had a Case post. Second round so far: Graham Peters (8 Dec), Megan Lewis (9 Dec), Priya Sharma (10 Dec 6am, "She just skipped the whole line."). Next longest ago: Chloe Marsh (16 Nov), Clive Dunn (17 Nov), Nicole Barnes (18 Nov), Jack Thompson (19 Nov). More cases from the game's library would help: ask Max.
 
-The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is. No posts went out on 28 Nov at 6am or 2pm (no run on 25–27 Nov).
+The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is.
+
+## Review of 30 Nov–6 Dec (metrics from Buffer, updated 2026-12-07 01:17 UTC)
+
+21 posts, about 7,780 views in total (the week before: about 6,320 across 18 posts). The newest post (6 Dec 10pm) had about 14 hours of data and is listed but left out of the averages. The 7 Dec posts had little or no data yet.
+
+| Rank | Views | Likes | Avg watch | Posted (Sydney) | Model | Format | Hook |
+|---|---|---|---|---|---|---|---|
+| 1 | 646 | 8 | 4.7 s | 1 Dec 6am | Case | video | Someone in bed 7 just said this. (Kai Tanaka) |
+| 2 | 640 | 6 | 4.8 s | 30 Nov 2pm | Case | video | He said one sentence. (Ethan Brooks) |
+| 3 | 610 | 18 | 6.2 s | 2 Dec 6am | Full Game | video | The whole game in 12 seconds. Go. |
+| 4 | 607 | 14 | 6.0 s | 1 Dec 2pm | Full Game | video | How far would you get in the ER? |
+| 5 | 603 | 17 | 7.5 s | 2 Dec 2pm | Broke to Rich | video | Dr John Smith's shoes at every rank. |
+| 6 | 601 | 10 | 7.4 s | 4 Dec 10pm | Broke to Rich | video | The broke Intern looks in the mirror. |
+| 7 | 484 | 8 | 5.8 s | 3 Dec 10pm | Full Game | video | Your locker is ready. Day 1, Dr John Smith. |
+| 8 | 432 | 4 | 6.7 s | 5 Dec 10pm | Case | video | How it started: Lucy was making the bed. How it's going: Bay 9. Your ER. (Lucy Grant) |
+| 9 | 410 | 7 | 5.3 s | 6 Dec 2pm | Case | photos | Half an hour. Still bleeding. (Bob Harris) |
+| 10 | 396 | 8 | 6.2 s | 6 Dec 6am | Broke to Rich | video | Dr John Smith's plant at every rank. |
+| 11 | 390 | 6 | 6.2 s | 3 Dec 2pm | Case | video | Bay 6 just pressed the call button. (Josh Nguyen) |
+| 12 | 376 | 1 | 5.5 s | 1 Dec 10pm | Broke to Rich | photos | What's in Dr John Smith's bag? Every rank. |
+| 13 | 327 | 1 | 5.4 s | 4 Dec 6am | Broke to Rich | video | Dr John Smith's desk at every rank. |
+| 14 | 190 | 3 | 4.6 s | 3 Dec 6am | Broke to Rich | photos | Dr John Smith's front door. Every rank. |
+| 15 | 183 | 1 | 4.0 s | 5 Dec 6am | Full Game | video | Four drawers. The whole job is inside. |
+| 16 | 177 | 2 | 4.1 s | 2 Dec 10pm | Case | photos | How urgent is this? Triage 1 to 5. Guess. (Mark Duval) |
+| 17 | 172 | 2 | 2.5 s | 30 Nov 6am | Broke to Rich | video | Dr John Smith's wish list. Day 1. |
+| 18 | 150 | 2 | 2.9 s | 30 Nov 10pm | Full Game | photos | 4 numbers. One job. Can you guess them? |
+| 19 | 138 | 0 | 4.4 s | 4 Dec 2pm | Full Game | photos | Day 1 in the ER. Here's the map. |
+| 20 | 127 | 2 | 3.9 s | 6 Dec 10pm | Full Game | video | One hospital. Four floors. Tonight it's all yours. About 14 h of data |
+| 21 | 121 | 0 | 3.4 s | 5 Dec 2pm | Broke to Rich | photos | Dr John Smith's keys. Every rank. |
+
+Late numbers for the week before: "Same 24 hours. Intern vs ED Director." (29 Nov 2pm) grew from 206 to 714 views, which makes it that week's second-best post; "3 clues. 1 patient." (29 Nov 10pm) grew from 74 to 230.
+
+### By model (20 posts with about a day of data or more)
+
+| Model | Posts | Mean views | Median | Notes |
+|---|---|---|---|---|
+| Case | 6 | 449 | 421 | The two best posts of the week (646, 640), both quote-first videos. Its four videos average 527; its two photo sets 294. |
+| Full Game | 6 | 362 | 334 | Three videos above 480 (12 seconds 610, corridor 607, locker 484) and the most likes and the only shares; the cart drawers video missed (183) and both photo sets were the week's weakest (150, 138). |
+| Broke to Rich | 8 | 348 | 352 | Shoes (603) and the mirror (601) did well; the wish list (172) and two of three photo sets (190, 121) did not. Its five videos average 420. |
+
+### By format and slot (same 20 posts)
+
+| Group | Posts | Mean views | Median |
+|---|---|---|---|
+| Videos | 13 | 469 | 484 |
+| Photo sets | 7 | 223 | 177 |
+| 6am | 7 | 361 | 327 |
+| 2pm | 7 | 416 | 410 |
+| 10pm | 6 | 370 | 404 |
+| 6am videos | 6 | 389 | 362 |
+| 2pm videos | 4 | 560 | 605 |
+| 10pm videos | 3 | 506 | 484 |
+
+### What this says, and how sure it is
+
+- Views per post rose again, from about 350 to about 370, and six posts passed 600 (two did the week before). Still 20 posts, so these are leads, not rules.
+- The format gap is now clear of the slot: videos average about twice what photo sets do in every slot. With photo sets taken out, the three slots are close (389, 560, 506), and 6am is no longer the best slot.
+- Case led for the first time. What the two winners share is the patient's quote on screen from the first frame with almost nothing else ("Someone in bed 7 just said this.", "He said one sentence."). Case videos that open on a device instead (call button 390, how it started 432) did less.
+- Full Game works when it challenges the viewer and keeps moving (12 seconds, How far would you get: both about 610 with 14 to 18 likes). A static object holding the four numbers was hit and miss (locker 484, cart drawers 183).
+- Broke to Rich "one thing at every rank" is settling lower than its early highs: shoes 603, plant 396, desk 327 (after window 771 and eats 773). The mirror video (601), a different treatment, matched the best of them. Vary the treatment more often rather than only the object.
+- Weakest model: Broke to Rich, narrowly (mean 348 against 362 for Full Game), and mostly because it carried three photo sets. It gives up two video slots to the extras above. If the models stay this close next week, skip the swap.
+- The extras from the 30 Nov review: the desk video got 327 (below the model's video average); the monitor video (7 Dec 6am) had 83 views after about six hours.
+
+### Extras planned at the 30 Nov review (all done)
+
+| Slot (Sydney) | Replaces | Extra to make | Status |
+|---|---|---|---|
+| Fri 4 Dec, 6:00am | Case video | Broke to Rich video in the style of "The view from his window at every rank" (771 views), with a new place or object. | Done 1 Dec: "Dr John Smith's desk at every rank" (327 views) |
+| Mon 7 Dec, 6:00am | Case video | Full Game video in the style of "The board is full" (561 views) and "Your ER just opened" (478). | Done 5 Dec: "Read the monitor. That's your whole job." (`kit/variants/fullgame_20_monitor.py`) |
 
 ## Review of 23–29 Nov (metrics from Buffer, updated 2026-11-29 18:42 UTC)
 
