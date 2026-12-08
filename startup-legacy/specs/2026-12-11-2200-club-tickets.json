@@ -1,0 +1,14 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "clubmoney", "dur": 3.2, "head": ["I raised ticket", "prices. Mistake?"], "hud": [3, 5400000, 3, 5100000], "voice": "I raised ticket prices. Big mistake?"},
+  {"scene": "stadium", "dur": 3.0, "head": ["Game one:", "0-2. Boos."], "args": {"score": [0, 2], "opp": "Glenvarra"}, "hud": [3, 5100000, 3, 4900000], "voice": "Game one. We lost, two nil."},
+  {"scene": "club", "dur": 3.2, "head": ["But tickets, merch", "and TV kept coming."], "hud": [3, 4900000, 3, 7600000], "voice": "But the money kept coming."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Then the star", "signing: 3-1."], "args": {"score": [3, 1], "opp": "Esterbrae"}, "hud": [3, 7600000, 4, 9800000], "voice": "Then our star signing scored twice."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Mistake? We won", "the league."], "hud": [4, 9800000, 4, 13400000], "voice": "Mistake? We won the league."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you raise them? Startup Legacy."}
+ ],
+ "caption": "I raised ticket prices, lost game one to boos, kept the money coming, signed a star and won the league. Would you raise them? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame"
+}

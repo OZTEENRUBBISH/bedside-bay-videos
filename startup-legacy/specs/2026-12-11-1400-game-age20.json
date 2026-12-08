@@ -1,0 +1,14 @@
+{
+ "model": "Full Game",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["Age 20: $2,000.", "29 industries."], "hud": [0, 2000, 0, 2000], "voice": "Age twenty. Two thousand dollars. Now what?"},
+  {"scene": "garage", "dur": 3.0, "head": ["Set your price", "and ad spend."], "hud": [1, 2000, 1, 46000], "voice": "You set the price and the ad spend."},
+  {"scene": "trading", "dur": 3.0, "head": ["Shares react", "to the news."], "hud": [2, 46000, 2, 910000], "voice": "The share market reacts to the news."},
+  {"scene": "office", "dur": 3.0, "head": ["Hire staff. Buy", "whole businesses."], "hud": [2, 910000, 3, 4800000], "voice": "Hire staff. Buy whole businesses."},
+  {"scene": "jet", "dur": 3.0, "head": ["Private jet?", "It's in the shop."], "hud": [3, 4800000, 4, 23000000], "voice": "A private jet? It's in the shop."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Age 20 with $2,000 and 29 industries to pick from. Set prices and ad spend, ride a share market that reacts to news, hire staff, buy businesses and shop for a private jet. Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #startup #simulationgame"
+}

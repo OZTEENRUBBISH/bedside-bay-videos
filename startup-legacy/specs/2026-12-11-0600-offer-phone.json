@@ -1,0 +1,99 @@
+{
+ "model": "Job Offer",
+ "format": "photos",
+ "style": "bright",
+ "follow_up_of": "6b12540ca18c5738a01b1b7d",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3,
+   "head": [
+    "Broke at 25.",
+    "Then my phone rang."
+   ],
+   "hud": [
+    0,
+    900,
+    0,
+    900
+   ],
+   "photo_t": 2.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Offer 1: it",
+    "needed a phone."
+   ],
+   "args": {
+    "title": "Sales Associate",
+    "pay": "$3,800 / month",
+    "who": "Requires: a phone",
+    "tag_": "OFFER 1"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Offer 2: it needed",
+    "a private jet."
+   ],
+   "args": {
+    "title": "Global Sales Director",
+    "pay": "$27,500 / month",
+    "who": "Requires: jet charter",
+    "tag_": "OFFER 2"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Offer 3: a",
+    "headhunter called."
+   ],
+   "args": {
+    "title": "Chief Executive Officer",
+    "pay": "$72,000 / month",
+    "who": "Headhunter: proven record",
+    "tag_": "HEADHUNTER"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "ladder",
+   "dur": 3,
+   "head": [
+    "$3,800 to",
+    "$72,000 a month."
+   ],
+   "args": {
+    "roles": [
+     [
+      "Sales Associate",
+      "$3,800/mo"
+     ],
+     [
+      "Global Sales Director",
+      "$27,500/mo"
+     ],
+     [
+      "CEO",
+      "$72,000/mo"
+     ]
+    ]
+   },
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "Broke at 25, then my phone rang: one offer needed a phone, one needed a private jet, and a headhunter brought the CEO chair. Which would you take first? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame"
+}
