@@ -1466,5 +1466,47 @@
   "hook": "Dr John Smith's alarm at every rank. (the climb told through what wakes him up and when: the clock by his bed rings in the middle of the frame, the sky in the window behind it gets lighter with every promotion and the career card climbs on every cut: Intern 4:30 AM on a cracked phone on a crate at night, Resident 5:15 AM on a plastic clock on a pile of textbooks, Registrar 6:00 AM on a clock radio at dawn, Consultant 7:00 AM on a sunrise lamp, ED Director no alarm at all with full morning over the skyline; times are illustrative; music bright)",
   "script": "kit/variants/b2r_31_alarm.py",
   "buffer_id": "6b16355833eb5c4cdc7104be"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-11/full-game-25-true-or-false.mp4"
+  ],
+  "hook": "True or false? ER edition. (a four-question quiz put to the viewer: each statement sits on a card while a fuse bar burns down, a countdown pulses and the TRUE / FALSE buttons wobble, then a stamp slams on and the answer pops in: This ER has 163 patients TRUE, Someone tells you the diagnosis FALSE with the 4 moves, You start as an Intern TRUE with the 5 ranks, There's only one way to play FALSE with the 4 modes; end card Free to play? True.; music bright)",
+  "script": "kit/variants/fullgame_25_true_false.py",
+  "buffer_id": "6b1787202b7208a76146b5c7"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-1.jpg",
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-2.jpg",
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-3.jpg",
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-4.jpg",
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-5.jpg",
+   "posts/2026-12-11/broke-to-rich-32-guess-his-rank-pockets-6.jpg"
+  ],
+  "hook": "Guess his rank. Dr John Smith just emptied his pockets. (a guessing game on a top-down flat-lay, built the way the 7 Dec review found works for photo sets: slide 1 shows one tray of pocket contents with the rank hidden and asks for a guess in the comments; slides 2 to 6 empty his pockets at every rank on a new tray: Intern 2 coins, a free-noodles coupon, a borrowed pen and lint; Resident a to-do sticky note, pen torch, oat bar and 3 pens; Registrar trauma shears, a full coffee card, a car key and tape, marked This was slide 1; Consultant fountain pen, his own business cards, reading glasses and mints; ED Director an all-access card, supercar key, valet ticket and sunglasses with the Play free button; props and bank amounts are illustrative)",
+  "script": "kit/variants/b2r_32_pockets_photos.py",
+  "buffer_id": "6b1787212b7208a76146b62f"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-11/case-clive-dunn-nine-words.mp4"
+  ],
+  "hook": "Clive, 69, just said: 9 words. That's all you get. (quote first and nothing else: on a bright gold screen the patient's exact words slam in one at a time in giant type from the first frame while a counter ticks up to 9 WORDS; then his card with problem, triage and level; then 9 words, 4 moves with Dr John Smith; then a gold scoreboard: 9 words from Clive, 4 moves for you, 0 hints, DIAGNOSIS: NOT GIVEN; second post for Clive Dunn, first was 17 Nov; music tense)",
+  "case_id": "clive-dunn",
+  "script": "kit/variants/case_16_nine_words.py",
+  "buffer_id": "6b1787228f7a00e624f35edd"
  }
 ]
