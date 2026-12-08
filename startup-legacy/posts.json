@@ -2554,7 +2554,8 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.98,
-  "metrics_at": "2026-12-08 16:44 Sydney (Buffer refreshed 12:13)"
+  "metrics_at": "2026-12-08 16:44 Sydney (Buffer refreshed 12:13)",
+  "followed_up": "6b179a0a7206e7ff62095cde"
  },
  {
   "date": "2026-12-07",
@@ -2838,5 +2839,79 @@
    "cta"
   ],
   "buffer_id": "6b16489685735df213988633"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "photos",
+  "style": "bright",
+  "style_group": 2,
+  "spec": "specs/2026-12-11-0600-offer-phone.json",
+  "files": [
+   "posts/2026-12-11/offer-phone/slide-1.jpg",
+   "posts/2026-12-11/offer-phone/slide-2.jpg",
+   "posts/2026-12-11/offer-phone/slide-3.jpg",
+   "posts/2026-12-11/offer-phone/slide-4.jpg",
+   "posts/2026-12-11/offer-phone/slide-5.jpg",
+   "posts/2026-12-11/offer-phone/slide-6.jpg"
+  ],
+  "hook": "Broke at 25. Then my phone rang.",
+  "scenes": [
+   "broke",
+   "offer",
+   "offer",
+   "offer",
+   "ladder",
+   "cta"
+  ],
+  "buffer_id": "6b179a0a7206e7ff62095cde",
+  "follow_up_of": "6b12540ca18c5738a01b1b7d",
+  "note": "Follow-up of winner 'Broke at 23. Then 3 offers came.' (747 views after 35 h, 4.3x the 172 median of posts live 24 h+); same broke-room opener, offer-by-offer slides and ladder, new roles (phone, jet charter, headhunter CEO). Sits in the day's own Job Offer slot; photo set moved from 2pm to 6am to match the winner's format."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "video",
+  "style": "bright",
+  "style_group": 1,
+  "spec": "specs/2026-12-11-1400-game-age20.json",
+  "files": [
+   "posts/2026-12-11/game-age20.mp4"
+  ],
+  "hook": "Age 20: $2,000. 29 industries.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "office",
+   "jet",
+   "cta"
+  ],
+  "buffer_id": "6b179a0ba28b87b0a41aa2b1",
+  "note": "Full Game told with the age-timeline opener that wins for Broke to Rich."
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 2,
+  "spec": "specs/2026-12-11-2200-club-tickets.json",
+  "files": [
+   "posts/2026-12-11/club-tickets.mp4"
+  ],
+  "hook": "I raised ticket prices. Mistake?",
+  "scenes": [
+   "clubmoney",
+   "stadium",
+   "club",
+   "stadium",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b179a0be9a01f6c1ca2aa7f"
  }
 ]
