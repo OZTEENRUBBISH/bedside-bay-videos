@@ -1,0 +1,14 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "pricing", "dur": 3.0, "head": ["I raised my price.", "Customers left."], "hud": [2, 350000, 2, 350000], "voice": "I raised my price. Customers left."},
+  {"scene": "pnl", "dur": 3.1, "head": ["And my profit?", "It went up."], "args": {"rows": [["Revenue", 84000], ["Cost of goods", -14000], ["Wages + super", -22400], ["Rent", -5800], ["Marketing", -9000], ["Tax", -6800]]}, "hud": [2, 350000, 2, 380000], "voice": "And my profit? It went up."},
+  {"scene": "unit", "dur": 3.2, "head": ["Fewer customers.", "Worth way more."], "args": {"cac": "$52", "ltv": "$610", "payback": "3 months", "ratio": "11.7x", "foot": "Every $1 of ads brings back $11.70"}, "hud": [2, 380000, 2, 380000], "voice": "Fewer customers. Worth way more."},
+  {"scene": "marketing", "dur": 2.9, "head": ["So the extra went", "into marketing."], "hud": [2, 380000, 2, 520000], "voice": "So the extra went into marketing."},
+  {"scene": "pnl", "dur": 3.2, "head": ["Six months later:", "$41,300 a month."], "args": {"rows": [["Revenue", 138000], ["Cost of goods", -23000], ["Wages + super", -31600], ["Rent", -5800], ["Marketing", -24000], ["Tax", -12300]]}, "hud": [2, 520000, 3, 1100000], "voice": "Six months later, forty one grand a month."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you raise it? Startup Legacy."}
+ ],
+ "caption": "I raised my price and lost customers, but profit went up. Then I put the extra into marketing. Would you raise yours? Free on the App Store: Startup Legacy. #entrepreneur #pricing #smallbusiness #business #simulationgame"
+}

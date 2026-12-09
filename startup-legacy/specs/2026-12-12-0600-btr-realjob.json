@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["They said:", "get a real job."], "hud": [0, 2000, 0, 2000], "voice": "They said, get a real job."},
+  {"scene": "garage", "dur": 2.9, "head": ["So I built one.", "In my garage."], "hud": [0, 2000, 1, 30000], "toasts": [[0.7, 2.3, "First sale", "+$120"]], "voice": "So I built one. In my garage."},
+  {"scene": "office", "dur": 2.9, "head": ["Year 3:", "twelve staff."], "hud": [1, 30000, 2, 650000], "voice": "Year three. Twelve staff."},
+  {"scene": "trading", "dur": 3.0, "head": ["Year 6: the share", "market paid off."], "hud": [2, 650000, 3, 4200000], "voice": "Year six. The share market paid off."},
+  {"scene": "jet", "dur": 3.1, "head": ["Year 9: they asked", "for a ride."], "hud": [3, 4200000, 4, 18000000], "voice": "Year nine. They asked for a ride."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "They told me to get a real job, so I built one in my garage. By year nine they wanted a ride on the jet. Free on the App Store: Startup Legacy. #entrepreneur #brokentorich #startup #motivation #simulationgame"
+}

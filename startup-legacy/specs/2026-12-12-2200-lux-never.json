@@ -1,0 +1,13 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["Me at 22: I'll never", "waste money. Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 1.8},
+  {"scene": "watch", "dur": 3, "head": ["Exhibit A:", "a solid gold watch"], "hud": [4, 54000000, 4, 54000000], "photo_t": 2.6},
+  {"scene": "cars", "dur": 3, "head": ["Exhibit B:", "a supercar. Then three."], "hud": [4, 54000000, 4, 54000000], "photo_t": 2.6},
+  {"scene": "jet", "dur": 3, "head": ["Exhibit C:", "my own private jet"], "hud": [4, 54000000, 4, 54000000], "photo_t": 2.6},
+  {"scene": "yacht", "dur": 3, "head": ["Exhibit D:", "a superyacht. Oops."], "hud": [4, 54000000, 4, 54000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "At 22 I swore I'd never waste money. Then came a gold watch, supercars, a private jet and a superyacht. Which would break your rule first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #entrepreneur #simulationgame"
+}
