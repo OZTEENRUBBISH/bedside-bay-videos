@@ -1508,5 +1508,48 @@
   "case_id": "clive-dunn",
   "script": "kit/variants/case_16_nine_words.py",
   "buffer_id": "6b1787228f7a00e624f35edd"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-12/case-chloe-marsh-listen.mp4"
+  ],
+  "hook": "Chloe, 28, just walked in. Listen. (planned extra from the 7 Dec review, replacing the Broke to Rich slot: the patient's quote on screen from the first frame, one word at a time on a big tilting card that changes colour with each word, a row of dots filling up and the sentence building underneath while Dr John Smith listens; the card turns dark: Now what?; then her card with problem, triage and level; She talked. Your turn. 4 moves as a 2x2 of coloured tiles; Dr John Smith under three question marks: Nobody tells you the diagnosis; end card Chloe is still talking. Go and listen.; second post for Chloe Marsh, first was 16 Nov; music upbeat)",
+  "case_id": "chloe-marsh",
+  "script": "kit/variants/case_17_listen.py",
+  "buffer_id": "6b18d8adee4647a4ea58d675"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-12/case-nicole-barnes-who-first-1.jpg",
+   "posts/2026-12-12/case-nicole-barnes-who-first-2.jpg",
+   "posts/2026-12-12/case-nicole-barnes-who-first-3.jpg",
+   "posts/2026-12-12/case-nicole-barnes-who-first-4.jpg",
+   "posts/2026-12-12/case-nicole-barnes-who-first-5.jpg",
+   "posts/2026-12-12/case-nicole-barnes-who-first-6.jpg"
+  ],
+  "hook": "3 patients. All Triage 2. Who do you see first? (a question put to the viewer, as the 7 Dec review found works for photo sets: slide 1 shows three real patients as numbered cards, Graham Peters, Nicole Barnes and Clive Dunn, all Triage 2, and asks for a comment 1, 2 or 3, with no answer given; slide 2 Say you pick number 2: Nicole Barnes, 44, Headache, Triage 2, Level Hard; slide 3 her quote giant on gold; slide 4 Meanwhile, 1 and 3 are still waiting, with their own quotes and a DIAGNOSIS: NOT GIVEN stamp for any of the three; slide 5 Every patient gets the same 4 moves; slide 6 end card All three are waiting; second post for Nicole Barnes, first was 18 Nov)",
+  "case_id": "nicole-barnes",
+  "script": "kit/variants/case_photos_11_who_first.py",
+  "buffer_id": "6b18d8bb94ff6218563db5f9"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-12/full-game-26-unboxing-an-er.mp4"
+  ],
+  "hook": "Unboxing an entire ER. (the game as a parcel addressed to Dr John Smith: the taped box shakes on a table while he waits behind it, the tape peels off, then things fly out of the open box scene by scene: 163 patients as real faces while a counter runs up, with Nobody tells you the diagnosis; 4 moves per patient as coloured tiles; 5 ranks to climb as a staircase of badges with ED Director in gold; 4 ways to play as tickets with Career in gold marked Start here; end card The whole ER is in the box. Open it as Dr John Smith.; music bright)",
+  "script": "kit/variants/fullgame_26_unboxing.py",
+  "buffer_id": "6b18d8bb9deff8d778e80a36"
  }
 ]
