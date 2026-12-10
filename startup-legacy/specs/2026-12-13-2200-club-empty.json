@@ -1,0 +1,14 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["My stadium was", "half empty."], "args": {"score": [0, 0], "opp": "Sandrevale"}, "hud": [3, 4200000, 3, 4100000], "voice": "My stadium was half empty."},
+  {"scene": "clubmoney", "dur": 3.0, "head": ["So I signed", "one star player."], "hud": [3, 4100000, 3, 3600000], "voice": "So I signed one star player."},
+  {"scene": "stadium", "dur": 3.0, "head": ["His debut:", "4-1."], "args": {"score": [4, 1], "opp": "Corvenhall"}, "hud": [3, 3600000, 3, 4500000], "voice": "His debut? Four one."},
+  {"scene": "club", "dur": 3.2, "head": ["Tickets, sponsors,", "shirts: all up."], "hud": [3, 4500000, 4, 8200000], "voice": "Tickets, sponsors and shirts. All up."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Full stadium.", "Then the title."], "hud": [4, 8200000, 4, 11500000], "voice": "Full stadium. Then the title."},
+  {"scene": "cta", "dur": 3.4, "voice": "Who would you sign? Startup Legacy."}
+ ],
+ "caption": "My stadium was half empty, so I signed one star. Fans came back, the money climbed and we lifted the title. Who would you sign? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #transfer #simulationgame"
+}

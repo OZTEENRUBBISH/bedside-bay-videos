@@ -1,0 +1,102 @@
+{
+ "model": "Job Offer",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "ladder",
+   "dur": 3,
+   "head": [
+    "Every job I took,",
+    "Analyst to CEO."
+   ],
+   "args": {
+    "roles": [
+     [
+      "Junior Analyst",
+      "$4,100/mo"
+     ],
+     [
+      "Account Manager",
+      "$7,900/mo"
+     ],
+     [
+      "Regional Manager",
+      "$16,000/mo"
+     ],
+     [
+      "CEO",
+      "$61,000/mo"
+     ]
+    ]
+   },
+   "photo_t": 2.6
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Job 1: all it",
+    "needed was a laptop."
+   ],
+   "args": {
+    "title": "Junior Analyst",
+    "pay": "$4,100 / month",
+    "who": "Requires: a laptop",
+    "tag_": "JOB 1"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Job 2: double the",
+    "pay. Same laptop."
+   ],
+   "args": {
+    "title": "Account Manager",
+    "pay": "$7,900 / month",
+    "who": "Requires: a laptop",
+    "tag_": "JOB 2"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Job 3: no car,",
+    "no job."
+   ],
+   "args": {
+    "title": "Regional Manager",
+    "pay": "$16,000 / month",
+    "who": "Requires: a car",
+    "tag_": "JOB 3"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "offer",
+   "dur": 3,
+   "head": [
+    "Job 4: they",
+    "came to me."
+   ],
+   "args": {
+    "title": "Chief Executive Officer",
+    "pay": "$61,000 / month",
+    "who": "Headhunter: proven record",
+    "tag_": "HEADHUNTER"
+   },
+   "photo_t": 1.0
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "Every job I took on the way up: a laptop for the first, a car for the third, and then a headhunter offered me CEO. Which rung are you on? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergrowth #simulationgame"
+}
