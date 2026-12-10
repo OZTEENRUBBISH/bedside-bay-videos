@@ -1551,5 +1551,47 @@
   "hook": "Unboxing an entire ER. (the game as a parcel addressed to Dr John Smith: the taped box shakes on a table while he waits behind it, the tape peels off, then things fly out of the open box scene by scene: 163 patients as real faces while a counter runs up, with Nobody tells you the diagnosis; 4 moves per patient as coloured tiles; 5 ranks to climb as a staircase of badges with ED Director in gold; 4 ways to play as tickets with Career in gold marked Start here; end card The whole ER is in the box. Open it as Dr John Smith.; music bright)",
   "script": "kit/variants/fullgame_26_unboxing.py",
   "buffer_id": "6b18d8bb9deff8d778e80a36"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-13/case-jack-thompson-pick-one-word.mp4"
+  ],
+  "hook": "Jack, 30, just said this. Which word do you ask about first? (quote first on Dr John Smith's ruled notepad: the patient's words fill the page in giant ink type from the first frame and a yellow highlighter pen sweeps over four of his own phrases, bit me, ankle, hay shed, I think, while a counter shows 1 to 4 of 4 highlighted; then his card with problem, triage and level; Pick one word. Comment yours. with the four phrases as paper strips lettered A to D, none marked as right, and Nobody tells you the diagnosis; Then you get 4 moves as a 2x2 of coloured tiles; end card Jack is still waiting. Go and ask.; second post for Jack Thompson, first was 19 Nov; music bright)",
+  "case_id": "jack-thompson",
+  "script": "kit/variants/case_18_highlight.py",
+  "buffer_id": "6b1a2a09c0e3979f17c5fe7e"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-13/full-game-27-five-badges-1.jpg",
+   "posts/2026-12-13/full-game-27-five-badges-2.jpg",
+   "posts/2026-12-13/full-game-27-five-badges-3.jpg",
+   "posts/2026-12-13/full-game-27-five-badges-4.jpg",
+   "posts/2026-12-13/full-game-27-five-badges-5.jpg",
+   "posts/2026-12-13/full-game-27-five-badges-6.jpg"
+  ],
+  "hook": "5 badges on the table. Which one would you reach? (a question put to the viewer over a flat-lay of objects, as the 7 Dec review found works for photo sets: slide 1 shows five staff ID badges for Dr John Smith, numbered 1 to 5, Intern to ED Director, with Be honest. Comment 1 to 5.; slide 2 Everyone starts with badge 1. 163 patients are already waiting.; slide 3 Each patient: 4 moves. Nobody tells you the diagnosis.; slide 4 Then you climb. 5 ranks. 5 badges. on rising steps; slide 5 4 ways to play. Start with Career.; slide 6 So, which badge is yours? Comment your number. with the gold ED Director badge; the badges illustrate the five ranks and are not a game feature)",
+  "script": "kit/variants/fullgame_27_badges_photos.py",
+  "buffer_id": "6b1a2a0a563a660e279a070c"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-13/full-game-28-memory-test.mp4"
+  ],
+  "hook": "Memory test. 4 numbers. No pausing. (planned extra from the 7 Dec review, replacing the Broke to Rich slot: a challenge with something moving the whole time; after a 3, 2, 1 countdown four giant flash cards slide across the screen without stopping, 163 patients, 4 moves, 5 ranks, 4 ways to play, while four memory slots under the brand pill fill in and a bar drains; then the slots flip shut: How many patients? A 136, B 163, C 613. Comment A, B or C. No scrolling back., answer not shown; end card Forgot already? All four numbers are in the game.; music upbeat)",
+  "script": "kit/variants/fullgame_28_memory.py",
+  "buffer_id": "6b1a2a0bc0e3979f17c5fe80"
  }
 ]
