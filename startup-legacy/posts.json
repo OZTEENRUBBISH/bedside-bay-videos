@@ -2606,7 +2606,7 @@
    "cta"
   ],
   "status": "error",
-  "error": "Buffer: media hit delays while processing; post never published (found 8 Dec run, not retried)"
+  "error": "Buffer: media hit delays while processing; never published (seen 10 Dec). Not retried; file posts/2026-12-07/club-coach.mp4 never posted."
  },
  {
   "date": "2026-12-08",
