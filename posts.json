@@ -1593,5 +1593,47 @@
   "hook": "Memory test. 4 numbers. No pausing. (planned extra from the 7 Dec review, replacing the Broke to Rich slot: a challenge with something moving the whole time; after a 3, 2, 1 countdown four giant flash cards slide across the screen without stopping, 163 patients, 4 moves, 5 ranks, 4 ways to play, while four memory slots under the brand pill fill in and a bar drains; then the slots flip shut: How many patients? A 136, B 163, C 613. Comment A, B or C. No scrolling back., answer not shown; end card Forgot already? All four numbers are in the game.; music upbeat)",
   "script": "kit/variants/fullgame_28_memory.py",
   "buffer_id": "6b1a2a0bc0e3979f17c5fe80"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-14/full-game-29-spin-the-wheel.mp4"
+  ],
+  "hook": "Spin the wheel. What's your shift tonight? (the game as a prize wheel already spinning on the first frame: eight segments, the four ways to play twice over; the pointer clicks over the pegs, it slows and stops on Career with a TONIGHT: Career banner; then You got Career. Day 1. You're the Intern. with a counter running to 163 patients waiting; a second wheel of the 4 moves that the pointer steps through, Nobody tells you the diagnosis.; the 5 ranks as a staircase, Intern to ED Director; the wheel again with 4 ways to play. Pick yours tonight.; end card 163 patients are waiting. Which shift is yours?; music bright)",
+  "script": "kit/variants/fullgame_29_wheel.py",
+  "buffer_id": "6b1b7bd6661563a3c28308cd"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-1.jpg",
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-2.jpg",
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-3.jpg",
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-4.jpg",
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-5.jpg",
+   "posts/2026-12-14/broke-to-rich-33-day-off-postcards-6.jpg"
+  ],
+  "hook": "Dr John Smith's day off. Every rank. Which one do you take? (a question put to the viewer over a flat-lay: slide 1 shows five postcards on a desk numbered 1 to 5, Comment 1 to 5; slides 2 to 6 show one postcard per rank taped to that rank's surface with his hand-written line and the career card: Intern the couch, Resident a tent, Registrar the beach, Consultant the mountains, ED Director his own island; the last slide carries Play free at bedsidebay.com)",
+  "script": "kit/variants/b2r_33_postcards_photos.py",
+  "buffer_id": "6b1b7bd7f8a960ad80e93dee"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-14/case-paul-morgan-dropped-this-on-you.mp4"
+  ],
+  "hook": "Paul, 58, just dropped this on you. (quote first and it lands: from the first frame the patient's exact words fall from the top of the screen one at a time as coloured blocks and bounce into place while the voice reads them, with a word counter, then That's all he said.; his card drops in: Paul Morgan, 58, Eye problem, Triage 3, Level: Easy; a patient chart whose Diagnosis row is padlocked, The diagnosis? Nobody tells you. YOU FIND IT.; the four moves fall into a numbered stack; end card Paul said everything. Your turn, doctor.; music tense)",
+  "case_id": "paul-morgan",
+  "script": "kit/variants/case_19_drop.py",
+  "buffer_id": "6b1b7bd804d05f6a736d0fe2"
  }
 ]
