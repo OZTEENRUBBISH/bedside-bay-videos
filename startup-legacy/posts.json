@@ -2341,7 +2341,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.12,
-  "metrics_at": "2026-12-10 16:44 Sydney",
+  "metrics_at": "2026-12-11 16:44 Sydney",
   "followed_up": "2026-12-10 22:00"
  },
  {
@@ -2371,7 +2371,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.58,
-  "metrics_at": "2026-12-10 16:44 Sydney",
+  "metrics_at": "2026-12-11 16:44 Sydney",
   "followed_up": "6b14f6f9917a597feb90bd68"
  },
  {
@@ -2404,7 +2404,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 6.87,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-05",
@@ -2431,7 +2431,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.07,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-06",
@@ -2454,12 +2454,13 @@
   ],
   "buffer_id": "6b110281d3dcc50e951b8f2e",
   "caption": "They laughed at my first idea. Twenty staff, a share price that took off and a superyacht later, nobody's laughing. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
-  "views": 285,
-  "likes": 6,
+  "views": 666,
+  "likes": 12,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 5.15,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "avg_watch_s": 5.39,
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "followed_up": "6b1b8e86d26164b7b9eb60db"
  },
  {
   "date": "2026-12-06",
@@ -2489,7 +2490,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 2.15,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-06",
@@ -2522,7 +2523,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 2.03,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-07",
@@ -2554,7 +2555,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 6.02,
-  "metrics_at": "2026-12-10 16:44 Sydney",
+  "metrics_at": "2026-12-11 16:44 Sydney",
   "followed_up": "6b179a0a7206e7ff62095cde"
  },
  {
@@ -2582,7 +2583,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 8.86,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-07",
@@ -2635,7 +2636,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 3.56,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-08",
@@ -2667,7 +2668,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.6,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-08",
@@ -2697,7 +2698,7 @@
   "likes": 8,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-10 16:44 Sydney",
+  "metrics_at": "2026-12-11 16:44 Sydney",
   "avg_watch_s": 6.63,
   "followed_up": "6b1a3d4b563a660e279e7129"
  },
@@ -2722,12 +2723,12 @@
    "cta"
   ],
   "buffer_id": "6b14f6f9b4760ec00e4ca1b5",
-  "views": 298,
-  "likes": 6,
+  "views": 323,
+  "likes": 7,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-10 16:44 Sydney",
-  "avg_watch_s": 7.07
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 6.75
  },
  {
   "date": "2026-12-09",
@@ -2752,12 +2753,12 @@
   "buffer_id": "6b14f6f9917a597feb90bd68",
   "follow_up_of": "6b0fb112c64318af52708cc7",
   "note": "Follow-up of winner 'Age 19: a mattress, no plan.' (598 views after 35 h, 3.1x the 191 median of posts live 24 h+); same upbeat age-timeline hook and broke-room opening. Takes the Full Game slot (weakest model this week, ~146 avg views).",
-  "views": 113,
-  "likes": 2,
+  "views": 152,
+  "likes": 4,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-10 16:44 Sydney",
-  "avg_watch_s": 3.71
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 4.08
  },
  {
   "date": "2026-12-09",
@@ -2785,12 +2786,12 @@
    "cta"
   ],
   "buffer_id": "6b14f6fa1c202fc1dc599be4",
-  "views": 62,
+  "views": 74,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 1.51,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "avg_watch_s": 1.66,
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2813,12 +2814,12 @@
    "cta"
   ],
   "buffer_id": "6b16489566486dea50a423f0",
-  "views": 40,
-  "likes": 0,
+  "views": 103,
+  "likes": 1,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 1.68,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "avg_watch_s": 2.68,
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2841,12 +2842,12 @@
    "cta"
   ],
   "buffer_id": "6b16489512d16c2e39a44203",
-  "views": 0,
+  "views": 86,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 0,
-  "metrics_at": "2026-12-10 16:44 Sydney"
+  "avg_watch_s": 1.87,
+  "metrics_at": "2026-12-11 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2875,7 +2876,13 @@
    "mansion",
    "cta"
   ],
-  "buffer_id": "6b16489685735df213988633"
+  "buffer_id": "6b16489685735df213988633",
+  "views": 164,
+  "likes": 6,
+  "comments": 0,
+  "shares": 0,
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 4.95
  },
  {
   "date": "2026-12-11",
@@ -2904,7 +2911,13 @@
   ],
   "buffer_id": "6b179a0a7206e7ff62095cde",
   "follow_up_of": "6b12540ca18c5738a01b1b7d",
-  "note": "Follow-up of winner 'Broke at 23. Then 3 offers came.' (747 views after 35 h, 4.3x the 172 median of posts live 24 h+); same broke-room opener, offer-by-offer slides and ladder, new roles (phone, jet charter, headhunter CEO). Sits in the day's own Job Offer slot; photo set moved from 2pm to 6am to match the winner's format."
+  "note": "Follow-up of winner 'Broke at 23. Then 3 offers came.' (747 views after 35 h, 4.3x the 172 median of posts live 24 h+); same broke-room opener, offer-by-offer slides and ladder, new roles (phone, jet charter, headhunter CEO). Sits in the day's own Job Offer slot; photo set moved from 2pm to 6am to match the winner's format.",
+  "views": 31,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 4.15
  },
  {
   "date": "2026-12-11",
@@ -2927,7 +2940,13 @@
    "cta"
   ],
   "buffer_id": "6b179a0ba28b87b0a41aa2b1",
-  "note": "Full Game told with the age-timeline opener that wins for Broke to Rich."
+  "note": "Full Game told with the age-timeline opener that wins for Broke to Rich.",
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 0.0
  },
  {
   "date": "2026-12-11",
@@ -3094,5 +3113,81 @@
    "trophy",
    "cta"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "bright",
+  "style_group": 1,
+  "spec": "specs/2026-12-14-0600-btr-friends.json",
+  "files": [
+   "posts/2026-12-14/btr-friends.mp4"
+  ],
+  "hook": "My friends laughed at my business plan.",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "trading",
+   "mansion",
+   "cta"
+  ],
+  "caption": "My friends laughed at my business plan. Thirty staff and a share price through the roof later, they come to my parties. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "buffer_id": "6b1b8e86d26164b7b9eb60db",
+  "follow_up_of": "6b110281d3dcc50e951b8f2e",
+  "note": "Follow-up of winner 'They laughed at my first idea.' (666 views after 131 h, 3.8x the 175 median of posts live 24 h+); same bright doubter's-laugh hook and broke-room opening, new headlines and a mansion ending. Sits in the day's own Broke to Rich slot."
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "14:00",
+  "model": "The Numbers",
+  "format": "photos",
+  "style": "",
+  "style_group": 2,
+  "spec": "specs/2026-12-14-1400-num-every100.json",
+  "files": [
+   "posts/2026-12-14/num-every100/slide-1.jpg",
+   "posts/2026-12-14/num-every100/slide-2.jpg",
+   "posts/2026-12-14/num-every100/slide-3.jpg",
+   "posts/2026-12-14/num-every100/slide-4.jpg",
+   "posts/2026-12-14/num-every100/slide-5.jpg",
+   "posts/2026-12-14/num-every100/slide-6.jpg"
+  ],
+  "hook": "Where every $100 I make goes. Swipe.",
+  "scenes": [
+   "pnl",
+   "marketing",
+   "unit",
+   "pricing",
+   "pnl",
+   "cta"
+  ],
+  "caption": "Where every $100 of sales goes: stock, wages and super, rent, ads and tax. I keep $21. How much would you keep? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #moneytips #simulationgame",
+  "buffer_id": "6b1b8e8704d05f6a737158c2"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 1,
+  "spec": "specs/2026-12-14-2200-lux-million.json",
+  "files": [
+   "posts/2026-12-14/lux-million.mp4"
+  ],
+  "hook": "My shares just made my first million.",
+  "scenes": [
+   "trading",
+   "watch",
+   "cars",
+   "mansion",
+   "jet",
+   "cta"
+  ],
+  "caption": "My shares made my first million. Day one a gold watch, day two three supercars, day three a mansion, day four a private jet. How long would yours last? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #entrepreneur #simulationgame",
+  "buffer_id": "6b1b8e8704d05f6a737158c3"
  }
 ]
