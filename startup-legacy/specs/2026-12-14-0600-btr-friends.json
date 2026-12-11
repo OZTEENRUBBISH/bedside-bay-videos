@@ -1,0 +1,15 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "follow_up_of": "6b110281d3dcc50e951b8f2e",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["My friends laughed", "at my business plan."], "hud": [0, 2000, 0, 2000], "voice": "My friends laughed at my business plan."},
+  {"scene": "garage", "dur": 2.9, "head": ["I started anyway.", "One sale at a time."], "hud": [0, 2000, 1, 24000], "toasts": [[0.7, 2.3, "First customer", "+$45"]], "voice": "I started anyway. One sale at a time."},
+  {"scene": "office", "dur": 2.9, "head": ["Year 3: thirty staff.", "Still funny?"], "hud": [1, 24000, 2, 900000], "voice": "Year three. Thirty staff. Still funny?"},
+  {"scene": "trading", "dur": 2.9, "head": ["Year 6: my shares", "went through the roof."], "hud": [2, 900000, 3, 7400000], "voice": "Year six. My shares went through the roof."},
+  {"scene": "mansion", "dur": 3.1, "head": ["Year 10: they come", "to my parties now."], "hud": [3, 7400000, 4, 33000000], "voice": "Year ten. They come to my parties now."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "My friends laughed at my business plan. Thirty staff and a share price through the roof later, they come to my parties. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

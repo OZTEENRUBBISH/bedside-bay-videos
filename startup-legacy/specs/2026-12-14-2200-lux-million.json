@@ -1,0 +1,64 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {
+   "scene": "trading",
+   "dur": 3.0,
+   "head": [
+    "My shares just made",
+    "my first million."
+   ],
+   "hud": [
+    3,
+    400000,
+    3,
+    1000000
+   ],
+   "voice": "My shares just made my first million."
+  },
+  {
+   "scene": "watch",
+   "dur": 2.9,
+   "head": [
+    "Day 1: a gold watch.",
+    "Fair enough."
+   ],
+   "voice": "Day one. A gold watch. Fair enough."
+  },
+  {
+   "scene": "cars",
+   "dur": 2.9,
+   "head": [
+    "Day 2: one supercar.",
+    "OK, three."
+   ],
+   "voice": "Day two. One supercar. Okay, three."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.0,
+   "head": [
+    "Day 3: a mansion",
+    "on the hill."
+   ],
+   "voice": "Day three. A mansion on the hill."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.1,
+   "head": [
+    "Day 4: I stopped",
+    "flying with strangers."
+   ],
+   "voice": "Day four. I stopped flying with strangers."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "How long would yours last? Startup Legacy."
+  }
+ ],
+ "caption": "My shares made my first million. Day one a gold watch, day two three supercars, day three a mansion, day four a private jet. How long would yours last? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #entrepreneur #simulationgame"
+}

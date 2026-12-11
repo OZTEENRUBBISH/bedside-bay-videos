@@ -1,0 +1,150 @@
+{
+ "model": "The Numbers",
+ "format": "photos",
+ "scenes": [
+  {
+   "scene": "pnl",
+   "dur": 3,
+   "head": [
+    "Where every $100",
+    "I make goes. Swipe."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      100
+     ],
+     [
+      "Cost of goods",
+      -22
+     ],
+     [
+      "Wages + super",
+      -27
+     ],
+     [
+      "Rent",
+      -7
+     ],
+     [
+      "Marketing",
+      -14
+     ],
+     [
+      "Tax",
+      -9
+     ]
+    ]
+   },
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.9
+  },
+  {
+   "scene": "marketing",
+   "dur": 3,
+   "head": [
+    "$14 goes on ads.",
+    "It pays for itself."
+   ],
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.9
+  },
+  {
+   "scene": "unit",
+   "dur": 3,
+   "head": [
+    "One customer: $42.",
+    "They bring back $480."
+   ],
+   "args": {
+    "cac": "$42",
+    "ltv": "$480",
+    "payback": "2.6 months",
+    "ratio": "11.4x",
+    "foot": "Every $1 of ads brings back $11.40"
+   },
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "pricing",
+   "dur": 3,
+   "head": [
+    "The price is the lever",
+    "most people never pull."
+   ],
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "pnl",
+   "dur": 3,
+   "head": [
+    "What's left: $21",
+    "of every $100."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      64000
+     ],
+     [
+      "Cost of goods",
+      -14080
+     ],
+     [
+      "Wages + super",
+      -17280
+     ],
+     [
+      "Rent",
+      -4480
+     ],
+     [
+      "Marketing",
+      -8960
+     ],
+     [
+      "Tax",
+      -5760
+     ]
+    ]
+   },
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.9
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "Where every $100 of sales goes: stock, wages and super, rent, ads and tax. I keep $21. How much would you keep? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #moneytips #simulationgame"
+}
