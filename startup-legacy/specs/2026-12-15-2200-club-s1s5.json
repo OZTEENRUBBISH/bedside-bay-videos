@@ -1,0 +1,13 @@
+{
+ "model": "Club Owner",
+ "format": "photos",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["My club: Season 1", "vs Season 5. Swipe."], "args": {"score": [0, 3], "opp": "Brammerholt"}, "photo_t": 2.0},
+  {"scene": "clubmoney", "dur": 3.0, "head": ["Season 2: I fixed", "the wage bill first."], "photo_t": 2.6},
+  {"scene": "stadium", "dur": 3.0, "head": ["Season 3:", "we started winning."], "args": {"score": [2, 0], "opp": "Corvenhall"}, "photo_t": 2.4},
+  {"scene": "club", "dur": 3.0, "head": ["Season 4: sponsors,", "merch and TV money."], "photo_t": 2.8},
+  {"scene": "trophy", "dur": 3.0, "head": ["Season 5:", "league champions."], "hud": [4, 12600000, 4, 12600000], "photo_t": 2.0},
+  {"scene": "cta", "dur": 3.4, "photo_t": 2.5}
+ ],
+ "caption": "Season 1 we lost 0-3 at home. I fixed the wage bill, then the wins, sponsors and TV money came. Season 5: champions. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame"
+}

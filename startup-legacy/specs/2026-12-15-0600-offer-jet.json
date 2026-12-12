@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {"scene": "offer", "dur": 3.0, "head": ["This job needed", "a private jet."], "args": {"title": "Global Sales Director", "pay": "$38,000 / month", "who": "Requires: private jet", "tag_": "NEW OFFER"}, "voice": "This job needed a private jet."},
+  {"scene": "broke", "dur": 2.9, "head": ["I had a bus pass", "and $2,000."], "hud": [0, 2000, 0, 2000], "voice": "I had a bus pass and two thousand dollars."},
+  {"scene": "offer", "dur": 3.0, "head": ["So I started", "with a phone."], "args": {"title": "Sales Rep", "pay": "$4,600 / month", "who": "Requires: a phone", "tag_": "NEW OFFER"}, "voice": "So I started with a phone."},
+  {"scene": "offer", "dur": 3.0, "head": ["Then a car.", "A big pay rise."], "args": {"title": "Regional Manager", "pay": "$16,500 / month", "who": "Requires: a car", "tag_": "NEW OFFER"}, "voice": "Then a car. A big pay rise."},
+  {"scene": "jet", "dur": 3.0, "head": ["Then the jet.", "Offer accepted."], "voice": "Then the jet. Offer accepted."},
+  {"scene": "cta", "dur": 3.4, "voice": "Which job would you chase? Startup Legacy."}
+ ],
+ "caption": "This job needed a private jet and I had a bus pass. A phone, then a car, then the jet. Which job would you chase? Free on the App Store: Startup Legacy. #career #jobs #privatejet #careergoals #simulationgame"
+}
