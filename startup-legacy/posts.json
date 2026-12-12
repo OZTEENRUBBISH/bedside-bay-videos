@@ -2431,7 +2431,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.07,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-06",
@@ -2459,7 +2459,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.39,
-  "metrics_at": "2026-12-11 16:44 Sydney",
+  "metrics_at": "2026-12-12 16:44 Sydney",
   "followed_up": "6b1b8e86d26164b7b9eb60db"
  },
  {
@@ -2490,7 +2490,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 2.15,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-06",
@@ -2523,7 +2523,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 2.03,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-07",
@@ -2554,8 +2554,8 @@
   "likes": 3,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 6.02,
-  "metrics_at": "2026-12-11 16:44 Sydney",
+  "avg_watch_s": 6.01,
+  "metrics_at": "2026-12-12 16:44 Sydney",
   "followed_up": "6b179a0a7206e7ff62095cde"
  },
  {
@@ -2578,12 +2578,12 @@
    "yacht",
    "cta"
   ],
-  "views": 99,
+  "views": 100,
   "likes": 1,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 8.86,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "avg_watch_s": 8.79,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-07",
@@ -2631,12 +2631,13 @@
   ],
   "caption": "I quit my job to sell from a garage. A few years, the share market and a gold watch later, best decision ever. Free on the App Store: Startup Legacy. #entrepreneur #quitmyjob #startup #brokentorich #simulationgame",
   "buffer_id": "6b13a58a440ea3142964f6fb",
-  "views": 279,
-  "likes": 7,
+  "views": 469,
+  "likes": 9,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 3.56,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "avg_watch_s": 4.28,
+  "metrics_at": "2026-12-12 16:44 Sydney",
+  "followed_up": "6b1ce01be4127730e142fad0"
  },
  {
   "date": "2026-12-08",
@@ -2668,7 +2669,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.6,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-08",
@@ -2698,7 +2699,7 @@
   "likes": 8,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
+  "metrics_at": "2026-12-12 16:44 Sydney",
   "avg_watch_s": 6.63,
   "followed_up": "6b1a3d4b563a660e279e7129"
  },
@@ -2723,12 +2724,12 @@
    "cta"
   ],
   "buffer_id": "6b14f6f9b4760ec00e4ca1b5",
-  "views": 323,
+  "views": 324,
   "likes": 7,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
-  "avg_watch_s": 6.75
+  "metrics_at": "2026-12-12 16:44 Sydney",
+  "avg_watch_s": 6.74
  },
  {
   "date": "2026-12-09",
@@ -2757,7 +2758,7 @@
   "likes": 4,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
+  "metrics_at": "2026-12-12 16:44 Sydney",
   "avg_watch_s": 4.08
  },
  {
@@ -2791,7 +2792,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 1.66,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2814,12 +2815,12 @@
    "cta"
   ],
   "buffer_id": "6b16489566486dea50a423f0",
-  "views": 103,
+  "views": 140,
   "likes": 1,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 2.68,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "avg_watch_s": 2.93,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2842,12 +2843,12 @@
    "cta"
   ],
   "buffer_id": "6b16489512d16c2e39a44203",
-  "views": 86,
+  "views": 94,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 1.87,
-  "metrics_at": "2026-12-11 16:44 Sydney"
+  "avg_watch_s": 1.84,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2877,12 +2878,12 @@
    "cta"
   ],
   "buffer_id": "6b16489685735df213988633",
-  "views": 164,
-  "likes": 6,
+  "views": 461,
+  "likes": 7,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
-  "avg_watch_s": 4.95
+  "metrics_at": "2026-12-12 16:44 Sydney",
+  "avg_watch_s": 4.51
  },
  {
   "date": "2026-12-11",
@@ -2912,12 +2913,12 @@
   "buffer_id": "6b179a0a7206e7ff62095cde",
   "follow_up_of": "6b12540ca18c5738a01b1b7d",
   "note": "Follow-up of winner 'Broke at 23. Then 3 offers came.' (747 views after 35 h, 4.3x the 172 median of posts live 24 h+); same broke-room opener, offer-by-offer slides and ladder, new roles (phone, jet charter, headhunter CEO). Sits in the day's own Job Offer slot; photo set moved from 2pm to 6am to match the winner's format.",
-  "views": 31,
-  "likes": 0,
+  "views": 162,
+  "likes": 1,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
-  "avg_watch_s": 4.15
+  "metrics_at": "2026-12-12 16:44 Sydney",
+  "avg_watch_s": 4.45
  },
  {
   "date": "2026-12-11",
@@ -2941,12 +2942,12 @@
   ],
   "buffer_id": "6b179a0ba28b87b0a41aa2b1",
   "note": "Full Game told with the age-timeline opener that wins for Broke to Rich.",
-  "views": 0,
+  "views": 50,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-11 16:44 Sydney",
-  "avg_watch_s": 0.0
+  "metrics_at": "2026-12-12 16:44 Sydney",
+  "avg_watch_s": 3.47
  },
  {
   "date": "2026-12-11",
@@ -2968,7 +2969,13 @@
    "trophy",
    "cta"
   ],
-  "buffer_id": "6b179a0be9a01f6c1ca2aa7f"
+  "buffer_id": "6b179a0be9a01f6c1ca2aa7f",
+  "views": 97,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.31,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-12",
@@ -2990,7 +2997,13 @@
    "jet",
    "cta"
   ],
-  "buffer_id": "6b18eb8c94ff6218564619b0"
+  "buffer_id": "6b18eb8c94ff6218564619b0",
+  "views": 20,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 0,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-12",
@@ -3012,7 +3025,13 @@
    "pnl",
    "cta"
   ],
-  "buffer_id": "6b18eb8de1411cd0877ef6a1"
+  "buffer_id": "6b18eb8de1411cd0877ef6a1",
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 0,
+  "metrics_at": "2026-12-12 16:44 Sydney"
  },
  {
   "date": "2026-12-12",
@@ -3189,5 +3208,81 @@
   ],
   "caption": "My shares made my first million. Day one a gold watch, day two three supercars, day three a mansion, day four a private jet. How long would yours last? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #entrepreneur #simulationgame",
   "buffer_id": "6b1b8e8704d05f6a737158c3"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "video",
+  "style": "tense",
+  "style_group": 2,
+  "spec": "specs/2026-12-15-0600-offer-jet.json",
+  "files": [
+   "posts/2026-12-15/offer-jet.mp4"
+  ],
+  "hook": "This job needed a private jet.",
+  "scenes": [
+   "offer",
+   "broke",
+   "offer",
+   "offer",
+   "jet",
+   "cta"
+  ],
+  "caption": "This job needed a private jet and I had a bus pass. A phone, then a car, then the jet. Which job would you chase? Free on the App Store: Startup Legacy. #career #jobs #privatejet #careergoals #simulationgame",
+  "buffer_id": "6b1ce01b6424bceeb2fcb0b3"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 1,
+  "spec": "specs/2026-12-15-1400-btr-safejob.json",
+  "files": [
+   "posts/2026-12-15/btr-safejob.mp4"
+  ],
+  "hook": "I left a safe job for a cold garage.",
+  "scenes": [
+   "garage",
+   "office",
+   "trading",
+   "cars",
+   "mansion",
+   "cta"
+  ],
+  "caption": "I left a safe job for a cold garage. Five hires, a share market run and a much bigger garage later: zero regrets. Free on the App Store: Startup Legacy. #entrepreneur #startup #quitmyjob #brokentorich #simulationgame",
+  "buffer_id": "6b1ce01be4127730e142fad0",
+  "follow_up_of": "6b13a58a440ea3142964f6fb",
+  "note": "Follow-up of winner 'I quit my job to sell from a garage.' (469 views after 107 h, 2.9x the 162 median of posts live 24 h+); same upbeat garage opener, 'I quit/left' hook and year timeline, new headlines and a mansion ending. Takes the Full Game slot (weakest model in the last 7 days: 50 and 100 views)."
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "photos",
+  "style": "",
+  "style_group": 2,
+  "spec": "specs/2026-12-15-2200-club-s1s5.json",
+  "files": [
+   "posts/2026-12-15/club-s1s5/slide-1.jpg",
+   "posts/2026-12-15/club-s1s5/slide-2.jpg",
+   "posts/2026-12-15/club-s1s5/slide-3.jpg",
+   "posts/2026-12-15/club-s1s5/slide-4.jpg",
+   "posts/2026-12-15/club-s1s5/slide-5.jpg",
+   "posts/2026-12-15/club-s1s5/slide-6.jpg"
+  ],
+  "hook": "My club: Season 1 vs Season 5. Swipe.",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "caption": "Season 1 we lost 0-3 at home. I fixed the wage bill, then the wins, sponsors and TV money came. Season 5: champions. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
+  "buffer_id": "6b1ce01ceb81417f37efce21"
  }
 ]
