@@ -1635,5 +1635,47 @@
   "case_id": "paul-morgan",
   "script": "kit/variants/case_19_drop.py",
   "buffer_id": "6b1b7bd804d05f6a736d0fe2"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-15/broke-to-rich-34-pet-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's pet at every rank. (the climb told through who waits for him at home: the pet sits in the middle of the frame, the room behind it improves with every promotion and the career card climbs on every cut; Intern a goldfish in a jam jar on a crate, Resident a hamster running in its wheel, Registrar a cat on a cushion that ignores him, Consultant a dog that adores him, ED Director a horse on his own lawn; end card Start with a goldfish. Climb to a horse.; music upbeat)",
+  "script": "kit/variants/b2r_34_pet.py",
+  "buffer_id": "6b1ccd836424bceeb2f8a21f"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-1.jpg",
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-2.jpg",
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-3.jpg",
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-4.jpg",
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-5.jpg",
+   "posts/2026-12-15/case-tom-silva-straight-from-the-gym-6.jpg"
+  ],
+  "hook": "Straight from the gym. Then Tom, 27, said this. (quote first over a flat-lay with a question for the viewer: slide 1 has his exact words on a big card above his gym things laid out top-down, towel, dumbbell, trainers, headphones, gym pass, and What do you ask him first?; slide 2 his chart on a clipboard with a padlocked Diagnosis row; slide 3 Tom told you two things, his quote split into cards 1 and 2, Comment 1 or 2; slide 4 the four moves; slide 5 Tom is still waiting. Your move, doctor.; slide 6 end card)",
+  "case_id": "tom-silva",
+  "script": "kit/variants/case_photos_12_gym_bag.py",
+  "buffer_id": "6b1ccd84e4127730e13ed8fe"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-15/full-game-30-this-is-one-patient.mp4"
+  ],
+  "hook": "This is 1 patient. Easy, right? (one long zoom-out: opens tight on a single patient's face, then the camera pulls back without stopping while a counter races from 1 to 163 and the screen fills with a grid of 163 faces, All yours, Dr John Smith; back in on one face with the four moves popping out around it and Nobody tells you the diagnosis; the five ranks as a ladder he climbs, changing outfit at each rung; 4 ways to play, Start with Career; end card 163 patients are waiting. Start with one.; music tense)",
+  "script": "kit/variants/fullgame_30_zoom_out.py",
+  "buffer_id": "6b1ccd85f30f22d706a6f314"
  }
 ]
