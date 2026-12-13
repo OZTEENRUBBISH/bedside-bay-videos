@@ -1677,5 +1677,47 @@
   "hook": "This is 1 patient. Easy, right? (one long zoom-out: opens tight on a single patient's face, then the camera pulls back without stopping while a counter races from 1 to 163 and the screen fills with a grid of 163 faces, All yours, Dr John Smith; back in on one face with the four moves popping out around it and Nobody tells you the diagnosis; the five ranks as a ladder he climbs, changing outfit at each rung; 4 ways to play, Start with Career; end card 163 patients are waiting. Start with one.; music tense)",
   "script": "kit/variants/fullgame_30_zoom_out.py",
   "buffer_id": "6b1ccd85f30f22d706a6f314"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-16/case-victor-petrov-one-word-at-a-time.mp4"
+  ],
+  "hook": "Victor, 58. Triage 1. One word at a time. (quote first as kinetic type: from the first frame the patient's exact words hit the middle of the screen one giant word at a time inside pulsing red rings, a row of dots fills and the sentence builds on a card underneath with the current word lit, then a He's your patient now stamp; his chart slides in row by row and the Diagnosis row slams in padlocked, You find it.; the four moves on the clock; end card Victor is still waiting. Your move, doctor.; music tense; voice Kokoro am_michael, no Gemini key in this run)",
+  "case_id": "victor-petrov",
+  "script": "kit/variants/case_20_one_word.py",
+  "buffer_id": "6b1e1e494e5641fbcc9e39e6"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-1.jpg",
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-2.jpg",
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-3.jpg",
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-4.jpg",
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-5.jpg",
+   "posts/2026-12-16/full-game-31-four-doors-pick-one-6.jpg"
+  ],
+  "hook": "4 doors. Pick one. Comment A, B, C or D. (a question put to the viewer: slide 1 a hospital corridor with four big coloured doors lettered A to D, one per way to play, Career, Quick shift, Case practice, First aid; slide 2 Behind every door: 163 patients, a door swung open on a crowd of faces; slide 3 Every patient: 4 moves. Nobody tells you the diagnosis.; slide 4 Door A goes up, 5 ranks with Dr John Smith on every step; slide 5 So, which door? with Dr John Smith in front of the doors, he picked A; slide 6 end card)",
+  "script": "kit/variants/fullgame_31_doors_photos.py",
+  "buffer_id": "6b1e1e4a5764005428564a6d"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-16/broke-to-rich-35-watch-this-room.mp4"
+  ],
+  "hook": "Watch this room. Don't blink. (a new treatment: one continuous shot of one room with no cuts; on every promotion the things around Dr John Smith are swapped in place one at a time with a pop, mattress to a real bed to a king bed, bare bulb to lampshade to chandelier, brick-wall window to city view to a floor-to-ceiling sunset, rent overdue to rent paid to art, noodle cup to plants, bare boards to rug to marble, the wall repainted, his outfit changing and the career card climbing; end card Start in the broke room. Climb to ED Director.; music bright; voice Kokoro am_michael, no Gemini key in this run)",
+  "script": "kit/variants/b2r_35_room_glowup.py",
+  "buffer_id": "6b1e1e4b5764005428564a6e"
  }
 ]
