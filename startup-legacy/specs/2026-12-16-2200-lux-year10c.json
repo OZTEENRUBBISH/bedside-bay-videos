@@ -1,0 +1,14 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "follow_up_of": "6b16489685735df213988633",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["Year 1: a $5 lunch.", "Year 10? Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 1.8},
+  {"scene": "jet", "dur": 3, "head": ["Lunch now:", "at 40,000 feet"], "hud": [4, 58000000, 4, 58000000], "photo_t": 2.6},
+  {"scene": "cars", "dur": 3, "head": ["The commute:", "pick a supercar"], "hud": [4, 58000000, 4, 58000000], "photo_t": 2.6},
+  {"scene": "yacht", "dur": 3, "head": ["Weekends:", "on the superyacht"], "hud": [4, 58000000, 4, 58000000], "photo_t": 2.6},
+  {"scene": "mansion", "car_in": false, "dur": 3, "head": ["And home:", "the house on the hill"], "hud": [4, 58000000, 4, 58000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Year one was a $5 lunch in a broke room. Year ten: lunch on a private jet, a supercar for the commute and weekends on the superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #privatejet #entrepreneur #simulationgame"
+}

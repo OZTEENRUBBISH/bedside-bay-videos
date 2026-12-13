@@ -1,0 +1,13 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "pnl", "dur": 3.3, "head": ["I hired five people.", "Here's the real bill."], "args": {"rows": [["Revenue", 62000], ["Cost of goods", -11000], ["Wages + super", -33600], ["Rent", -4800], ["Marketing", -6000], ["Tax", -1980]]}, "hud": [1, 90000, 1, 90000], "voice": "I hired five people. Here's the real bill."},
+  {"scene": "marketing", "dur": 3.1, "head": ["They freed me up", "to push marketing."], "hud": [1, 90000, 2, 160000], "voice": "They freed me up to push marketing."},
+  {"scene": "unit", "dur": 3.4, "head": ["$38 per customer.", "Each worth $520."], "args": {"cac": "$38", "ltv": "$520", "payback": "2 months", "ratio": "13.7x", "foot": "Every $1 of ads brings back $13.70"}, "hud": [2, 160000, 2, 240000], "voice": "Thirty eight dollars a customer. Worth five twenty."},
+  {"scene": "pnl", "dur": 3.3, "head": ["One year later:", "$28,000 a month."], "args": {"rows": [["Revenue", 163200], ["Cost of goods", -30000], ["Wages + super", -56000], ["Rent", -7200], ["Marketing", -30000], ["Tax", -12000]]}, "hud": [2, 240000, 3, 950000], "voice": "One year later. Twenty eight grand a month."},
+  {"scene": "cta", "dur": 3.6, "voice": "Who would you hire first? Startup Legacy."}
+ ],
+ "caption": "I hired five people and saw the real bill: wages plus super. They freed me up to push marketing, and a year later the business made $28k a month. Who would you hire first? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #hiring #simulationgame"
+}
