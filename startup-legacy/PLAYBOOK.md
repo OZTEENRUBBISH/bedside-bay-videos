@@ -41,7 +41,7 @@ Style 2:
 - `python3 kit/ad.py preview specs/X.json prev/X.jpg` and **look at it** (text inside the frame, nothing hidden by the card or headline) before rendering.
 - Video: `python3 kit/ad.py video specs/X.json posts/<date>/<name>.mp4`. 1080x1920, 30 fps, 15 to 20 s, 5 to 6 scenes, ending on `cta`. It prints each voice line's timing and refuses to render if a line overruns its scene. Check the result with ffprobe and a frame sheet.
 - Photo set: `python3 kit/ad.py photos specs/X.json posts/<date>/<name>` gives `slide-1.jpg` … (5 or 6 slides; the first gets a "Swipe >" chip; last is `cta`).
-- Voice (Kokoro `am_michael`): one short punchy line per scene matching the headline; the end line is "Startup Legacy. Free on the App Store." (or a short question then "Startup Legacy."). Print `sound.phonemes(line)` for new lines and reword anything misread (e.g. "live" gets read as "alive": write "living").
+- Voice (Max, 13 Dec 2026): the Gemini narrator from `../kit/gvoice.py` (voice `Puck`, explainer-short style, key in `~/.gemini_tts_key`, see the Sound section of ../CLAUDE.md), with Kokoro `am_michael` as the fallback; one short punchy line per scene matching the headline; the end line is "Startup Legacy. Free on the App Store." (or a short question then "Startup Legacy."). Print `sound.phonemes(line)` for new lines and reword anything misread (e.g. "live" gets read as "alive": write "living").
 - Caption: one or two short sentences + "Free on the App Store: Startup Legacy." + at most 5 hashtags (always end with `#simulationgame`).
 
 ## Variety (every post must be different)
