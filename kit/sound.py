@@ -154,7 +154,8 @@ def gemini_lines(texts):
         print('gemini voice failed, using Kokoro:', str(e)[:200]); return None
     if not r: return None
     LAST_ENGINE = 'gemini ' + r[2]
-    return [signal.resample_poly(np.asarray(a, dtype=np.float64), 147, 160) for a in r[0]]      # 48 kHz -> 44.1 kHz
+    sp = float(gvoice.gemini_cfg().get('speed', 1.0))      # the calm read is slow: gemini.json sets a small speed-up for every line
+    return [stretch(signal.resample_poly(np.asarray(a, dtype=np.float64), 147, 160), sp) if abs(sp - 1) > 1e-3 else signal.resample_poly(np.asarray(a, dtype=np.float64), 147, 160) for a in r[0]]      # 48 kHz -> 44.1 kHz
 
 
 def stretch(w, factor):
