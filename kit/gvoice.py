@@ -64,6 +64,7 @@ def _chatterbox(text):
 # with pauses between them and cut apart at the longest silences, then every line is checked with Whisper.
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
 GEMINI_MODELS = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.1-flash-tts-preview"]   # each model has its own daily quota
+if os.environ.get("GEMINI_MODELS"): GEMINI_MODELS[:] = os.environ["GEMINI_MODELS"].split(",")      # e.g. limit a run to the models that take the style
 GEMINI_CFG = VDIR + "/gemini.json"          # {"voice": ..., "style": ...}: the StudyCrest narrator the owner picked
 def gemini_cfg():
     c = {"voice": "Fenrir", "style": "high-energy social media ad narrator: excited, punchy, quick and confident, talking straight to students"}

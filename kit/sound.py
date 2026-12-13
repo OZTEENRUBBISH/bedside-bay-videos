@@ -141,10 +141,10 @@ def say(text, max_s=None, speed=1.0):
 # kit/gvoice.py reads every line of a video in ONE request (free Google AI Studio tier, about 10 requests a day per model),
 # cuts it into lines and checks each line with Whisper. Without a key in ~/.gemini_tts_key, or when the request fails,
 # the lines are read by Kokoro am_michael as before. LAST_ENGINE says which voice the last build() used.
-LAST_ENGINE = 'kokoro'
+LAST_ENGINE = 'kokoro'; OVERRUNS = []      # Gemini lines that would need more than 1.3x to fit their scene
 def gemini_lines(texts):
     global LAST_ENGINE
-    LAST_ENGINE = 'kokoro'
+    LAST_ENGINE = 'kokoro'; OVERRUNS.clear()
     if os.environ.get('VOICE_ENGINE') == 'kokoro': return None
     try:
         import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import gvoice
@@ -164,9 +164,30 @@ def stretch(w, factor):
     return np.frombuffer(r.stdout, dtype='<f8').copy()
 
 
+
+def tighten(w, keep=0.16):
+    """Shorten every pause inside a line to `keep` seconds (the deadpan read leaves beats that fast cuts have no room for)."""
+    hop = int(.01 * SR); fr = len(w) // hop
+    if fr < 5: return w
+    e = np.sqrt(np.mean(w[:fr * hop].reshape(fr, hop) ** 2, axis=1)); quiet = e < max(1e-4, np.percentile(e, 95) * .05)
+    out = []; i = 0; last = 0
+    while i < fr:
+        if not quiet[i]: i += 1; continue
+        j = i
+        while j < fr and quiet[j]: j += 1
+        if i > 0 and j < fr and (j - i) * .01 > keep:
+            cut0 = (i * hop) + int(keep / 2 * SR); cut1 = (j * hop) - int(keep / 2 * SR)
+            out.append(w[last:cut0]); last = cut1
+        i = j
+    out.append(w[last:]); return np.concatenate(out)
+
 def fit(w, max_s=None):
     """A Gemini line, finished like say(): sped up (to 1.3x at most) only if it would overrun max_s."""
-    if max_s and len(w) / SR > max_s: w = stretch(w, min(1.3, len(w) / SR / max_s * 1.03))
+    if max_s and len(w) / SR > max_s: w = tighten(w)
+    if max_s and len(w) / SR > max_s:
+        need = len(w) / SR / max_s * 1.03
+        if need > 1.3: OVERRUNS.append(round(need, 2))
+        w = stretch(w, min(1.3, need))
     w = _f(w, 'high', 85); w = w / (np.abs(w).max() + 1e-9)
     return np.tanh(w * 1.4) / np.tanh(1.4)
 
