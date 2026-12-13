@@ -1,4 +1,4 @@
-"""Soundtracks for Bedside Bay ads: music bed + sound effects + AI voiceover (Kokoro, open model).
+"""Soundtracks for Bedside Bay ads: music bed + sound effects + AI voiceover (Gemini narrator via gvoice.py, Kokoro as fallback).
 
 build(path, D, style, drop, lift, cta, cues, voice)
   style: 'upbeat' | 'tense' | 'bright'
@@ -136,6 +136,40 @@ def say(text, max_s=None, speed=1.0):
     return np.tanh(w * 1.6) / np.tanh(1.6)
 
 
+
+# ---- Gemini narrator (owner's instruction, 13 Dec 2026: a more engaging voice in the style of viral 3D explainer shorts) ----
+# kit/gvoice.py reads every line of a video in ONE request (free Google AI Studio tier, about 10 requests a day per model),
+# cuts it into lines and checks each line with Whisper. Without a key in ~/.gemini_tts_key, or when the request fails,
+# the lines are read by Kokoro am_michael as before. LAST_ENGINE says which voice the last build() used.
+LAST_ENGINE = 'kokoro'
+def gemini_lines(texts):
+    global LAST_ENGINE
+    LAST_ENGINE = 'kokoro'
+    if os.environ.get('VOICE_ENGINE') == 'kokoro': return None
+    try:
+        import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import gvoice
+        if not gvoice.gemini_available(): return None
+        r = gvoice._gemini_lines(list(texts))
+    except Exception as e:
+        print('gemini voice failed, using Kokoro:', str(e)[:200]); return None
+    if not r: return None
+    LAST_ENGINE = 'gemini ' + r[2]
+    return [signal.resample_poly(np.asarray(a, dtype=np.float64), 147, 160) for a in r[0]]      # 48 kHz -> 44.1 kHz
+
+
+def stretch(w, factor):
+    """Speed a line up (factor > 1) without changing its pitch."""
+    r = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f64le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'atempo=%.4f' % factor,
+                        '-f', 'f64le', '-ar', str(SR), '-ac', '1', '-'], input=np.asarray(w, dtype='<f8').tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, dtype='<f8').copy()
+
+
+def fit(w, max_s=None):
+    """A Gemini line, finished like say(): sped up (to 1.3x at most) only if it would overrun max_s."""
+    if max_s and len(w) / SR > max_s: w = stretch(w, min(1.3, len(w) / SR / max_s * 1.03))
+    w = _f(w, 'high', 85); w = w / (np.abs(w).max() + 1e-9)
+    return np.tanh(w * 1.4) / np.tanh(1.4)
+
 def build(path, D, style='upbeat', drop=0.0, lift=None, cta=None, cues=(), voice=()):
     cta = D - 3.4 if cta is None else cta; lift = cta * .66 if lift is None else lift
     mus = music(D, style, drop, lift, cta); mus = mus / (np.abs(mus).max() + 1e-9) * .5
@@ -148,8 +182,9 @@ def build(path, D, style='upbeat', drop=0.0, lift=None, cta=None, cues=(), voice
             fx.add(w(), t, v)
     vo = Mix(D); report = []
     free = 0.0
-    for t, text, mx in voice:
-        w = say(text, mx); t = max(t, free); vo.add(w, t, .95); free = t + len(w) / SR + .12  # never overlap two lines
+    g = gemini_lines([text for _, text, _ in voice]) if voice else None      # one Gemini request for the whole script
+    for k, (t, text, mx) in enumerate(voice):
+        w = fit(g[k], mx) if g else say(text, mx); t = max(t, free); vo.add(w, t, .95); free = t + len(w) / SR + .12  # never overlap two lines
         report.append((round(t, 2), round(len(w) / SR, 2), text))
     env = _f(np.abs(vo.b), 'low', 6); env = np.clip(env / .12, 0, 1)
     out = mus * (1 - .62 * env) + fx.b * (1 - .3 * env) + vo.b
