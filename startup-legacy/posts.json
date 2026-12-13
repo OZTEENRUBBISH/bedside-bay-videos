@@ -2883,7 +2883,8 @@
   "comments": 0,
   "shares": 0,
   "metrics_at": "2026-12-13 16:44 Sydney",
-  "avg_watch_s": 4.62
+  "avg_watch_s": 4.62,
+  "followed_up": "6b1e31c857640054285b44ef"
  },
  {
   "date": "2026-12-11",
@@ -3296,5 +3297,82 @@
   ],
   "caption": "Season 1 we lost 0-3 at home. I fixed the wage bill, then the wins, sponsors and TV money came. Season 5: champions. Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
   "buffer_id": "6b1ce01ceb81417f37efce21"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "tense",
+  "style_group": 1,
+  "spec": "specs/2026-12-16-0600-btr-floor.json",
+  "files": [
+   "posts/2026-12-16/btr-floor.mp4"
+  ],
+  "hook": "Age 21: I slept on the floor.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "jet",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b1e31c7bee0e9daaec08ed2",
+  "caption": "Age 21 I slept on the floor. A garage business, one big news day on the share market and a private jet later, the floor is marble. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "14:00",
+  "model": "The Numbers",
+  "format": "video",
+  "style": "bright",
+  "style_group": 2,
+  "spec": "specs/2026-12-16-1400-num-fivehires.json",
+  "files": [
+   "posts/2026-12-16/num-fivehires.mp4"
+  ],
+  "hook": "I hired five people. Here's the real bill.",
+  "scenes": [
+   "pnl",
+   "marketing",
+   "unit",
+   "pnl",
+   "cta"
+  ],
+  "buffer_id": "6b1e31c8bee0e9daaec08ed3",
+  "caption": "I hired five people and saw the real bill: wages plus super. They freed me up to push marketing, and a year later the business made $28k a month. Who would you hire first? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #hiring #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-16",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "photos",
+  "style": "",
+  "style_group": 1,
+  "spec": "specs/2026-12-16-2200-lux-year10c.json",
+  "files": [
+   "posts/2026-12-16/lux-year10c/slide-1.jpg",
+   "posts/2026-12-16/lux-year10c/slide-2.jpg",
+   "posts/2026-12-16/lux-year10c/slide-3.jpg",
+   "posts/2026-12-16/lux-year10c/slide-4.jpg",
+   "posts/2026-12-16/lux-year10c/slide-5.jpg",
+   "posts/2026-12-16/lux-year10c/slide-6.jpg"
+  ],
+  "hook": "Year 1: a $5 lunch. Year 10? Swipe.",
+  "scenes": [
+   "broke",
+   "jet",
+   "cars",
+   "yacht",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b1e31c857640054285b44ef",
+  "caption": "Year one was a $5 lunch in a broke room. Year ten: lunch on a private jet, a supercar for the commute and weekends on the superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #privatejet #entrepreneur #simulationgame",
+  "follow_up_of": "6b16489685735df213988633",
+  "note": "Follow-up of winner 'Year 1: noodles. Year 10? Swipe.' (689 views, 3.6x the 194 median of posts live 24 h+); same broke-room opener and 'Year 10? Swipe.' reveal, new slides (jet, supercar, superyacht, house). Photo set moved to the 10pm slot (rotation had it at 6am) so the follow-up keeps the winning photo format; still two videos and one photo set."
  }
 ]
