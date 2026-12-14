@@ -1,23 +1,88 @@
 # bedside.bay performance
 
-Last weekly review: **2026-12-07** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-14.
+Last weekly review: **2026-12-14** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-21.
 
 ## Planned extras from this review (read before choosing models for a day)
 
 | Slot (Sydney) | Replaces | Extra to make | Status |
 |---|---|---|---|
-| Sat 12 Dec, 6:00am | Broke to Rich video | Case video in the style of "Someone in bed 7 just said this." (646 views) and "He said one sentence." (640): the patient's own quote on screen from the very first frame, arriving word by word, before anything else is explained. Use the next patient posted longest ago (Chloe Marsh, 16 Nov). 12 Dec then has Case at 6am and 2pm: different patients and treatments (the 2pm Case post is that day's photo set). | Done 9 Dec: "Chloe, 28, just walked in. Listen." (`kit/variants/case_17_listen.py`) |
-| Sun 13 Dec, 10:00pm | Broke to Rich video | Full Game video in the style of "The whole game in 12 seconds. Go." (610 views, 18 likes, 2 shares) and "How far would you get in the ER?" (607): a challenge put to the viewer with something moving the whole time (a timer, a run), the four numbers going by. 13 Dec then has Full Game at 2pm (that day's photo set) and 10pm: different treatments. | Done 10 Dec: "Memory test. 4 numbers. No pausing." (`kit/variants/fullgame_28_memory.py`) |
+| Fri 18 Dec, 10:00pm | Full Game video | Broke to Rich video in the style of "Dr John Smith's watch at every rank." (854 views, the best post so far) and "alarm at every rank" (551): one everyday thing upgrading rank by rank, rank name as the headline, with a new object. 18 Dec then has Broke to Rich at 6am and 10pm: give the 6am one a different treatment (not "one thing at every rank"). | To do |
+| Sun 20 Dec, 6:00am | Full Game video | Case video in the style of "9 words. That's all you get." (556 views, 7.3 s average watch) and "She just skipped the whole line." (550): the patient's quote on screen from the first frame with one plain framing line. Use the patient posted longest ago. 20 Dec then has Case at 6am and 10pm: different patients and treatments. | To do |
 
 All other slots follow the normal rotation in CLAUDE.md.
 
-**Photo sets: result of the slot test (3–9 Dec).** Moving the photo set off 10pm did not help: photo sets at 6am or 2pm on 3–6 Dec got 190, 138, 121 and 410 views (mean 215), while the videos that took the 10pm slot on 3–5 Dec got 484, 601 and 432 (mean 506). So the gap is the format, not the slot. The test is over: the daily photo set goes back to whichever model's turn it is (rotation Full Game, Broke to Rich, Case; Full Game on 10 Dec), in that model's normal slot. Only two photo sets passed 350 this week, and both ask the viewer something or show a flat-lay of objects: the Bob Harris poll ("Which one first? Comment A, B, C or D", 410) and the bag flat-lay (376). Build photo sets that way. **For Max:** photo sets get about half the views of videos (mean 223 against 469 this week, 246 against 456 the week before). The playbook asks for one a day; making that one every second or third day would probably lift total views. That is a change to CLAUDE.md, so it is left as it is until you say.
+**Photo sets.** The slot test of 3–9 Dec showed the gap to videos is the format, not the slot; the daily photo set follows the rotation Full Game, Broke to Rich, Case (Broke to Rich on 17 Dec), in that model's normal slot. See the note for Max in the 7–13 Dec review.
 
-**Case patients.** Every patient in `kit/cases.json` has had a Case post. Second round so far: Graham Peters (8 Dec), Megan Lewis (9 Dec), Priya Sharma (10 Dec 6am, "She just skipped the whole line."), Clive Dunn (11 Dec 10pm, "9 words. That's all you get."), Chloe Marsh (12 Dec 6am extra, "Just walked in. Listen."), Nicole Barnes (12 Dec 2pm photo set, "3 patients. All Triage 2. Who do you see first?", with Graham Peters and Clive Dunn as the other two cards), Jack Thompson (13 Dec 6am, "Which word do you ask about first?"), Paul Morgan (14 Dec 10pm, "Just dropped this on you."), Tom Silva (15 Dec 2pm photo set, "Straight from the gym. Then he said this."), Victor Petrov (16 Dec 6am, "Triage 1. One word at a time."). Next longest ago: Sean Murphy (22 Nov). More cases from the game's library would help: ask Max.
+**Case patients.** Every patient in `kit/cases.json` has had a Case post. Second round so far: Graham Peters (8 Dec), Megan Lewis (9 Dec), Priya Sharma (10 Dec 6am, "She just skipped the whole line."), Clive Dunn (11 Dec 10pm, "9 words. That's all you get."), Chloe Marsh (12 Dec 6am extra, "Just walked in. Listen."), Nicole Barnes (12 Dec 2pm photo set, "3 patients. All Triage 2. Who do you see first?", with Graham Peters and Clive Dunn as the other two cards), Jack Thompson (13 Dec 6am, "Which word do you ask about first?"), Paul Morgan (14 Dec 10pm, "Just dropped this on you."), Tom Silva (15 Dec 2pm photo set, "Straight from the gym. Then he said this."), Victor Petrov (16 Dec 6am, "Triage 1. One word at a time."), Sean Murphy (17 Dec 10pm, "Just asked you a question."). More cases from the game's library would help: ask Max.
 
 **Buffer media (from 10 Dec).** The Buffer `create_post` tool now takes media by asset id: after the push, call `upload_asset` with each raw GitHub URL (Buffer copies the file), then pass the returned ids in `assets`. The 13 Dec posts were made this way.
 
 The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is.
+
+## Review of 7–13 Dec (metrics from Buffer, updated 2026-12-13 18:24 UTC)
+
+21 posts, about 7,040 views in total (the week before: about 7,780 across 21 posts when it was reviewed). The two newest posts (13 Dec 2pm and 10pm) had under a day of data and are listed but left out of the averages. The 14 Dec posts had no data yet.
+
+| Rank | Views | Likes | Avg watch | Posted (Sydney) | Model | Format | Hook |
+|---|---|---|---|---|---|---|---|
+| 1 | 854 | 17 | 5.9 s | 7 Dec 10pm | Broke to Rich | video | Dr John Smith's watch at every rank. |
+| 2 | 645 | 9 | 5.4 s | 11 Dec 6am | Full Game | video | True or false? ER edition. |
+| 3 | 556 | 3 | 7.3 s | 11 Dec 10pm | Case | video | Clive, 69, just said: 9 words. That's all you get. (Clive Dunn) |
+| 4 | 551 | 11 | 6.8 s | 10 Dec 10pm | Broke to Rich | video | Dr John Smith's alarm at every rank. |
+| 5 | 550 | 8 | 6.2 s | 10 Dec 6am | Case | video | She just skipped the whole line. Triage 1. (Priya Sharma) |
+| 6 | 459 | 11 | 4.8 s | 8 Dec 10pm | Case | video | They just called your name. "Dr John Smith to Bay 2." (Graham Peters) |
+| 7 | 424 | 4 | 4.8 s | 13 Dec 6am | Case | video | Jack, 30, just said this. Which word do you ask about first? (Jack Thompson) |
+| 8 | 386 | 4 | 5.3 s | 7 Dec 6am | Full Game | video | Read the monitor. That's your whole job. |
+| 9 | 382 | 3 | 4.9 s | 8 Dec 6am | Full Game | video | The ER vending machine. Everything in it is free. |
+| 10 | 364 | 0 | 5.4 s | 7 Dec 2pm | Full Game | photos | 5 things nobody tells you before Day 1 in the ER. |
+| 11 | 360 | 1 | 5.5 s | 12 Dec 6am | Case | video | Chloe, 28, just walked in. Listen. (Chloe Marsh) |
+| 12 | 277 | 1 | 5.5 s | 12 Dec 2pm | Case | photos | 3 patients. All Triage 2. Who do you see first? (Nicole Barnes) |
+| 13 | 177 | 1 | 2.5 s | 9 Dec 2pm | Case | photos | Triage just messaged you. (Megan Lewis) |
+| 14 | 173 | 3 | 5.7 s | 8 Dec 2pm | Broke to Rich | photos | Where Dr John Smith sits after a shift. Every rank. |
+| 15 | 161 | 2 | 6.3 s | 11 Dec 2pm | Broke to Rich | photos | Guess his rank. Dr John Smith just emptied his pockets. |
+| 16 | 160 | 2 | 4.2 s | 9 Dec 6am | Broke to Rich | video | Dr John Smith's wallet at every rank. |
+| 17 | 146 | 0 | 3.5 s | 10 Dec 2pm | Full Game | photos | Which doctor are you? Pick your first move. |
+| 18 | 120 | 0 | 3.2 s | 12 Dec 10pm | Full Game | video | Unboxing an entire ER. |
+| 19 | 110 | 1 | 3.7 s | 9 Dec 10pm | Full Game | video | Bored tonight? Here's your prescription. |
+| 20 | 100 | 1 | 6.7 s | 13 Dec 10pm | Full Game | video | Memory test. 4 numbers. No pausing.. About 7 h of data |
+| 21 | 81 | 0 | 5.4 s | 13 Dec 2pm | Full Game | photos | 5 badges on the table. Which one would you reach?. About 15 h of data |
+
+Late numbers for the week before: the Bob Harris photo set "Half an hour. Still bleeding." (6 Dec 2pm) grew from 410 to 765 views, the plant video (6 Dec 6am) from 396 to 628, and "One hospital. Four floors." (6 Dec 10pm) from 127 to 499. Posts keep gaining for several days, so the newest rows above will rise.
+
+### By model (19 posts with about a day of data or more)
+
+| Model | Posts | Mean views | Median | Notes |
+|---|---|---|---|---|
+| Case | 7 | 400 | 424 | The steadiest model: all five videos between 360 and 556 (mean 470). Its two photo sets got 177 and 277. |
+| Broke to Rich | 5 | 380 | 173 | The best post so far (watch, 854) and the alarm (551), but the wallet video missed (160) and both photo sets were low (173, 161). Its three videos average 522. |
+| Full Game | 7 | 308 | 364 | "True or false?" did well (645); the monitor and vending machine were middling (386, 382); the prescription (110) and unboxing (120) videos missed. |
+
+### By format and slot (same 19 posts)
+
+| Group | Posts | Mean views | Median |
+|---|---|---|---|
+| Videos | 13 | 427 | 424 |
+| Photo sets | 6 | 216 | 175 |
+| 6am (all videos) | 7 | 415 | 386 |
+| 2pm (all photo sets) | 6 | 216 | 175 |
+| 10pm (all videos) | 6 | 442 | 505 |
+
+### What this says, and how sure it is
+
+- Views per post held at about 360 to 380 for the third week. Still about 20 posts a week, so these are leads, not rules.
+- Videos again got about twice the views of photo sets (427 against 216), for the third week running. Asking the viewer a question over a flat-lay did not lift this week's photo sets (5 things 364, three patients 277, pockets 161, which doctor 146). **For Max:** the one change most likely to lift total views is making the daily photo set every second or third day instead. That is a change to CLAUDE.md, so it is left as it is until you say.
+- Broke to Rich "one thing at every rank" videos are still the account's best single format when the object is a status object people recognise (watch 854, alarm 551, plant 628 after a week); the wallet (160) shows it is not automatic.
+- Case quote-first videos are the most reliable: five out of five between 360 and 556, with the longest watch time on "9 words" (7.3 s).
+- Full Game works as a quiz with an answer ("True or false?" 645) and misses when it is the four numbers placed inside an object (prescription 110, unboxing 120, vending machine 382).
+- Weakest model: Full Game (mean 308 against 380 and 400). It gives up two video slots to the extras above.
+- The extras from the 7 Dec review: the Chloe Marsh quote video got 360 (below the Case video average); the memory test had 100 views after about 7 hours.
+
+### Extras planned at the 7 Dec review (all done)
+
+| Slot (Sydney) | Replaces | Extra to make | Status |
+|---|---|---|---|
+| Sat 12 Dec, 6:00am | Broke to Rich video | Case video in the style of "Someone in bed 7 just said this." (646 views) and "He said one sentence." (640), with Chloe Marsh. | Done 9 Dec: "Chloe, 28, just walked in. Listen." (360 views) |
+| Sun 13 Dec, 10:00pm | Broke to Rich video | Full Game video in the style of "The whole game in 12 seconds. Go." (610 views) and "How far would you get in the ER?" (607). | Done 10 Dec: "Memory test. 4 numbers. No pausing." (100 views after about 7 h) |
 
 ## Review of 30 Nov–6 Dec (metrics from Buffer, updated 2026-12-07 01:17 UTC)
 
