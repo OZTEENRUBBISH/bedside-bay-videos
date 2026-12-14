@@ -237,10 +237,10 @@ def club_dash(c, t):
     if pos > 4: text(c, f'{pos}.  {CLUB[0]}', 110, 960 + 4 * 54 - 10, 34, INK, 900)
 
 
-def club_money(c, t):
-    """Club finance sliders: ticket price, wage bill, star signing."""
+def club_money(c, t, rows=None, badge='Star signing: +6 rating'):
+    """Club finance sliders: ticket price, wage bill, star signing. rows: [[label, from, to, k0, k1], ...]"""
     ui_bg(c, t, '#101a2b', '#0b1220')
-    rows = [('Ticket price', '$25', '$32', .42, .55), ('Wage bill', '$180k', '$260k', .4, .7), ('Coach', 'Good', 'Elite', .5, 1.0)]
+    rows = rows or [('Ticket price', '$25', '$32', .42, .55), ('Wage bill', '$180k', '$260k', .4, .7), ('Coach', 'Good', 'Elite', .5, 1.0)]
     for i, (lab, a0, a1, k0, k1) in enumerate(rows):
         y = 500 + i * 190; k = ease((t - .3 - i * .4) / .6); v = lerp(k0, k1, k)
         rr(c, 60, y, 960, 160, 32, P('#1b2840'))
@@ -248,9 +248,9 @@ def club_money(c, t):
         rr(c, 100, y + 104, 880, 14, 7, P('#2c3b56')); rr(c, 100, y + 104, 880 * v, 14, 7, P('#3ee08a'))
         c.drawCircle(100 + 880 * v, y + 111, 22, P('#ffffff'))
     k = pop(clamp((t - 1.7) / .45))
-    if k > 0:
+    if k > 0 and badge:
         c.save(); c.translate(540, 1110); c.scale(k, k)
-        rr(c, -360, -60, 720, 120, 60, P(SGOLD)); num(c, 'Star signing: +6 rating', 0, 18, 48, INK, 'c'); c.restore()
+        rr(c, -360, -60, 720, 120, 60, P(SGOLD)); num(c, badge, 0, 18, 48, INK, 'c'); c.restore()
 
 
 def trophy(c, t):

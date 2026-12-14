@@ -1,0 +1,13 @@
+{
+ "model": "Full Game",
+ "format": "photos",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["Start: $2,000.", "End up owning? Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 1.8},
+  {"scene": "trading", "dur": 3, "head": ["Shares that move", "with the news"], "hud": [2, 640000, 2, 640000], "photo_t": 2.6},
+  {"scene": "office", "dur": 3, "head": ["Film studios and", "phone companies"], "hud": [3, 5200000, 3, 5200000], "photo_t": 2.6},
+  {"scene": "stadium", "dur": 3, "head": ["A sports club:", "you set the wages"], "args": {"score": [3, 1], "opp": "Sandrevale"}, "hud": [3, 9400000, 3, 9400000], "photo_t": 2.6},
+  {"scene": "yacht", "dur": 3, "head": ["A superyacht.", "It's in the shop."], "hud": [4, 31000000, 4, 31000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Start with $2,000 and one room. Own shares that move with the news, buy film studios and phone companies, run a sports club and shop for a superyacht. What would you own first? Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #tycoon #simulationgame"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b179a0be9a01f6c1ca2aa7f",
+ "scenes": [
+  {"scene": "clubmoney", "dur": 3.2, "args": {"rows": [["Ticket price", "$32", "$12", 0.6, 0.18], ["Wage bill", "$220k", "$220k", 0.55, 0.55], ["Coach", "Good", "Good", 0.5, 0.5]], "badge": "Crowd: sold out"}, "head": ["I slashed ticket", "prices. Mistake?"], "hud": [3, 5200000, 3, 4800000], "voice": "I slashed ticket prices. Bad idea?"},
+  {"scene": "stadium", "dur": 3.0, "head": ["Packed stadium.", "Still lost 1-2."], "args": {"score": [1, 2], "opp": "Corvenhall"}, "hud": [3, 4800000, 3, 4600000], "voice": "Packed stadium. We still lost."},
+  {"scene": "club", "dur": 3.2, "head": ["More fans: more", "shirts and sponsors."], "hud": [3, 4600000, 3, 7100000], "voice": "But more fans bought more shirts."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Home crowd roaring:", "2-0."], "args": {"score": [2, 0], "opp": "Brammerholt"}, "hud": [3, 7100000, 4, 9300000], "voice": "Then the home crowd got loud."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Cheap seats.", "Champions."], "hud": [4, 9300000, 4, 12800000], "voice": "Cheap seats. Champions."},
+  {"scene": "cta", "dur": 3.4, "voice": "Cheap or pricey? Startup Legacy."}
+ ],
+ "caption": "I slashed ticket prices and lost the first game in a packed stadium. The fans kept coming, sponsors followed and we won the league. Cheap or pricey? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame"
+}
