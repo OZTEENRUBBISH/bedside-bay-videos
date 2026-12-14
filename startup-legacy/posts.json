@@ -2636,7 +2636,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.28,
-  "metrics_at": "2026-12-13 16:44 Sydney",
+  "metrics_at": "2026-12-14 16:44 Sydney",
   "followed_up": "6b1ce01be4127730e142fad0"
  },
  {
@@ -2669,7 +2669,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.6,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-08",
@@ -2699,7 +2699,7 @@
   "likes": 8,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
+  "metrics_at": "2026-12-14 16:44 Sydney",
   "avg_watch_s": 6.63,
   "followed_up": "6b1a3d4b563a660e279e7129"
  },
@@ -2728,7 +2728,7 @@
   "likes": 7,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
+  "metrics_at": "2026-12-14 16:44 Sydney",
   "avg_watch_s": 6.74
  },
  {
@@ -2758,7 +2758,7 @@
   "likes": 4,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
+  "metrics_at": "2026-12-14 16:44 Sydney",
   "avg_watch_s": 4.08
  },
  {
@@ -2792,7 +2792,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 1.64,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2820,7 +2820,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 2.93,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2843,12 +2843,12 @@
    "cta"
   ],
   "buffer_id": "6b16489512d16c2e39a44203",
-  "views": 97,
+  "views": 101,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 1.84,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 1.85,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-10",
@@ -2878,12 +2878,12 @@
    "cta"
   ],
   "buffer_id": "6b16489685735df213988633",
-  "views": 689,
+  "views": 690,
   "likes": 8,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
-  "avg_watch_s": 4.62,
+  "metrics_at": "2026-12-14 16:44 Sydney",
+  "avg_watch_s": 4.61,
   "followed_up": "6b1e31c857640054285b44ef"
  },
  {
@@ -2918,7 +2918,7 @@
   "likes": 1,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
+  "metrics_at": "2026-12-14 16:44 Sydney",
   "avg_watch_s": 4.27
  },
  {
@@ -2943,12 +2943,12 @@
   ],
   "buffer_id": "6b179a0ba28b87b0a41aa2b1",
   "note": "Full Game told with the age-timeline opener that wins for Broke to Rich.",
-  "views": 90,
+  "views": 113,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney",
-  "avg_watch_s": 3.39
+  "metrics_at": "2026-12-14 16:44 Sydney",
+  "avg_watch_s": 3.98
  },
  {
   "date": "2026-12-11",
@@ -2971,12 +2971,13 @@
    "cta"
   ],
   "buffer_id": "6b179a0be9a01f6c1ca2aa7f",
-  "views": 392,
-  "likes": 4,
+  "views": 472,
+  "likes": 5,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 3.92,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 4.08,
+  "metrics_at": "2026-12-14 16:44 Sydney",
+  "followed_up": "6b1f831bcc218f1d97ec4439"
  },
  {
   "date": "2026-12-12",
@@ -2999,12 +3000,12 @@
    "cta"
   ],
   "buffer_id": "6b18eb8c94ff6218564619b0",
-  "views": 276,
+  "views": 277,
   "likes": 5,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 4.81,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 4.86,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-12",
@@ -3027,12 +3028,12 @@
    "cta"
   ],
   "buffer_id": "6b18eb8de1411cd0877ef6a1",
-  "views": 233,
-  "likes": 5,
+  "views": 332,
+  "likes": 6,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 4.37,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 4.58,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-12",
@@ -3060,12 +3061,12 @@
    "cta"
   ],
   "buffer_id": "6b18eb8e03621d50717123b6",
-  "views": 69,
+  "views": 162,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 2.59,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 3.6,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-13",
@@ -3093,12 +3094,12 @@
    "offer",
    "cta"
   ],
-  "views": 8,
+  "views": 182,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 0,
-  "metrics_at": "2026-12-13 16:44 Sydney"
+  "avg_watch_s": 4.85,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-13",
@@ -3122,7 +3123,13 @@
    "office",
    "yacht",
    "cta"
-  ]
+  ],
+  "views": 122,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.41,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-13",
@@ -3144,7 +3151,13 @@
    "club",
    "trophy",
    "cta"
-  ]
+  ],
+  "views": 98,
+  "likes": 1,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 4.71,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-14",
@@ -3169,7 +3182,13 @@
   "caption": "My friends laughed at my business plan. Thirty staff and a share price through the roof later, they come to my parties. Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "buffer_id": "6b1b8e86d26164b7b9eb60db",
   "follow_up_of": "6b110281d3dcc50e951b8f2e",
-  "note": "Follow-up of winner 'They laughed at my first idea.' (666 views after 131 h, 3.8x the 175 median of posts live 24 h+); same bright doubter's-laugh hook and broke-room opening, new headlines and a mansion ending. Sits in the day's own Broke to Rich slot."
+  "note": "Follow-up of winner 'They laughed at my first idea.' (666 views after 131 h, 3.8x the 175 median of posts live 24 h+); same bright doubter's-laugh hook and broke-room opening, new headlines and a mansion ending. Sits in the day's own Broke to Rich slot.",
+  "views": 1,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 0,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-14",
@@ -3197,7 +3216,13 @@
    "cta"
   ],
   "caption": "Where every $100 of sales goes: stock, wages and super, rent, ads and tax. I keep $21. How much would you keep? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #moneytips #simulationgame",
-  "buffer_id": "6b1b8e8704d05f6a737158c2"
+  "buffer_id": "6b1b8e8704d05f6a737158c2",
+  "views": 0,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 0,
+  "metrics_at": "2026-12-14 16:44 Sydney"
  },
  {
   "date": "2026-12-14",
@@ -3374,5 +3399,59 @@
   "caption": "Year one was a $5 lunch in a broke room. Year ten: lunch on a private jet, a supercar for the commute and weekends on the superyacht. What would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #privatejet #entrepreneur #simulationgame",
   "follow_up_of": "6b16489685735df213988633",
   "note": "Follow-up of winner 'Year 1: noodles. Year 10? Swipe.' (689 views, 3.6x the 194 median of posts live 24 h+); same broke-room opener and 'Year 10? Swipe.' reveal, new slides (jet, supercar, superyacht, house). Photo set moved to the 10pm slot (rotation had it at 6am) so the follow-up keeps the winning photo format; still two videos and one photo set."
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 2,
+  "spec": "specs/2026-12-17-0600-club-cheap.json",
+  "files": [
+   "posts/2026-12-17/club-cheap.mp4"
+  ],
+  "hook": "I slashed ticket prices. Mistake?",
+  "scenes": [
+   "clubmoney",
+   "stadium",
+   "club",
+   "stadium",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b1f831bcc218f1d97ec4439",
+  "caption": "I slashed ticket prices and lost the first game in a packed stadium. The fans kept coming, sponsors followed and we won the league. Cheap or pricey? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
+  "follow_up_of": "6b179a0be9a01f6c1ca2aa7f",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
+  "note": "Follow-up of winner 'I raised ticket prices. Mistake?' (472 views, 2.6x the 182 median of posts live 24 h+): same clubmoney opener, upbeat style and 'Mistake?' decision hook, reversed (prices cut), new clubs and lines. Took the Job Offer slot (rotation) so the day keeps a style-1 post in the middle and no model runs back to back."
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "style": "",
+  "style_group": 1,
+  "spec": "specs/2026-12-17-1400-game-own.json",
+  "files": [
+   "posts/2026-12-17/game-own/slide-1.jpg",
+   "posts/2026-12-17/game-own/slide-2.jpg",
+   "posts/2026-12-17/game-own/slide-3.jpg",
+   "posts/2026-12-17/game-own/slide-4.jpg",
+   "posts/2026-12-17/game-own/slide-5.jpg",
+   "posts/2026-12-17/game-own/slide-6.jpg"
+  ],
+  "hook": "Start: $2,000. End up owning? Swipe.",
+  "scenes": [
+   "broke",
+   "trading",
+   "office",
+   "stadium",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b1f831c4e5641fbcc075781",
+  "caption": "Start with $2,000 and one room. Own shares that move with the news, buy film studios and phone companies, run a sports club and shop for a superyacht. What would you own first? Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #tycoon #simulationgame"
  }
 ]

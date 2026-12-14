@@ -174,3 +174,42 @@ Winners (≥ 356 views, live ≥ 24 h):
 - Luxury photos "Year 1: this room. Year 10? Swipe." (510, new winner) → followed up by "Year 1: noodles. Year 10? Swipe." (10 Dec 22:00 photo set, same broke-room opener and "The ___:" reveal slides). 10 Dec's 10pm slot was already Luxury (the weakest model on the day), so no other model lost a slot.
 
 Weekly-review extras for the next 7 days: the Luxury follow-up above, plus one more BTR story video (age timeline or doubter's quote, new content) in a Full Game slot later in the week (Full Game is the weakest model). Next review: first run on or after Mon 14 Dec.
+
+## Review 2026-12-14 (Mon; weekly review)
+Sent posts 8 Dec 06:00 – 14 Dec 14:00, views as Buffer reported them at 16:44 Sydney, 14 Dec (metrics refreshed 13 Dec 19:19 UTC). Median of the 17 posts live 24 h or more = 182 views, so the winner bar is 364.
+
+| Rank | Posted (Sydney) | Model | Format | Hook | Views | Likes | Avg watch |
+|---|---|---|---|---|---|---|---|
+| 1 | 10 Dec 22:00 | Luxury Unlocks | photos | Year 1: noodles. Year 10? Swipe. | 690 | 8 | 4.6 s |
+| 2 | 8 Dec 22:00 | Broke to Rich | video | The bank said: no loan for you. | 579 | 8 | 6.6 s |
+| 3 | 11 Dec 22:00 | Club Owner | video | I raised ticket prices. Mistake? | 472 | 5 | 4.1 s |
+| 4 | 8 Dec 06:00 | Broke to Rich | video | I quit my job to sell from a garage. | 469 | 9 | 4.3 s |
+| 5 | 12 Dec 14:00 | The Numbers | video | I raised my price. Customers left. | 332 | 6 | 4.6 s |
+| 6 | 9 Dec 06:00 | Job Offer | video | Age 22: my first job offer. | 324 | 7 | 6.7 s |
+| 7 | 12 Dec 06:00 | Broke to Rich | video | They said: get a real job. | 277 | 5 | 4.9 s |
+| 8 | 8 Dec 14:00 | The Numbers | photos | 3 money mistakes I made early | 194 | 1 | 5.6 s |
+| 9 | 13 Dec 06:00 | Job Offer | photos | Every job I took, Analyst to CEO. | 182 | 0 | 4.9 s |
+| 10 | 11 Dec 06:00 | Job Offer | photos | Broke at 25. Then my phone rang. | 164 | 1 | 4.3 s |
+| 11 | 12 Dec 22:00 | Luxury Unlocks | photos | Me at 22: I'll never waste money. Swipe. | 162 | 0 | 3.6 s |
+| 12 | 9 Dec 14:00 | Broke to Rich | video | Age 18: a camp bed, $2,000. | 152 | 4 | 4.1 s |
+| 13 | 10 Dec 06:00 | Broke to Rich | video | One news headline. My shares took off. | 140 | 1 | 2.9 s |
+| 14 | 13 Dec 14:00 | Broke to Rich | video | The investor said: not a chance. | 122 | 1 | 4.4 s |
+| 15 | 11 Dec 14:00 | Full Game | video | Age 20: $2,000. 29 industries. | 113 | 0 | 4.0 s |
+| 16 | 10 Dec 14:00 | The Numbers | video | I doubled my ads. Profit went down. | 101 | 0 | 1.9 s |
+| 17 | 13 Dec 22:00 | Club Owner | video | My stadium was half empty. | 98 | 1 | 4.7 s (live < 24 h) |
+| 18 | 9 Dec 22:00 | Club Owner | photos | I bought the worst club in the league. | 76 | 0 | 1.6 s |
+| – | 14 Dec 06:00 / 14:00 | Broke to Rich / The Numbers | video / photos | (live < 12 h, metrics not refreshed) | 1 / 0 | 0 | |
+
+Average views by model (posts live 24 h+): Luxury Unlocks 426 (2), Broke to Rich 290 (6), Club Owner 274 (2), Job Offer 223 (3), The Numbers 209 (3), Full Game 113 (1).
+
+Takeaways: price/money decision hooks are working on both styles ("I raised ticket prices. Mistake?", "I raised my price. Customers left."). Doubter's-quote BTR videos still hold the longest watch times (6.6 s for the bank). The "Year 1 / Year 10? Swipe." Luxury photo pattern is the top post for the second week running. Full Game is the weakest model again (113) and Job Offer photo sets sit at 160–180.
+
+Winners (≥ 364 views, live ≥ 24 h):
+- Luxury photos "Year 1: noodles. Year 10? Swipe." (690): already followed up 16 Dec 22:00.
+- BTR "The bank said: no loan for you." (579): already followed up 13 Dec 14:00.
+- BTR "I quit my job to sell from a garage." (469): already followed up 15 Dec 14:00.
+- Club "I raised ticket prices. Mistake?" (472, new winner) → followed up by "I slashed ticket prices. Mistake?" (17 Dec 06:00 video, same clubmoney opener, upbeat style and "Mistake?" hook). It took that day's Job Offer slot (Job Offer is the second weakest model; Full Game's 2pm slot could not be used without leaving the day with no style-1 post).
+
+Queue cap: with 8 posts queued at the start of this run, only 2 new posts fitted under the 10-post limit, so **17 Dec 22:00 is still empty** for the next run. Rotation gives it to Club Owner, but 6am that day is already Club: give 17 Dec 22:00 to Job Offer instead (video, since 2pm is the day's photo set).
+
+Weekly-review extras for the next 7 days: one more "price decision + Mistake?" hook on The Numbers (style 2) and one more "Year 1 / Year 10? Swipe." photo set (Luxury or Broke to Rich), each in a Full Game slot while keeping both styles every day. Next review: first run on or after Mon 21 Dec.
