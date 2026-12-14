@@ -1823,5 +1823,49 @@
   "hook": "Watch this room. Don't blink. (a new treatment: one continuous shot of one room with no cuts; on every promotion the things around Dr John Smith are swapped in place one at a time with a pop, mattress to a real bed to a king bed, bare bulb to lampshade to chandelier, brick-wall window to city view to a floor-to-ceiling sunset, rent overdue to rent paid to art, noodle cup to plants, bare boards to rug to marble, the wall repainted, his outfit changing and the career card climbing; end card Start in the broke room. Climb to ED Director.; music bright; voice Kokoro am_michael, no Gemini key in this run)",
   "script": "kit/variants/b2r_35_room_glowup.py",
   "buffer_id": "6b1e1e4b5764005428564a6e"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-17/full-game-32-two-truths-one-lie.mp4"
+  ],
+  "hook": "2 truths. 1 lie. Spot the lie. Comment 1, 2 or 3. (a game put to the viewer with something moving the whole time: three numbered statement cards deal in while a spotlight hops between them and three answer buttons pulse: 163 patients are waiting, You start as the ED Director, Nobody tells you the diagnosis; then card 2 shakes and is stamped LIE, You start as the Intern; Dr John Smith climbs a five-step staircase changing outfit on every step, 5 ranks to climb; The other two? True. with a counter running to 163 and the 4 moves; end card No lie: it's free to play.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/fullgame_32_two_truths.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b1f71565f81751efe4ad234"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-1.jpg",
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-2.jpg",
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-3.jpg",
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-4.jpg",
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-5.jpg",
+   "posts/2026-12-17/broke-to-rich-36-birthday-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's birthday. Every rank. Which party do you want? (a question put to the viewer over a flat-lay: slide 1 shows five instant photos of his birthday cake on a desk numbered 1 to 5, Comment 1 to 5; slides 2 to 6 show one photo per rank taped to that rank's surface with his hand-written line and the career card: Intern one cupcake on a moving box, Resident a break room sheet cake, Registrar two tiers, Consultant three tiers with sparklers, ED Director five gold tiers, one per rank; the last slide carries Play free at bedsidebay.com)",
+  "script": "kit/variants/b2r_36_birthday_photos.py",
+  "buffer_id": "6b1f7157bee0e9daae209819"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-17/case-sean-murphy-asked-you-a-question.mp4"
+  ],
+  "hook": "Sean, 45, just asked you a question. (quote first as one giant speech bubble from his portrait: his exact words fill it word by word from the first frame in time with the voice, his own closing question stays lit while question marks orbit him, He's asking YOU.; then an answer sheet: his card with problem, triage and level, HIS QUESTION, an empty YOUR ANSWER box stamped FIND OUT FIRST., You don't know yet. Nobody tells you.; the four moves on the clock; end card Sean is still waiting for your answer.; the ad never answers the question; second post for Sean Murphy, first was 22 Nov; music tense; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "case_id": "sean-murphy",
+  "script": "kit/variants/case_21_asked.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b1f71585f81751efe4ad236"
  }
 ]
