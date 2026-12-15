@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "offer", "dur": 3.1, "head": ["CEO at 28.", "Here's how I got there."], "args": {"title": "Chief Executive Officer", "pay": "$64,000 / month", "who": "Headhunter: proven record", "tag_": "HEADHUNTER"}, "voice": "C E O at twenty eight. Here's how."},
+  {"scene": "broke", "dur": 3.3, "head": ["Rewind to 21:", "no job. No replies."], "hud": [0, 2000, 0, 1600], "voice": "Rewind to twenty one. No job. No replies."},
+  {"scene": "offer", "dur": 3.0, "head": ["Age 22: one yes.", "I grabbed it."], "args": {"title": "Support Assistant", "pay": "$3,700 / month", "who": "Requires: a phone", "tag_": "FIRST OFFER"}, "voice": "Age twenty two. One yes. I grabbed it."},
+  {"scene": "offer", "dur": 3.1, "head": ["Age 25: I bought a car", "to get this one."], "args": {"title": "Operations Manager", "pay": "$13,800 / month", "who": "Requires: a car", "tag_": "NEW OFFER"}, "voice": "Age twenty five. This one needed a car."},
+  {"scene": "ladder", "dur": 3.2, "head": ["Four offers later:", "the top job."], "args": {"roles": [["Support Assistant", "$3,700/mo"], ["Team Leader", "$6,900/mo"], ["Operations Manager", "$13,800/mo"], ["CEO", "$64,000/mo"]]}, "voice": "Four offers later, the top job."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you take it? Startup Legacy."}
+ ],
+ "caption": "CEO at 28, but at 21 nobody even replied. One yes, a car for the next role, then a headhunter. Would you take the top job? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame"
+}

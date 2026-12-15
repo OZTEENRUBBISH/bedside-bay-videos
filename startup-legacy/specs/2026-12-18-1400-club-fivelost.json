@@ -1,0 +1,15 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "bright",
+ "follow_up_of": "6b1a3d4beaf8fcd7aca8b187",
+ "scenes": [
+  {"scene": "stadium", "dur": 3.0, "head": ["My club lost", "five in a row."], "args": {"score": [0, 4], "opp": "Esterbrae"}, "hud": [3, 5200000, 3, 4900000], "voice": "My club lost five in a row."},
+  {"scene": "clubmoney", "dur": 3.1, "head": ["So I paid for", "an elite coach."], "args": {"rows": [["Coach", "Basic", "Elite", 0.2, 1.0], ["Wage bill", "$190k", "$240k", 0.4, 0.6], ["Ticket price", "$28", "$28", 0.47, 0.47]], "badge": "New coach: Elite"}, "hud": [3, 4900000, 3, 4100000], "voice": "So I paid for an elite coach."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Game six:", "3-2. Finally."], "args": {"score": [3, 2], "opp": "Glenvarra"}, "hud": [3, 4100000, 3, 4700000], "voice": "Game six. Three two. Finally."},
+  {"scene": "club", "dur": 3.2, "head": ["We kept winning.", "The money followed."], "hud": [3, 4700000, 4, 9100000], "voice": "We kept winning. The money followed."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Same club.", "League champions."], "hud": [4, 9100000, 4, 12800000], "voice": "Same club. League champions."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you have sold? Startup Legacy."}
+ ],
+ "caption": "Five losses in a row, so I paid for an elite coach. Game six turned it around, the money followed and we took the title. Would you have sold the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame"
+}

@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "garage", "dur": 3.0, "head": ["Dad said: it won't", "last a month."], "hud": [0, 2000, 0, 2000], "voice": "Dad said, it won't last a month."},
+  {"scene": "trading", "dur": 3.0, "head": ["Month 6: I bought", "my first shares."], "hud": [0, 2000, 1, 48000], "voice": "Month six. I bought my first shares."},
+  {"scene": "office", "dur": 3.0, "head": ["Year 3: a real office.", "A real team."], "hud": [1, 48000, 2, 870000], "voice": "Year three. A real office. A real team."},
+  {"scene": "watch", "dur": 3.1, "head": ["Year 5: two gold", "watches. One for Dad."], "hud": [2, 870000, 3, 6400000], "voice": "Year five. Two gold watches. One for Dad."},
+  {"scene": "yacht", "dur": 3.1, "head": ["Year 8: Dad says", "he always knew."], "hud": [3, 6400000, 4, 29000000], "voice": "Year eight. Dad says he always knew."},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "Dad said my garage business wouldn't last a month. Eight years and one superyacht later, he says he always knew. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

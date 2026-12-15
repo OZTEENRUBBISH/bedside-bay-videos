@@ -1,0 +1,13 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "scenes": [
+  {"scene": "cars", "dur": 3, "head": ["Keep the supercars?", "Or swap? Swipe."], "hud": [4, 46000000, 4, 46000000], "photo_t": 2.6},
+  {"scene": "watch", "dur": 3, "head": ["Swap them for", "a gold watch?"], "hud": [4, 46000000, 4, 46000000], "photo_t": 2.2},
+  {"scene": "jet", "dur": 3, "head": ["Or your own", "private jet?"], "hud": [4, 46000000, 4, 46000000], "photo_t": 2.6},
+  {"scene": "yacht", "dur": 3, "head": ["Or a superyacht", "at sunset?"], "hud": [4, 46000000, 4, 46000000], "photo_t": 2.6},
+  {"scene": "mansion", "car_in": false, "dur": 3, "head": ["Or this house?", "You keep just one."], "hud": [4, 46000000, 4, 46000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "You keep just one: the supercars, the gold watch, the private jet, the superyacht or the house. Which one and why? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #wouldyourather #simulationgame"
+}
