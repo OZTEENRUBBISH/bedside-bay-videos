@@ -3157,7 +3157,8 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.78,
-  "metrics_at": "2026-12-15 16:44 Sydney"
+  "metrics_at": "2026-12-15 16:44 Sydney",
+  "followed_up": "6b20d53c54d6a426baa0c0af"
  },
  {
   "date": "2026-12-14",
@@ -3471,5 +3472,108 @@
   ],
   "buffer_id": "6b1f831c4e5641fbcc075781",
   "caption": "Start with $2,000 and one room. Own shares that move with the news, buy film studios and phone companies, run a sports club and shop for a superyacht. What would you own first? Free on the App Store: Startup Legacy. #businessgame #entrepreneur #mobilegames #tycoon #simulationgame"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "22:00",
+  "model": "Job Offer",
+  "format": "video",
+  "style": "bright",
+  "style_group": 2,
+  "spec": "specs/2026-12-17-2200-offer-ceo28.json",
+  "files": [
+   "posts/2026-12-17/offer-ceo28.mp4"
+  ],
+  "hook": "CEO at 28. Here's how I got there.",
+  "scenes": [
+   "offer",
+   "broke",
+   "offer",
+   "offer",
+   "ladder",
+   "cta"
+  ],
+  "buffer_id": "6b20d53b54d6a426baa0c0ac",
+  "caption": "CEO at 28, but at 21 nobody even replied. One yes, a car for the next role, then a headhunter. Would you take the top job? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame",
+  "note": "Job Offer moved here from 6am, which went to the Club follow-up that day.",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 1,
+  "spec": "specs/2026-12-18-0600-btr-dad.json",
+  "files": [
+   "posts/2026-12-18/btr-dad.mp4"
+  ],
+  "hook": "Dad said: it won't last a month.",
+  "scenes": [
+   "garage",
+   "trading",
+   "office",
+   "watch",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b20d53b54d6a426baa0c0ad",
+  "caption": "Dad said my garage business wouldn't last a month. Eight years and one superyacht later, he says he always knew. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "14:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style": "bright",
+  "style_group": 2,
+  "spec": "specs/2026-12-18-1400-club-fivelost.json",
+  "files": [
+   "posts/2026-12-18/club-fivelost.mp4"
+  ],
+  "hook": "My club lost five in a row.",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b20d53c54d6a426baa0c0af",
+  "caption": "Five losses in a row, so I paid for an elite coach. Game six turned it around, the money followed and we took the title. Would you have sold the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
+  "follow_up_of": "6b1a3d4beaf8fcd7aca8b187",
+  "note": "Follow-up of winner 'My stadium was half empty.' (466 views after 43 h, 2.5x the 187.5 median of posts live 24 h+): same stadium opener, bright style and problem-then-one-fix story, new fix (elite coach), scores and lines. Takes The Numbers slot (weakest model on 18 Dec's rotation, ~169 avg views).",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "photos",
+  "style": "",
+  "style_group": 1,
+  "spec": "specs/2026-12-18-2200-lux-keepone.json",
+  "files": [
+   "posts/2026-12-18/lux-keepone/slide-1.jpg",
+   "posts/2026-12-18/lux-keepone/slide-2.jpg",
+   "posts/2026-12-18/lux-keepone/slide-3.jpg",
+   "posts/2026-12-18/lux-keepone/slide-4.jpg",
+   "posts/2026-12-18/lux-keepone/slide-5.jpg",
+   "posts/2026-12-18/lux-keepone/slide-6.jpg"
+  ],
+  "hook": "Keep the supercars? Or swap? Swipe.",
+  "scenes": [
+   "cars",
+   "watch",
+   "jet",
+   "yacht",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b20d53deb329bc9ebc96c45",
+  "caption": "You keep just one: the supercars, the gold watch, the private jet, the superyacht or the house. Which one and why? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #wouldyourather #simulationgame"
  }
 ]
