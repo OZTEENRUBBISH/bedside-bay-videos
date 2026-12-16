@@ -3005,7 +3005,8 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5,
-  "metrics_at": "2026-12-16 16:44 Sydney"
+  "metrics_at": "2026-12-16 16:44 Sydney",
+  "followed_up": "6b2226bdff6a692064713419"
  },
  {
   "date": "2026-12-12",
@@ -3581,5 +3582,83 @@
   ],
   "buffer_id": "6b20d53deb329bc9ebc96c45",
   "caption": "You keep just one: the supercars, the gold watch, the private jet, the superyacht or the house. Which one and why? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #wouldyourather #simulationgame"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "photos",
+  "style": "",
+  "style_group": 2,
+  "spec": "specs/2026-12-19-0600-offer-payslip.json",
+  "files": [
+   "posts/2026-12-19/offer-payslip/slide-1.jpg",
+   "posts/2026-12-19/offer-payslip/slide-2.jpg",
+   "posts/2026-12-19/offer-payslip/slide-3.jpg",
+   "posts/2026-12-19/offer-payslip/slide-4.jpg",
+   "posts/2026-12-19/offer-payslip/slide-5.jpg",
+   "posts/2026-12-19/offer-payslip/slide-6.jpg"
+  ],
+  "hook": "Age 22: $3,800 a month. Age 31? Swipe.",
+  "scenes": [
+   "offer",
+   "office",
+   "offer",
+   "offer",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b2226bc7015302f331f5ab5",
+  "caption": "A phone got me the first job. A car got me the next one. Then a headhunter called about the CEO chair. What was your first pay? Free on the App Store: Startup Legacy. #career #salary #ceo #careergrowth #simulationgame"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "tense",
+  "style_group": 1,
+  "spec": "specs/2026-12-19-1400-btr-teacher.json",
+  "files": [
+   "posts/2026-12-19/btr-teacher.mp4"
+  ],
+  "hook": "My teacher said: be realistic.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "office",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b2226bdff6a692064713419",
+  "caption": "My teacher told me to be realistic. Ten garage orders, one good news day on the share market and nine years later, this is the house. Who told you to aim lower? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
+  "follow_up_of": "6b18eb8c94ff6218564619b0",
+  "note": "Follow-up of winner 'They said: get a real job.' (365 views, 2.2x the 169.5 median of posts live 24 h+): same tense doubter's-quote hook and broke-room opener, new content. Takes the Full Game slot (weakest model on 19 Dec's rotation)."
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 2,
+  "spec": "specs/2026-12-19-2200-club-wonlost.json",
+  "files": [
+   "posts/2026-12-19/club-wonlost.mp4"
+  ],
+  "hook": "We won every game. I lost $61,000.",
+  "scenes": [
+   "pnl",
+   "stadium",
+   "clubmoney",
+   "pnl",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b2226bdff6a69206471341a",
+  "caption": "My club won every game and still lost money, because the wage bill was bigger than tickets, sponsors, merch and TV combined. Would you cut wages or sell the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
  }
 ]
