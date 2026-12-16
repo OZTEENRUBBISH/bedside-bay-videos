@@ -1910,5 +1910,49 @@
   "script": "kit/variants/b2r_38_stethoscope.py",
   "voice": "kokoro am_michael",
   "buffer_id": "6b20c102f0389ed5ed4370bf"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-19/case-ben-taylor-you-get-5-seconds.mp4"
+  ],
+  "hook": "Ben, 22, just said this. You get 5 seconds. (quote first as a challenge on the clock: from the first frame his exact words sit on a big card over a violet screen while a countdown ring runs 5 to 1 and the voice reads them once, then a TIME'S UP stamp; Time's up. What did Ben say? with every word on the card blacked out, No rewinding.; his chart row by row with a padlocked Diagnosis row, That part is your job.; Your turn, Dr John Smith. 4 moves. as four tiles; end card 5 seconds to read it. 4 moves to solve it.; second post for Ben Taylor, first was 24 Nov; music tense; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "case_id": "ben-taylor",
+  "script": "kit/variants/case_22_five_seconds.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b22135139263067903fbd21"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-19/full-game-33-pager-wont-stop-1.jpg",
+   "posts/2026-12-19/full-game-33-pager-wont-stop-2.jpg",
+   "posts/2026-12-19/full-game-33-pager-wont-stop-3.jpg",
+   "posts/2026-12-19/full-game-33-pager-wont-stop-4.jpg",
+   "posts/2026-12-19/full-game-33-pager-wont-stop-5.jpg",
+   "posts/2026-12-19/full-game-33-pager-wont-stop-6.jpg"
+  ],
+  "hook": "Day 1. Your pager won't stop. (the game arrives as four pages on a chunky illustrated pager, one per slide with a picture of what the page means underneath: slide 1 Dr John Smith, report to the ER, 4 pages, read them all; slide 2 Page 1: 163 patients waiting, a waiting room of faces; slide 3 Page 2: 4 moves per patient, Nobody tells you the diagnosis.; slide 4 Page 3: 5 ranks to climb, Dr John Smith on five steps; slide 5 Page 4: 4 ways to play, Which one first? Comment 1, 2, 3 or 4; slide 6 end card Answer the page.)",
+  "script": "kit/variants/fullgame_33_pager_photos.py",
+  "buffer_id": "6b221352ff6a6920646c02ad"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-19/broke-to-rich-39-pen-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's pen at every rank. (in the style of the watch, alarm and stethoscope videos with a new object and stage: the pen signs J. Smith on a form on a clipboard again on every cut while he stands beside it, rank name as the headline and the career card climbing; Intern a chewed stick pen borrowed from the front desk on a string, Resident a four-colour click pen that signs in four colours, Registrar steel with his name on it, Consultant a fountain pen that signs slowly, ED Director gold with its own case; end card Start with a borrowed pen. Climb to ED Director.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/b2r_39_pen.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b221353ff6a6920646c02ae"
  }
 ]
