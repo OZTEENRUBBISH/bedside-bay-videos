@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {"scene": "offer", "dur": 3, "head": ["Age 22: $3,800 a", "month. Age 31? Swipe."], "args": {"title": "Support Assistant", "pay": "$3,800 / month", "who": "Requires: a phone", "tag_": "AGE 22"}, "photo_t": 1.0},
+  {"scene": "office", "dur": 3, "head": ["Age 24: my own", "desk. And a team."], "hud": [1, 31000, 1, 31000], "photo_t": 2.6},
+  {"scene": "offer", "dur": 3, "head": ["Age 27: great pay.", "I had to own a car."], "args": {"title": "Sales Director", "pay": "$17,400 / month", "who": "Requires: a car", "tag_": "AGE 27"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["Age 31: I didn't", "even apply."], "args": {"title": "Chief Executive Officer", "pay": "$66,000 / month", "who": "Headhunter: proven record", "tag_": "HEADHUNTER"}, "photo_t": 1.0},
+  {"scene": "mansion", "dur": 3, "head": ["Age 33: what that", "salary turned into."], "hud": [4, 14000000, 4, 14000000], "car_in": false, "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "A phone got me the first job. A car got me the next one. Then a headhunter called about the CEO chair. What was your first pay? Free on the App Store: Startup Legacy. #career #salary #ceo #careergrowth #simulationgame"
+}

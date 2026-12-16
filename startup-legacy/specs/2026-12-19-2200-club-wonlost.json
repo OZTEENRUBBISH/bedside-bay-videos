@@ -1,0 +1,14 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "pnl", "dur": 3.2, "head": ["We won every game.", "I lost $61,000."], "args": {"rows": [["Tickets", 186000], ["Sponsors", 112000], ["Merch", 41000], ["TV rights", 60000], ["Wage bill", -460000]]}, "hud": [3, 5100000, 3, 5039000], "voice": "We won every game. I lost sixty one grand."},
+  {"scene": "stadium", "dur": 3.0, "head": ["The fans loved it.", "My bank didn't."], "args": {"score": [4, 0], "opp": "Corvenhall"}, "hud": [3, 5039000, 3, 4800000], "voice": "The fans loved it. My bank didn't."},
+  {"scene": "clubmoney", "dur": 3.1, "head": ["So I cut", "the wage bill."], "args": {"rows": [["Wage bill", "$460k", "$310k", 0.9, 0.55], ["Coach", "Elite", "Elite", 1.0, 1.0], ["Ticket price", "$30", "$30", 0.5, 0.5]], "badge": "Wage bill: -$150k"}, "hud": [3, 4800000, 3, 4800000], "voice": "So I cut the wage bill."},
+  {"scene": "pnl", "dur": 3.2, "head": ["Next month:", "$89,000 profit."], "args": {"rows": [["Tickets", 186000], ["Sponsors", 112000], ["Merch", 41000], ["TV rights", 60000], ["Wage bill", -310000]]}, "hud": [3, 4800000, 3, 4889000], "voice": "Next month, eighty nine grand profit."},
+  {"scene": "trophy", "dur": 3.0, "head": ["And we still", "won the league."], "hud": [3, 4889000, 4, 10400000], "voice": "And we still won the league."},
+  {"scene": "cta", "dur": 3.4, "voice": "Would you cut wages? Startup Legacy."}
+ ],
+ "caption": "My club won every game and still lost money, because the wage bill was bigger than tickets, sponsors, merch and TV combined. Would you cut wages or sell the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame"
+}

@@ -1,0 +1,15 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "tense",
+ "follow_up_of": "6b18eb8c94ff6218564619b0",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["My teacher said:", "be realistic."], "hud": [0, 2000, 0, 2000], "voice": "My teacher said, be realistic."},
+  {"scene": "garage", "dur": 3.0, "head": ["Month 1: ten orders", "from a garage."], "hud": [0, 2000, 1, 18000], "toasts": [[0.7, 2.3, "Order no. 10", "+$95"]], "voice": "Month one. Ten orders from a garage."},
+  {"scene": "trading", "dur": 3.0, "head": ["Year 2: good news.", "My shares jumped."], "hud": [1, 18000, 2, 540000], "voice": "Year two. Good news. My shares jumped."},
+  {"scene": "office", "dur": 3.0, "head": ["Year 5: sixty people", "work for me."], "hud": [2, 540000, 3, 7200000], "voice": "Year five. Sixty people work for me."},
+  {"scene": "mansion", "dur": 3.1, "head": ["Year 9: realistic", "enough?"], "hud": [3, 7200000, 4, 24000000], "voice": "Year nine. Realistic enough?"},
+  {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}
+ ],
+ "caption": "My teacher told me to be realistic. Ten garage orders, one good news day on the share market and nine years later, this is the house. Who told you to aim lower? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}
