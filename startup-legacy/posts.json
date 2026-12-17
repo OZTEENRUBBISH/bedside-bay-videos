@@ -3690,5 +3690,82 @@
   "buffer_id": "6b2226bdff6a69206471341a",
   "caption": "My club won every game and still lost money, because the wage bill was bigger than tickets, sponsors, merch and TV combined. Would you cut wages or sell the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style": "bright",
+  "style_group": 1,
+  "spec": "specs/2026-12-20-0600-btr-bus.json",
+  "files": [
+   "posts/2026-12-20/btr-bus.mp4"
+  ],
+  "hook": "Age 22: I couldn't afford the bus.",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "jet",
+   "cars",
+   "cta"
+  ],
+  "buffer_id": "6b2377f4df101201b0d745f5",
+  "caption": "At 22 I couldn't afford the bus. A garage startup, a real office and a private jet later, the hard part is picking a supercar. How do you get to work? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "14:00",
+  "model": "The Numbers",
+  "format": "photos",
+  "style": "",
+  "style_group": 2,
+  "spec": "specs/2026-12-20-1400-num-halfprice.json",
+  "files": [
+   "posts/2026-12-20/num-halfprice/slide-1.jpg",
+   "posts/2026-12-20/num-halfprice/slide-2.jpg",
+   "posts/2026-12-20/num-halfprice/slide-3.jpg",
+   "posts/2026-12-20/num-halfprice/slide-4.jpg",
+   "posts/2026-12-20/num-halfprice/slide-5.jpg",
+   "posts/2026-12-20/num-halfprice/slide-6.jpg"
+  ],
+  "hook": "I cut my price in half. Mistake? Swipe.",
+  "scenes": [
+   "pricing",
+   "pnl",
+   "marketing",
+   "unit",
+   "pnl",
+   "cta"
+  ],
+  "buffer_id": "6b2377f5f2e4ce8c6e626e1a",
+  "caption": "I cut my price from $99 to $49 and everyone called it a mistake. More customers, more repeat orders, ten times the profit. Would you have dared? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #pricing #simulationgame",
+  "note": "Weekly-review extra: price-decision + 'Mistake?' hook on The Numbers."
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "video",
+  "style": "upbeat",
+  "style_group": 1,
+  "spec": "specs/2026-12-20-2200-lux-firstdate.json",
+  "files": [
+   "posts/2026-12-20/lux-firstdate.mp4"
+  ],
+  "hook": "Our first date: noodles in this room.",
+  "scenes": [
+   "broke",
+   "garage",
+   "wedding",
+   "yacht",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b2377f64de1011d29fdc199",
+  "caption": "Our first date was noodles in one broke room. Ten years later there's a superyacht, a mansion and still noodles. Where was your first date? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame",
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
  }
 ]
