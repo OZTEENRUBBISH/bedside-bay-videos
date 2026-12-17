@@ -1,0 +1,96 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3.1,
+   "head": [
+    "Age 22: I couldn't",
+    "afford the bus."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "voice": "Age twenty two. I couldn't afford the bus."
+  },
+  {
+   "scene": "garage",
+   "dur": 3.1,
+   "head": [
+    "Age 23: my commute",
+    "was ten steps."
+   ],
+   "hud": [
+    0,
+    2000,
+    1,
+    31000
+   ],
+   "toasts": [
+    [
+     0.8,
+     2.4,
+     "First order",
+     "+$75"
+    ]
+   ],
+   "voice": "Age twenty three. My commute was ten steps."
+  },
+  {
+   "scene": "office",
+   "dur": 3.1,
+   "head": [
+    "Age 26: an office.",
+    "My own parking spot."
+   ],
+   "hud": [
+    1,
+    31000,
+    2,
+    910000
+   ],
+   "voice": "Age twenty six. My own parking spot."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.1,
+   "head": [
+    "Age 29: my commute",
+    "has a pilot now."
+   ],
+   "hud": [
+    2,
+    910000,
+    4,
+    26000000
+   ],
+   "voice": "Age twenty nine. My commute has a pilot now."
+  },
+  {
+   "scene": "cars",
+   "dur": 3.1,
+   "head": [
+    "Age 31: which car",
+    "do I take today?"
+   ],
+   "hud": [
+    4,
+    26000000,
+    4,
+    38000000
+   ],
+   "voice": "Age thirty one. Which car do I take today?"
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Startup Legacy. Free on the App Store."
+  }
+ ],
+ "caption": "At 22 I couldn't afford the bus. A garage startup, a real office and a private jet later, the hard part is picking a supercar. How do you get to work? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

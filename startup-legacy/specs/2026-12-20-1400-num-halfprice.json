@@ -1,0 +1,150 @@
+{
+ "model": "The Numbers",
+ "format": "photos",
+ "scenes": [
+  {
+   "scene": "pricing",
+   "dur": 3,
+   "head": [
+    "I cut my price in half.",
+    "Mistake? Swipe."
+   ],
+   "hud": [
+    2,
+    290000,
+    2,
+    290000
+   ],
+   "photo_t": 2.44
+  },
+  {
+   "scene": "pnl",
+   "dur": 3,
+   "head": [
+    "Before, at $99 each:",
+    "$1,264 a month."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      23364
+     ],
+     [
+      "Cost of goods",
+      -4700
+     ],
+     [
+      "Wages + super",
+      -9800
+     ],
+     [
+      "Rent",
+      -3200
+     ],
+     [
+      "Marketing",
+      -4000
+     ],
+     [
+      "Tax",
+      -400
+     ]
+    ]
+   },
+   "hud": [
+    2,
+    290000,
+    2,
+    290000
+   ],
+   "photo_t": 2.9
+  },
+  {
+   "scene": "marketing",
+   "dur": 3,
+   "head": [
+    "At $49 each:",
+    "1,860 customers."
+   ],
+   "hud": [
+    2,
+    410000,
+    2,
+    410000
+   ],
+   "photo_t": 2.95
+  },
+  {
+   "scene": "unit",
+   "dur": 3,
+   "head": [
+    "They paid less.",
+    "Then came back."
+   ],
+   "args": {
+    "cac": "$49",
+    "ltv": "$392",
+    "payback": "1.3 months",
+    "ratio": "8.0x",
+    "foot": "Every $1 of ads brings back $8"
+   },
+   "hud": [
+    2,
+    410000,
+    2,
+    410000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "pnl",
+   "dur": 3,
+   "head": [
+    "Not a mistake:",
+    "$13,100 a month."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      91140
+     ],
+     [
+      "Cost of goods",
+      -22800
+     ],
+     [
+      "Wages + super",
+      -24600
+     ],
+     [
+      "Rent",
+      -6200
+     ],
+     [
+      "Marketing",
+      -20000
+     ],
+     [
+      "Tax",
+      -4440
+     ]
+    ]
+   },
+   "hud": [
+    2,
+    570000,
+    2,
+    570000
+   ],
+   "photo_t": 2.9
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "I cut my price from $99 to $49 and everyone called it a mistake. More customers, more repeat orders, ten times the profit. Would you have dared? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #pricing #simulationgame"
+}

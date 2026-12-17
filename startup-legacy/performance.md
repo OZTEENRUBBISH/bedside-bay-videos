@@ -218,3 +218,8 @@ Weekly-review extras for the next 7 days: one more "price decision + Mistake?" h
 Sent posts 9 Dec 22:00 – 16 Dec 14:00 (Buffer metrics refreshed 15 Dec 17:21 UTC). Median of the 18 posts live 24 h or more = 169.5 views, bar 339.
 Over the bar: Luxury photos "Year 1: noodles. Year 10? Swipe." (691, followed up 16 Dec), Club "I raised ticket prices. Mistake?" (472, followed up 17 Dec), Club "My stadium was half empty." (468, followed up 18 Dec), BTR "They said: get a real job." (365, new winner) → followed up by "My teacher said: be realistic." (19 Dec 14:00 video, same tense style, doubter's-quote hook and broke-room opener; takes the Full Game slot, weakest model on 19 Dec's rotation, 122 views on its one post this week).
 Just under the bar: The Numbers "I raised my price. Customers left." (337); check it next run.
+
+### Daily check 2026-12-17 (16:44 Sydney)
+Sent posts 11 Dec 06:00 – 17 Dec 14:00 (Buffer metrics refreshed 16 Dec 16:22 UTC). Median of the 17 posts live 24 h or more = 174 views, bar 348.
+Over the bar, all already followed up: Club "I raised ticket prices. Mistake?" (472), Club "My stadium was half empty." (468), BTR "They said: get a real job." (365). **No new winners.** Just under: The Numbers "I raised my price. Customers left." (337), BTR "My friends laughed at my business plan." (325).
+Weekly-review extras: the "price decision + Mistake?" Numbers hook is "I cut my price in half. Mistake? Swipe." (20 Dec 14:00 photos, The Numbers' own slot because there is no Full Game slot that day). Still to do: one more "Year 1 / Year 10? Swipe." photo set.
