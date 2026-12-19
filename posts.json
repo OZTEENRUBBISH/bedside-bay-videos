@@ -1954,5 +1954,137 @@
   "script": "kit/variants/b2r_39_pen.py",
   "voice": "kokoro am_michael",
   "buffer_id": "6b221353ff6a6920646c02ae"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-20/case-nina-castillo-now-read-it-again.mp4"
+  ],
+  "hook": "Nina, 34, just said this. Now read it again. (planned extra from the 14 Dec review, replacing the Full Game slot, in the style of '9 words' and 'skipped the whole line': her exact words in big ink on a cream page from the first frame, a yellow marker runs through them with the voice, a NOW READ IT AGAIN stamp lands and a teal marker runs through again; then her card, the four moves, The diagnosis? NOT GIVEN; music tense; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_23_read_twice.py",
+  "case_id": "nina-castillo",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608ca87352906befd40b0"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-1.jpg",
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-2.jpg",
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-3.jpg",
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-4.jpg",
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-5.jpg",
+   "posts/2026-12-20/broke-to-rich-42-tv-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's TV. Every rank. Which one are you watching on? (a question put to the viewer: slide 1 all five screens numbered, Comment 1 to 5; then one slide per rank: his phone on a noodle cup, a box TV found on the curb, a flat screen bought on sale, wall mounted with surround sound, a cinema in his house; last slide Play free at bedsidebay.com)",
+  "script": "kit/variants/b2r_42_tv_photos.py",
+  "buffer_id": "6b2608ca87352906befd40b3"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-20/case-mark-ellis-comes-in-waves.mp4"
+  ],
+  "hook": "Mark, 38, just said: ... Comes in waves. (quote first over moving water: his exact words on screen from the first frame over layered waves that swell the whole time, the last sentence in giant gold type riding the swell; then his card, then Your first move? Comment 1, 2, 3 or 4 over the four moves; end card Nobody tells you the diagnosis.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_24_waves.py",
+  "case_id": "mark-ellis",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608cb26775268ff27ed8a"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-21/broke-to-rich-40-headphones-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's headphones at every rank. (in the style of the watch, alarm, stethoscope and pen videos with a new object and stage: the headphones pump to a beat with notes floating up while he nods beside them; Intern tangled wired earbuds with one side dead, Resident wireless with one already lost, Registrar over-ear, Consultant noise cancelling, ED Director gold on their own stand; end card Start with one working earbud.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/b2r_40_headphones.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608cbb69b913abb9ffc8b"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-21/case-nina-kaur-one-question-1.jpg",
+   "posts/2026-12-21/case-nina-kaur-one-question-2.jpg",
+   "posts/2026-12-21/case-nina-kaur-one-question-3.jpg",
+   "posts/2026-12-21/case-nina-kaur-one-question-4.jpg",
+   "posts/2026-12-21/case-nina-kaur-one-question-5.jpg"
+  ],
+  "hook": "Nina, 30, just said this. You get ONE question. (a question put to the viewer: slide 1 her exact words in a speech bubble, What do you ask?; slide 2 everything you know so far, diagnosis blank; slide 3 the four moves, Talk is where you ask; slide 4 Dr John Smith's notepad with an empty line, Comment your ONE question; slide 5 end card Ask Nina yourself.)",
+  "script": "kit/variants/case_photos_14_one_question.py",
+  "case_id": "nina-kaur",
+  "buffer_id": "6b2608cc87352906befd40b6"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-21/full-game-34-higher-or-lower.mp4"
+  ],
+  "hook": "Higher or lower? ER edition. (a game put to the viewer in the style of True or false? ER edition: three rounds on a big dial with HIGHER and LOWER buttons and a timer; patients in the game 100? Higher, 163; ranks to climb 7? Lower, 5; moves per patient 3? Higher, 4; Dr John Smith hosts; end card Got all three? Now run it.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/fullgame_34_higher_lower.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608cc87352906befd40be"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-22/case-zoe-martin-lights-down.mp4"
+  ],
+  "hook": "Zoe, 30, just said this. Lights down. (quote first on a glaring white screen: her exact words in big ink from the first frame; when the voice has read them a dimmer slider is dragged down and the whole ad goes dark; then her card under one soft lamp, then No diagnosis on the chart. Just 4 moves.; end card Work out what it is.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_25_dimmer.py",
+  "case_id": "zoe-martin",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608cd87352906befd40bf"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-22/full-game-35-the-fine-print-1.jpg",
+   "posts/2026-12-22/full-game-35-the-fine-print-2.jpg",
+   "posts/2026-12-22/full-game-35-the-fine-print-3.jpg",
+   "posts/2026-12-22/full-game-35-the-fine-print-4.jpg",
+   "posts/2026-12-22/full-game-35-the-fine-print-5.jpg",
+   "posts/2026-12-22/full-game-35-the-fine-print-6.jpg"
+  ],
+  "hook": "Read the fine print before you run an ER. (the game as an employment contract for Dr John Smith, one clause per slide on a paper page: cover, 4 clauses; clause 1 163 patients; clause 2 4 moves per patient; clause 3 no hints, nobody tells you the diagnosis; clause 4 5 ranks, Intern to ED Director; last slide Still want the job? Sign here. Comment I accept, Play free at bedsidebay.com)",
+  "script": "kit/variants/fullgame_35_fine_print_photos.py",
+  "buffer_id": "6b2608cdd0c4ec9f2a3795a1"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-22/broke-to-rich-41-business-card-at-every-rank.mp4"
+  ],
+  "hook": "Dr John Smith's business card at every rank. (one thing upgrading rank by rank on a new stage: a spotlight on one card that spins over to the next on every cut; Intern a handwritten sticky note, Resident home printed and cut by hand, Registrar a real card, Consultant thick and embossed, ED Director gold that just says Smith.; end card Start with a sticky note.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/b2r_41_business_card.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2608ce87352906befd40c0"
  }
 ]
