@@ -1,0 +1,88 @@
+{
+ "model": "Broke to Rich",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3,
+   "head": [
+    "My flatmates laughed",
+    "at my $2,000 plan."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "garage",
+   "dur": 3,
+   "head": [
+    "Month 3: they packed",
+    "orders. For pizza."
+   ],
+   "hud": [
+    1,
+    24000,
+    1,
+    24000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "office",
+   "dur": 3,
+   "head": [
+    "Year 3: forty staff.",
+    "Nobody's laughing."
+   ],
+   "hud": [
+    2,
+    1300000,
+    2,
+    1300000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "trading",
+   "dur": 3,
+   "head": [
+    "Year 5: my share",
+    "price went vertical."
+   ],
+   "hud": [
+    3,
+    7200000,
+    3,
+    7200000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "mansion",
+   "dur": 3,
+   "head": [
+    "Year 8: the old flat",
+    "fits in my garage."
+   ],
+   "hud": [
+    4,
+    26000000,
+    4,
+    26000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "My flatmates laughed at my $2,000 plan, then packed orders for pizza. Forty staff and one big share run later, the old flat would fit in my garage. Who laughed at you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

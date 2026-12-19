@@ -1,0 +1,147 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {
+   "scene": "pnl",
+   "dur": 3.2,
+   "head": [
+    "Month 1: I lost",
+    "$4,100."
+   ],
+   "hud": [
+    1,
+    9000,
+    1,
+    4900
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      6200
+     ],
+     [
+      "Cost of goods",
+      -2400
+     ],
+     [
+      "Wages + super",
+      -3300
+     ],
+     [
+      "Rent",
+      -2100
+     ],
+     [
+      "Marketing",
+      -2500
+     ]
+    ]
+   },
+   "voice": "Month one. I lost four grand."
+  },
+  {
+   "scene": "garage",
+   "dur": 3.1,
+   "head": [
+    "Everyone said:",
+    "stop the ads."
+   ],
+   "hud": [
+    1,
+    4900,
+    1,
+    4900
+   ],
+   "voice": "Everyone said, stop the ads."
+  },
+  {
+   "scene": "unit",
+   "dur": 3.3,
+   "head": [
+    "Each customer: $34.",
+    "Worth $390 over time."
+   ],
+   "hud": [
+    1,
+    4900,
+    1,
+    4900
+   ],
+   "args": {
+    "cac": "$34",
+    "ltv": "$390",
+    "payback": "3.1 months",
+    "ratio": "11.5x",
+    "foot": "Every $1 of ads brings back $11.50"
+   },
+   "voice": "Each customer cost thirty four. Worth three ninety."
+  },
+  {
+   "scene": "office",
+   "dur": 3.0,
+   "head": [
+    "Month 7: break-even.",
+    "Then I hired."
+   ],
+   "hud": [
+    1,
+    4900,
+    2,
+    120000
+   ],
+   "voice": "Month seven. Break even. Then I hired."
+  },
+  {
+   "scene": "pnl",
+   "dur": 3.2,
+   "head": [
+    "Month 12:",
+    "$18,600 profit."
+   ],
+   "hud": [
+    2,
+    120000,
+    2,
+    310000
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      61400
+     ],
+     [
+      "Cost of goods",
+      -17200
+     ],
+     [
+      "Wages + super",
+      -13900
+     ],
+     [
+      "Rent",
+      -2100
+     ],
+     [
+      "Marketing",
+      -6800
+     ],
+     [
+      "Tax",
+      -2800
+     ]
+    ]
+   },
+   "voice": "Month twelve. Nearly nineteen grand profit."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Would you stop the ads? Startup Legacy."
+  }
+ ],
+ "caption": "Month one I lost $4,100 and everyone said stop the ads. The unit economics said keep going: break-even in month 7, profit by month 12. Would you have stopped? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #marketing #simulationgame"
+}

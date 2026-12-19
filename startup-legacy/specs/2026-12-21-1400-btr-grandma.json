@@ -1,0 +1,88 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {
+   "scene": "garage",
+   "dur": 3.0,
+   "head": [
+    "Grandma said: keep",
+    "your day job."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "voice": "Grandma said, keep your day job."
+  },
+  {
+   "scene": "office",
+   "dur": 3.1,
+   "head": [
+    "Year 2: I quit it.",
+    "Hired my first five."
+   ],
+   "hud": [
+    1,
+    60000,
+    2,
+    640000
+   ],
+   "voice": "Year two. I quit it. Hired my first five."
+  },
+  {
+   "scene": "trading",
+   "dur": 3.2,
+   "head": [
+    "Year 4: one news day.",
+    "My shares took off."
+   ],
+   "hud": [
+    2,
+    640000,
+    3,
+    5200000
+   ],
+   "voice": "Year four. One news day. My shares took off."
+  },
+  {
+   "scene": "cars",
+   "dur": 3.0,
+   "head": [
+    "Year 6: she wants",
+    "a ride. Daily."
+   ],
+   "hud": [
+    3,
+    5200000,
+    3,
+    9800000
+   ],
+   "voice": "Year six. She wants a ride. Daily."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.1,
+   "head": [
+    "Year 9: Grandma's",
+    "first private jet."
+   ],
+   "hud": [
+    3,
+    9800000,
+    4,
+    31000000
+   ],
+   "voice": "Year nine. Grandma's first private jet."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Who doubted you? Startup Legacy."
+  }
+ ],
+ "caption": "Grandma said keep your day job. A garage, five hires and one big news day on the share market later, she flies private. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

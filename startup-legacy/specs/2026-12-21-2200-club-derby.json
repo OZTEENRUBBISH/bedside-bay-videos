@@ -1,0 +1,128 @@
+{
+ "model": "Club Owner",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "stadium",
+   "dur": 3,
+   "head": [
+    "Derby day: we lost",
+    "0-2 at home. Swipe."
+   ],
+   "hud": [
+    3,
+    4200000,
+    3,
+    4200000
+   ],
+   "args": {
+    "score": [
+     0,
+     2
+    ],
+    "opp": "Brammerholt"
+   },
+   "photo_t": 2.6
+  },
+  {
+   "scene": "clubmoney",
+   "dur": 3,
+   "head": [
+    "Next season: a new",
+    "striker. Big wages."
+   ],
+   "hud": [
+    3,
+    4200000,
+    3,
+    4200000
+   ],
+   "args": {
+    "rows": [
+     [
+      "Wage bill",
+      "$210k",
+      "$290k",
+      0.45,
+      0.72
+     ],
+     [
+      "Coach",
+      "Good",
+      "Good",
+      0.6,
+      0.6
+     ],
+     [
+      "Ticket price",
+      "$26",
+      "$26",
+      0.45,
+      0.45
+     ]
+    ],
+    "badge": "Star signing: +7 rating"
+   },
+   "photo_t": 2.6
+  },
+  {
+   "scene": "stadium",
+   "dur": 3,
+   "head": [
+    "The rematch: 3-1.",
+    "A packed house."
+   ],
+   "hud": [
+    3,
+    4400000,
+    3,
+    4400000
+   ],
+   "args": {
+    "score": [
+     3,
+     1
+    ],
+    "opp": "Brammerholt"
+   },
+   "photo_t": 2.6
+  },
+  {
+   "scene": "club",
+   "dur": 3,
+   "head": [
+    "Tickets, sponsors",
+    "and TV money: up."
+   ],
+   "hud": [
+    3,
+    4900000,
+    3,
+    4900000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "trophy",
+   "dur": 3,
+   "head": [
+    "And the rivals?",
+    "They came second."
+   ],
+   "hud": [
+    4,
+    9600000,
+    4,
+    9600000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "We lost the derby 0-2 at home, so I signed a striker and took on the bigger wage bill. Rematch 3-1, money up, title won. Would you pay the wages? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #derby #simulationgame"
+}

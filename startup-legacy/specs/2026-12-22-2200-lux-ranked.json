@@ -1,0 +1,89 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "watch",
+   "dur": 3.1,
+   "head": [
+    "Ranking what I bought.",
+    "#5: a gold watch."
+   ],
+   "hud": [
+    3,
+    6000000,
+    3,
+    6000000
+   ],
+   "voice": "Ranking what I bought. Five. The watch."
+  },
+  {
+   "scene": "cars",
+   "dur": 3.0,
+   "head": [
+    "#4: supercars.",
+    "Fun for a week."
+   ],
+   "hud": [
+    3,
+    6000000,
+    3,
+    8800000
+   ],
+   "voice": "Four. Supercars. Fun for a week."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.0,
+   "head": [
+    "#3: the house.",
+    "Too many rooms."
+   ],
+   "hud": [
+    3,
+    8800000,
+    4,
+    16000000
+   ],
+   "car_in": false,
+   "voice": "Three. The house. Too many rooms."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.0,
+   "head": [
+    "#2: the jet.",
+    "Bye bye, airports."
+   ],
+   "hud": [
+    4,
+    16000000,
+    4,
+    22000000
+   ],
+   "voice": "Two. The jet. Bye bye, airports."
+  },
+  {
+   "scene": "yacht",
+   "dur": 3.0,
+   "head": [
+    "#1: the superyacht.",
+    "No contest."
+   ],
+   "hud": [
+    4,
+    22000000,
+    4,
+    30000000
+   ],
+   "voice": "Number one. The superyacht."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "What's your number one? Startup Legacy."
+  }
+ ],
+ "caption": "Everything I bought after the startup took off, ranked: gold watch, supercars, the house, the private jet and the superyacht at number one. What's your number one? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #ranking #simulationgame"
+}

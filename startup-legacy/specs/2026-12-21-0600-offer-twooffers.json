@@ -1,0 +1,128 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {
+   "scene": "offer",
+   "dur": 3.1,
+   "head": [
+    "Two job offers.",
+    "Same morning."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "args": {
+    "title": "Marketing Manager",
+    "pay": "$9,800 / month",
+    "who": "Requires: a laptop",
+    "tag_": "OFFER 1"
+   },
+   "voice": "Two job offers. Same morning."
+  },
+  {
+   "scene": "offer",
+   "dur": 3.2,
+   "head": [
+    "Offer 2 paid more.",
+    "But I had no car."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "args": {
+    "title": "Sales Director",
+    "pay": "$14,200 / month",
+    "who": "Requires: a car",
+    "tag_": "OFFER 2",
+    "decline": true
+   },
+   "voice": "Offer two paid more. But I had no car."
+  },
+  {
+   "scene": "ladder",
+   "dur": 3.2,
+   "head": [
+    "So I took the first.",
+    "Then kept climbing."
+   ],
+   "hud": [
+    1,
+    40000,
+    2,
+    610000
+   ],
+   "args": {
+    "roles": [
+     [
+      "Marketing Manager",
+      "$9,800/mo"
+     ],
+     [
+      "Sales Director",
+      "$14,200/mo"
+     ],
+     [
+      "Operations Director",
+      "$21,000/mo"
+     ],
+     [
+      "CEO",
+      "$52,000/mo"
+     ]
+    ]
+   },
+   "voice": "So I took the first. Then kept climbing."
+  },
+  {
+   "scene": "offer",
+   "dur": 3.2,
+   "head": [
+    "Age 30: the CEO job",
+    "came to me."
+   ],
+   "hud": [
+    2,
+    610000,
+    3,
+    3900000
+   ],
+   "args": {
+    "title": "Chief Executive Officer",
+    "pay": "$52,000 / month",
+    "who": "Headhunter: proven record",
+    "tag_": "HEADHUNTER"
+   },
+   "voice": "Age thirty. The CEO job came to me."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.1,
+   "head": [
+    "Age 33: the house",
+    "that job built."
+   ],
+   "hud": [
+    3,
+    3900000,
+    4,
+    15000000
+   ],
+   "car_in": true,
+   "voice": "Age thirty three. The house that job built."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Which offer would you take? Startup Legacy."
+  }
+ ],
+ "caption": "Two job offers on the same morning: the better pay needed a car I didn't have. I took the laptop job, kept climbing, and a headhunter brought the CEO role. Which offer would you take? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame"
+}
