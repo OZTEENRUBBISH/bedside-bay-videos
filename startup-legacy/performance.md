@@ -229,3 +229,8 @@ Sent posts 12 Dec 22:00 – 19 Dec 14:00 (Buffer metrics refreshed 18 Dec 14:24 
 Over the bar: BTR "Dad said: it won't last a month." (485, new winner) → followed up by "Grandma said: keep your day job." (21 Dec 14:00 video, same upbeat family-doubter hook and garage opener; takes the Full Game slot, the only style-1 slot that day). Club "My stadium was half empty." (468, already followed up). BTR "My friends laughed at my business plan." (404, new winner) → followed up by "My flatmates laughed at my $2,000 plan." (22 Dec 06:00 photo set, same bright laughed-at hook and broke-room opener, in BTR's own slot).
 Just under: Luxury photos "Year 1: a $5 lunch. Year 10? Swipe." (355), Club "I slashed ticket prices. Mistake?" (285), Full Game photos "Start: $2,000. End up owning? Swipe." (272).
 Still to do from the 14 Dec review: one more "Year 1 / Year 10? Swipe." photo set (no Full Game slot was free in 20–22 Dec). Next review: first run on or after Mon 21 Dec.
+
+### Daily check 2026-12-20 (16:44 Sydney)
+Sent posts 13 Dec 22:00 – 20 Dec 06:00 (Buffer metrics as reported at 16:44 Sydney, 20 Dec). Median of the 18 posts live 24 h or more = 192.5 views, bar 385.
+Over the bar: BTR "Dad said: it won't last a month." (535), Club "My stadium was half empty." (468), BTR "My friends laughed at my business plan." (404), all already followed up. Club "I slashed ticket prices. Mistake?" (398, new winner) → followed up by "I doubled the wage bill. Mistake?" (23 Dec 22:00 video, same upbeat style, clubmoney opener and "money decision + Mistake?" hook, in Club Owner's own rotation slot).
+Just under: Luxury photos "Year 1: a $5 lunch. Year 10? Swipe." (355). Next review: first run on or after Mon 21 Dec.
