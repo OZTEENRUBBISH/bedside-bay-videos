@@ -1,0 +1,23 @@
+{
+ "model": "Job Offer",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {"scene": "offer", "dur": 3.2, "head": ["Rating my job offers.", "Worst to best."], "hud": [0, 2000, 0, 2000],
+   "args": {"title": "Junior Analyst", "pay": "$3,100 / month", "who": "Requires: a phone", "tag_": "2/10"},
+   "voice": "Rating my job offers. Worst to best."},
+  {"scene": "offer", "dur": 3.2, "head": ["5/10: good pay.", "Needed a laptop."], "hud": [1, 9000, 1, 24000],
+   "args": {"title": "Account Manager", "pay": "$7,400 / month", "who": "Requires: a laptop", "tag_": "5/10"},
+   "voice": "Five out of ten. Needed a laptop."},
+  {"scene": "offer", "dur": 3.2, "head": ["7/10: big money.", "Had to own a car."], "hud": [1, 24000, 2, 180000],
+   "args": {"title": "Regional Director", "pay": "$18,500 / month", "who": "Requires: a car", "tag_": "7/10"},
+   "voice": "Seven. Big money. Had to own a car."},
+  {"scene": "offer", "dur": 3.3, "head": ["10/10: a headhunter", "offered me CEO."], "hud": [2, 180000, 3, 2600000],
+   "args": {"title": "Chief Executive Officer", "pay": "$48,000 / month", "who": "Headhunter: proven record", "tag_": "10/10"},
+   "voice": "Ten. A headhunter offered me CEO."},
+  {"scene": "mansion", "dur": 3.2, "car_in": true, "head": ["And what the 10/10", "paid for."], "hud": [3, 2600000, 4, 14000000],
+   "voice": "And this is what it paid for."},
+  {"scene": "cta", "dur": 3.4, "voice": "Rate your first job. Startup Legacy."}
+ ],
+ "caption": "Every job offer I got, rated: the phone job, the laptop job, the one that needed a car, and the headhunter's CEO offer. What would you rate your first job? Free on the App Store: Startup Legacy. #career #jobs #ceo #salary #simulationgame"
+}

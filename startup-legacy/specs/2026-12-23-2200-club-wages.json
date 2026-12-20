@@ -1,0 +1,15 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b1f831bcc218f1d97ec4439",
+ "scenes": [
+  {"scene": "clubmoney", "dur": 3.2, "args": {"rows": [["Wage bill", "$180k", "$360k", 0.35, 0.75], ["Star signing", "None", "Signed", 0.1, 0.8], ["Ticket price", "$24", "$24", 0.45, 0.45]], "badge": "Wages: doubled"}, "head": ["I doubled the wage", "bill. Mistake?"], "hud": [3, 6400000, 3, 5900000], "voice": "I doubled the wage bill. Bad idea?"},
+  {"scene": "stadium", "dur": 3.0, "head": ["First game:", "lost 0-1."], "args": {"score": [0, 1], "opp": "Corvenhall"}, "hud": [3, 5900000, 3, 5700000], "voice": "First game. We lost."},
+  {"scene": "stadium", "dur": 3.0, "head": ["Then the new star", "scored twice: 3-0."], "args": {"score": [3, 0], "opp": "Sandrevale"}, "hud": [3, 5700000, 3, 6800000], "voice": "Then the new star scored twice."},
+  {"scene": "club", "dur": 3.2, "head": ["Top of the table.", "TV money rolling in."], "hud": [3, 6800000, 4, 9900000], "voice": "Top of the table. TV money too."},
+  {"scene": "trophy", "dur": 3.0, "head": ["Double wages.", "League title."], "hud": [4, 9900000, 4, 13600000], "voice": "Double wages. League title."},
+  {"scene": "cta", "dur": 3.4, "voice": "Spend or save? Startup Legacy."}
+ ],
+ "caption": "I doubled the wage bill to sign a star and lost the very next game. Then he scored twice, we went top of the table and the TV money followed. Spend or save? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #transfer #simulationgame"
+}

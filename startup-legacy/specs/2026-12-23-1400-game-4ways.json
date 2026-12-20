@@ -1,0 +1,13 @@
+{
+ "model": "Full Game",
+ "format": "photos",
+ "scenes": [
+  {"scene": "broke", "dur": 3, "head": ["4 ways to get rich", "in this game. Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 1.8},
+  {"scene": "trading", "dur": 3, "head": ["1. A share market", "that reacts to news"], "hud": [1, 46000, 1, 46000], "photo_t": 2.6},
+  {"scene": "garage", "dur": 3, "head": ["2. Your own business:", "you set price and ads"], "hud": [2, 410000, 2, 410000], "photo_t": 2.6},
+  {"scene": "stadium", "dur": 3, "head": ["3. Buy a sports club", "and set the wages"], "args": {"score": [2, 0], "opp": "Brammerholt"}, "hud": [3, 6100000, 3, 6100000], "photo_t": 2.6},
+  {"scene": "office", "dur": 3, "head": ["4. Buy film studios", "and phone companies"], "hud": [4, 27000000, 4, 27000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Four ways to get rich in one game: a share market that reacts to news, your own business with your own prices and ad spend, a sports club, and film studios and phone companies to buy. Which would you pick? Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame"
+}
