@@ -2086,5 +2086,49 @@
   "script": "kit/variants/b2r_41_business_card.py",
   "voice": "kokoro am_michael",
   "buffer_id": "6b2608ce87352906befd40c0"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-23/full-game-36-odd-one-out.mp4"
+  ],
+  "hook": "Odd one out. ER edition. (a game put to the viewer in the style of True or false? and Higher or lower? ER edition: three boards of tiles with one fake in each, a gold frame running over them and a timer; which is NOT a move? Panic; which is NOT a rank? Wizard; which is NOT a mode? Nap time; the fake is stamped NOT IN THE GAME and the real ones turn teal; Dr John Smith hosts; end card 163 patients. 5 ranks. 4 modes. No fakes. Come run it.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/fullgame_36_odd_one_out.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2758c1ba690c34a11cccea"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-1.jpg",
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-2.jpg",
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-3.jpg",
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-4.jpg",
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-5.jpg",
+   "posts/2026-12-23/broke-to-rich-43-closet-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's closet. Every rank. Which one do you open? (a question put to the viewer over five closets, Comment 1 to 5: Intern one chair with everything on it, Resident a rail with three hangers, all scrubs, Registrar a real wardrobe with doors, Consultant a walk-in with a mirror, ED Director a whole room of suits; career card on every rank slide)",
+  "script": "kit/variants/b2r_43_closet_photos.py",
+  "buffer_id": "6b2758c2544619e160e094d2"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-23/case-joan-harper-scratch-it-off.mp4"
+  ],
+  "hook": "Joan, 68, just said this. Scratch it off. (quote first on a scratch card: her exact words on a white card under a silver layer that a gold coin scratches away line by line while the voice reads them, the first words already showing at 0 s; then That's all you get., her card, then Blank chart. You fill it in. with the four moves as a list; end card Joan is in your ER. What do you do first?; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_26_scratch.py",
+  "case_id": "joan-harper",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2758c2c7a6e541bd0cf75d"
  }
 ]
