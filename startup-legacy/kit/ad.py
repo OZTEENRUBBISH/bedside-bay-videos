@@ -8,6 +8,7 @@ Spec: {"style": "upbeat|tense|bright", "scenes": [
    {"scene": "broke", "dur": 3.0, "head": ["Line 1", "Line 2"],
     "hud": [stage_from, worth_from, stage_to, worth_to],      # stages 0..4 = Broke..Legacy; omit for no card
     "toasts": [[start, end, "Label", "+$4,200"]], "tags": [[time, "Mansion", x, y]],
+    "xmas": {"tree": [x, foot_y, scale], "lights": true, "snow": false},   # optional Christmas overlay
     "voice": "One short spoken line."},
    ... last scene {"scene": "cta", "dur": 3.4, "voice": "Startup Legacy. Free on the App Store."}]}
 Scene names: see sl.SCENES."""
@@ -34,6 +35,7 @@ def compose(c, sc, t, first=False):
     kw = dict(sc.get('args', {}))
     if name == 'mansion' and 'car_in' in sc: kw['car_in'] = sc['car_in']
     fn(c, t, **kw)
+    if sc.get('xmas'): sl.xmas(c, t, **sc['xmas'])
     if name == 'cta':
         brand_top = False
     else:

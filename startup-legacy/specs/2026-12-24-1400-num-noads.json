@@ -1,0 +1,147 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {
+   "scene": "pnl",
+   "dur": 3.3,
+   "head": [
+    "I switched off",
+    "all my ads. Mistake?"
+   ],
+   "hud": [
+    2,
+    140000,
+    2,
+    152800
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      48200
+     ],
+     [
+      "Cost of goods",
+      -14100
+     ],
+     [
+      "Wages + super",
+      -15200
+     ],
+     [
+      "Rent",
+      -3000
+     ],
+     [
+      "Marketing",
+      0
+     ],
+     [
+      "Tax",
+      -3100
+     ]
+    ]
+   },
+   "voice": "I switched off all my ads. Mistake?"
+  },
+  {
+   "scene": "office",
+   "dur": 3.0,
+   "head": [
+    "Month 1: record profit.",
+    "I felt like a genius."
+   ],
+   "hud": [
+    2,
+    152800,
+    2,
+    165600
+   ],
+   "voice": "Month one. Record profit. I felt like a genius."
+  },
+  {
+   "scene": "pnl",
+   "dur": 3.3,
+   "head": [
+    "Month 4: no new",
+    "customers. A loss."
+   ],
+   "hud": [
+    2,
+    165600,
+    2,
+    149000
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      19400
+     ],
+     [
+      "Cost of goods",
+      -5700
+     ],
+     [
+      "Wages + super",
+      -15200
+     ],
+     [
+      "Rent",
+      -3000
+     ],
+     [
+      "Marketing",
+      0
+     ]
+    ]
+   },
+   "voice": "Month four. No new customers. A loss."
+  },
+  {
+   "scene": "unit",
+   "dur": 3.4,
+   "head": [
+    "The ads were cheap.",
+    "$36 in, $425 back."
+   ],
+   "hud": [
+    2,
+    149000,
+    2,
+    149000
+   ],
+   "args": {
+    "cac": "$36",
+    "ltv": "$425",
+    "payback": "2.6 months",
+    "ratio": "11.8x",
+    "foot": "Every $1 of ads brings back $11.80"
+   },
+   "voice": "The ads were cheap. Thirty six in, four twenty five back."
+  },
+  {
+   "scene": "marketing",
+   "dur": 3.2,
+   "head": [
+    "Ads back on.",
+    "Customers back too."
+   ],
+   "hud": [
+    2,
+    149000,
+    3,
+    1100000
+   ],
+   "voice": "Ads back on. Customers back too."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Would you cut the ads? Startup Legacy."
+  }
+ ],
+ "caption": "I switched off all my ads and had a record month. By month four there were no new customers and I was losing money. Would you have cut them? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #marketing #simulationgame"
+}

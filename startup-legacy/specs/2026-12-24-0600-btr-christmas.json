@@ -1,0 +1,134 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3.1,
+   "head": [
+    "Christmas Eve, broke.",
+    "Noodles for one."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "xmas": {
+    "tree": [
+     420,
+     1172,
+     0.42
+    ],
+    "lights": false
+   },
+   "voice": "Christmas Eve, broke. Noodles for one."
+  },
+  {
+   "scene": "garage",
+   "dur": 3.2,
+   "head": [
+    "Next Christmas:",
+    "orders in a garage."
+   ],
+   "hud": [
+    0,
+    2000,
+    1,
+    31000
+   ],
+   "xmas": {
+    "tree": [
+     985,
+     1172,
+     0.75
+    ]
+   },
+   "toasts": [
+    [
+     0.8,
+     2.5,
+     "Christmas order",
+     "+$60"
+    ]
+   ],
+   "voice": "Next Christmas, I was packing orders in a garage."
+  },
+  {
+   "scene": "office",
+   "dur": 3.0,
+   "head": [
+    "Year 3: the first",
+    "staff party."
+   ],
+   "hud": [
+    1,
+    31000,
+    2,
+    940000
+   ],
+   "xmas": {
+    "tree": [
+     560,
+     1166,
+     0.8
+    ]
+   },
+   "voice": "Year three. Our first staff party."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.1,
+   "head": [
+    "Year 6: I flew the",
+    "whole family in."
+   ],
+   "hud": [
+    2,
+    940000,
+    3,
+    8800000
+   ],
+   "xmas": {
+    "lights": false,
+    "snow": true
+   },
+   "voice": "Year six. I flew the whole family in."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.2,
+   "head": [
+    "Year 9: dinner for 30.",
+    "No noodles."
+   ],
+   "hud": [
+    3,
+    8800000,
+    4,
+    36000000
+   ],
+   "car_in": false,
+   "xmas": {
+    "tree": [
+     590,
+     1146,
+     0.62
+    ],
+    "snow": true
+   },
+   "args": {
+    "coins": false
+   },
+   "voice": "Year nine. Dinner for thirty. No noodles."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Startup Legacy. Free on the App Store."
+  }
+ ],
+ "caption": "Christmas Eve, broke, noodles for one. A garage startup, a real team and nine Decembers later, it's dinner for thirty. Where will your next one be? Free on the App Store: Startup Legacy. #christmaseve #entrepreneur #brokentorich #motivation #simulationgame"
+}

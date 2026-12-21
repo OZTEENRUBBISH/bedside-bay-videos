@@ -509,5 +509,27 @@ def apple(c, x, y, s):
     ar = skia.Path(); ar.moveTo(x - s * .26, y); ar.lineTo(x, y + s * .28); ar.lineTo(x + s * .26, y); c.drawPath(ar, P('#ffffff', stroke=s * .14))
 
 
+def xmas(c, t, tree=None, lights=True, snow=False):
+    """Christmas overlay for any scene. tree = [x, foot_y, scale]; lights = string across the top; snow = falling snow."""
+    cols = ['#ff6b6b', SGOLD, '#74c0fc', '#8ce99a']
+    if lights:
+        w = skia.Path(); w.moveTo(0, 478); w.quadTo(270, 548, 540, 478); w.quadTo(810, 548, W, 478); c.drawPath(w, P('#1d3b2c', stroke=6))
+        for i in range(18):
+            u = (i + .5) / 18 * 2; v = u % 1; x = u * 540; y = 478 + 140 * v * (1 - v) + 16; on = .55 + .45 * math.sin(t * 5 + i * 1.7)
+            c.drawCircle(x, y, 26, P(cols[i % 4], 90 * on, blur=12)); c.drawCircle(x, y, 11, P(cols[i % 4], 150 + 105 * on))
+    if tree:
+        x, y, s = tree; c.save(); c.translate(x, y); c.scale(s, s)
+        rr(c, -16, -50, 32, 50, 4, P('#6e4a2c'))
+        for k, (hw, top, bot) in enumerate(((120, -190, -45), (95, -270, -135), (68, -340, -220))):
+            p = skia.Path(); p.moveTo(0, top); p.lineTo(hw, bot); p.lineTo(-hw, bot); p.close(); c.drawPath(p, P(['#1f7a4d', '#258a58', '#2c9a63'][k]))
+        for i, (bx, by) in enumerate(((-70, -65), (-10, -80), (60, -68), (-40, -150), (36, -160), (-18, -232), (24, -262))):
+            c.drawCircle(bx, by, 11, P(cols[i % 4], 190 + 65 * math.sin(t * 5 + i * 2)))
+        sparkle(c, 0, -346, 34 + 5 * math.sin(t * 4), 255, SGOLD); c.restore()
+    if snow:
+        for i in range(46):
+            k = (t * (.1 + .05 * (i % 3)) + i * .137) % 1
+            c.drawCircle((i * 197 + 40) % W + math.sin(t * 1.5 + i) * 18, 460 + k * 780, 4 + i % 4, P('#ffffff', 210))
+
+
 SCENES = {'broke': broke_room, 'garage': garage, 'office': office, 'trading': trading, 'mansion': mansion,
           'cars': garage_cars, 'watch': watch, 'yacht': yacht, 'jet': jet, 'wedding': wedding, 'cta': cta}

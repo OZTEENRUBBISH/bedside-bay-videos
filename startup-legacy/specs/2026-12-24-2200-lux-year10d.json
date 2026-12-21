@@ -1,0 +1,88 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3,
+   "head": [
+    "Year 1: rent overdue.",
+    "Year 10? Swipe."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "photo_t": 1.8
+  },
+  {
+   "scene": "mansion",
+   "dur": 3,
+   "head": [
+    "The rent now:",
+    "none. I own the hill."
+   ],
+   "hud": [
+    4,
+    61000000,
+    4,
+    61000000
+   ],
+   "car_in": false,
+   "photo_t": 2.6
+  },
+  {
+   "scene": "watch",
+   "dur": 3,
+   "head": [
+    "The only thing I check:",
+    "the time. In gold."
+   ],
+   "hud": [
+    4,
+    61000000,
+    4,
+    61000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "yacht",
+   "dur": 3,
+   "head": [
+    "The view now: from",
+    "my own superyacht"
+   ],
+   "hud": [
+    4,
+    61000000,
+    4,
+    61000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "jet",
+   "dur": 3,
+   "head": [
+    "The late bus?",
+    "It's a private jet now."
+   ],
+   "hud": [
+    4,
+    61000000,
+    4,
+    61000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "Year one the rent was overdue. Year ten: a house on the hill, a gold watch, a superyacht and a private jet. Which one would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame"
+}

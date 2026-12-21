@@ -93,7 +93,7 @@ def pnl(c, t, rows=None, profit=None):
     for i, (lab, v, col) in enumerate(rows):
         k = ease((t - .2 - i * .22) / .35); y = 660 + i * 66
         text(c, lab, 100, y + 30, 38, INK, 700, a=255 * k)
-        s = ('+' if v > 0 else '-') + money(abs(v)); num(c, s, 980, y + 32, 40, col, 'r', a=255 * k)
+        s = ('+' if v > 0 else '-' if v < 0 else '') + money(abs(v)); num(c, s, 980, y + 32, 40, col, 'r', a=255 * k)
         c.drawLine(100, y + 54, 980, y + 54, P('#e8ecf0', 255 * k, stroke=2))
     k = pop(clamp((t - 1.8) / .45))
     if k > 0:
