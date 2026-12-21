@@ -1,23 +1,90 @@
 # bedside.bay performance
 
-Last weekly review: **2026-12-14** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-21.
+Last weekly review: **2026-12-21** (Monday, Sydney time). Next review: first run on or after Monday 2026-12-28.
 
 ## Planned extras from this review (read before choosing models for a day)
 
 | Slot (Sydney) | Replaces | Extra to make | Status |
 |---|---|---|---|
-| Fri 18 Dec, 10:00pm | Full Game video | Broke to Rich video in the style of "Dr John Smith's watch at every rank." (854 views, the best post so far) and "alarm at every rank" (551): one everyday thing upgrading rank by rank, rank name as the headline, with a new object. 18 Dec then has Broke to Rich at 6am and 10pm: give the 6am one a different treatment (not "one thing at every rank"). |Done: "Dr John Smith's stethoscope at every rank." (the 6am one is "Rich doctor: loading...") |
-| Sun 20 Dec, 6:00am | Full Game video | Case video in the style of "9 words. That's all you get." (556 views, 7.3 s average watch) and "She just skipped the whole line." (550): the patient's quote on screen from the first frame with one plain framing line. Use the patient posted longest ago. 20 Dec then has Case at 6am and 10pm: different patients and treatments. | Done: "Nina, 34, just said this. Now read it again." (Nina Castillo; the 10pm one is Mark Ellis, "Comes in waves.") |
+| Sun 27 Dec, 6:00am | Broke to Rich video | Case video in the style of "Sean, 45, just asked you a question." (655 views) and "Ben, 22, just said this. You get 5 seconds." (525): the quote on screen from the first frame, put to the viewer as a question or a challenge. Use the patient posted longest ago. 27 Dec then has Case at 6am and 2pm: different patients and treatments. | To do |
 
-All other slots follow the normal rotation in CLAUDE.md.
+All other slots follow the normal rotation in CLAUDE.md. For Broke to Rich's own video slots this week, prefer a continuous or new treatment ("Watch this room. Don't blink." 647, "Rich doctor: loading..." 457) over another "one object at every rank" cut (pet 198, pen 200 after a day).
 
-**Photo sets.** The slot test of 3–9 Dec showed the gap to videos is the format, not the slot; the daily photo set follows the rotation Full Game, Broke to Rich, Case (Broke to Rich on 17 Dec), in that model's normal slot. See the note for Max in the 7–13 Dec review.
+**TikTok photo posts are failing in Buffer (from 19 Dec).** The 2pm photo sets of 19, 20 and 21 Dec all ended with Buffer status error: "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue". They were not posted, and were left in Buffer as they are (not deleted, not recreated): Full Game "Day 1. Your pager won't stop." (6b221352ff6a6920646c02ad), Broke to Rich "Dr John Smith's TV. Every rank." (6b2608ca87352906befd40b3), Case "Nina, 30, just said this. You get ONE question." (6b2608cc87352906befd40b6). The photo sets already queued for 22 Dec (fine print) and 23 Dec (closet) were left queued. On 21 Dec the 24 Dec 2pm Case post was made as a video instead of the day's photo set so the slot is not lost. **Each run: check whether the latest queued photo set was sent. If it was, go back to one photo set a day; if photo posts are still failing, make that day's 2pm post a video and say so in the report.** The three unposted photo sets have never been published, so their files may be used once photo posts work again (as new posts, without deleting the errored ones).
 
-**Case patients.** Every patient in `kit/cases.json` has had a Case post. Second round so far: Graham Peters (8 Dec), Megan Lewis (9 Dec), Priya Sharma (10 Dec 6am, "She just skipped the whole line."), Clive Dunn (11 Dec 10pm, "9 words. That's all you get."), Chloe Marsh (12 Dec 6am extra, "Just walked in. Listen."), Nicole Barnes (12 Dec 2pm photo set, "3 patients. All Triage 2. Who do you see first?", with Graham Peters and Clive Dunn as the other two cards), Jack Thompson (13 Dec 6am, "Which word do you ask about first?"), Paul Morgan (14 Dec 10pm, "Just dropped this on you."), Tom Silva (15 Dec 2pm photo set, "Straight from the gym. Then he said this."), Victor Petrov (16 Dec 6am, "Triage 1. One word at a time."), Sean Murphy (17 Dec 10pm, "Just asked you a question."), Rita Alvarez (18 Dec 2pm photo set, "Fill in the blank."), Ben Taylor (19 Dec 6am, "You get 5 seconds."), Nina Castillo (20 Dec 6am extra, "Now read it again."), Mark Ellis (20 Dec 10pm, "Comes in waves."), Nina Kaur (21 Dec 2pm photo set, "You get ONE question."), Zoe Martin (22 Dec 6am, "Lights down."), Joan Harper (23 Dec 10pm, "Scratch it off."). Still to come in the second round: Ethan Brooks, Kai Tanaka, Mark Duval, Josh Nguyen, Lucy Grant, Bob Harris. More cases from the game's library would help: ask Max.
+**Photo sets.** The slot test of 3–9 Dec showed the gap to videos is the format, not the slot; the daily photo set follows the rotation Full Game, Broke to Rich, Case, in that model's normal slot (25 Dec would be Full Game). See the note for Max in the 7–13 Dec review.
+
+**Case patients.** Every patient in `kit/cases.json` has had a Case post. Second round so far: Graham Peters (8 Dec), Megan Lewis (9 Dec), Priya Sharma (10 Dec 6am, "She just skipped the whole line."), Clive Dunn (11 Dec 10pm, "9 words. That's all you get."), Chloe Marsh (12 Dec 6am extra, "Just walked in. Listen."), Nicole Barnes (12 Dec 2pm photo set, "3 patients. All Triage 2. Who do you see first?", with Graham Peters and Clive Dunn as the other two cards), Jack Thompson (13 Dec 6am, "Which word do you ask about first?"), Paul Morgan (14 Dec 10pm, "Just dropped this on you."), Tom Silva (15 Dec 2pm photo set, "Straight from the gym. Then he said this."), Victor Petrov (16 Dec 6am, "Triage 1. One word at a time."), Sean Murphy (17 Dec 10pm, "Just asked you a question."), Rita Alvarez (18 Dec 2pm photo set, "Fill in the blank."), Ben Taylor (19 Dec 6am, "You get 5 seconds."), Nina Castillo (20 Dec 6am extra, "Now read it again."), Mark Ellis (20 Dec 10pm, "Comes in waves."), Nina Kaur (21 Dec 2pm photo set, "You get ONE question."), Zoe Martin (22 Dec 6am, "Lights down."), Joan Harper (23 Dec 10pm, "Scratch it off."), Ethan Brooks (24 Dec 2pm, "Write it down."). Still to come in the second round: Kai Tanaka, Mark Duval, Josh Nguyen, Lucy Grant, Bob Harris. More cases from the game's library would help: ask Max.
 
 **Buffer media (from 10 Dec).** The Buffer `create_post` tool now takes media by asset id: after the push, call `upload_asset` with each raw GitHub URL (Buffer copies the file), then pass the returned ids in `assets`. The 13 Dec posts were made this way.
 
 The 25 Nov 2pm post ("Done watching medical dramas?", Buffer id 6b026f69d5eabfb8cc808042) is still in Buffer with status error and was left as it is.
+
+## Review of 14–20 Dec (metrics from Buffer, updated 2026-12-20 11:31 UTC)
+
+19 posts went out and 2 photo sets failed (see above); about 6,420 views in total (the week before: about 7,040 across 21 posts when it was reviewed). Buffer's numbers were about a day old at this review, so the two newest posts (20 Dec 6am and 10pm) had under a day of data and are listed but left out of the averages. The 21 Dec 6am post had no data yet.
+
+| Rank | Views | Likes | Avg watch | Posted (Sydney) | Model | Format | Hook |
+|---|---|---|---|---|---|---|---|
+| 1 | 683 | 1 | 7.8 s | 15 Dec 2pm | Case | photos | Straight from the gym. Then Tom, 27, said this. (Tom Silva) |
+| 2 | 655 | 2 | 5.5 s | 17 Dec 10pm | Case | video | Sean, 45, just asked you a question. (Sean Murphy) |
+| 3 | 647 | 18 | 6.1 s | 16 Dec 10pm | Broke to Rich | video | Watch this room. Don't blink. |
+| 4 | 525 | 3 | 6.5 s | 19 Dec 6am | Case | video | Ben, 22, just said this. You get 5 seconds. (Ben Taylor) |
+| 5 | 497 | 5 | 6.1 s | 18 Dec 10pm | Broke to Rich | video | Dr John Smith's stethoscope at every rank. |
+| 6 | 457 | 3 | 5.9 s | 18 Dec 6am | Broke to Rich | video | Rich doctor: loading... |
+| 7 | 446 | 8 | 4.1 s | 14 Dec 6am | Full Game | video | Spin the wheel. What's your shift tonight? |
+| 8 | 414 | 3 | 6.6 s | 15 Dec 10pm | Full Game | video | This is 1 patient. Easy, right? |
+| 9 | 396 | 2 | 3.4 s | 17 Dec 6am | Full Game | video | 2 truths. 1 lie. Spot the lie. |
+| 10 | 272 | 5 | 3.9 s | 16 Dec 6am | Case | video | Victor, 58. Triage 1. One word at a time. (Victor Petrov) |
+| 11 | 236 | 0 | 3.9 s | 18 Dec 2pm | Case | photos | Fill in the blank. Rita, 59, just told you: (Rita Alvarez) |
+| 12 | 200 | 1 | 6.7 s | 19 Dec 10pm | Broke to Rich | video | Dr John Smith's pen at every rank. About a day of data |
+| 13 | 198 | 2 | 6.0 s | 15 Dec 6am | Broke to Rich | video | Dr John Smith's pet at every rank. |
+| 14 | 189 | 2 | 2.8 s | 14 Dec 10pm | Case | video | Paul, 58, just dropped this on you. (Paul Morgan) |
+| 15 | 181 | 3 | 4.4 s | 20 Dec 6am | Case | video | Nina, 34, just said this. Now read it again. (Nina Castillo). About 17 h of data |
+| 16 | 166 | 0 | 3.6 s | 16 Dec 2pm | Full Game | photos | 4 doors. Pick one. Comment A, B, C or D. |
+| 17 | 140 | 0 | 2.7 s | 14 Dec 2pm | Broke to Rich | photos | Dr John Smith's day off. Every rank. |
+| 18 | 106 | 0 | 2.4 s | 17 Dec 2pm | Broke to Rich | photos | Dr John Smith's birthday. Every rank. |
+| 19 | 11 | 0 | 2.0 s | 20 Dec 10pm | Case | video | Mark, 38, just said: ... Comes in waves. (Mark Ellis). Under an hour of data |
+| – | not posted | | | 19 Dec 2pm | Full Game | photos | Day 1. Your pager won't stop. (Buffer error) |
+| – | not posted | | | 20 Dec 2pm | Broke to Rich | photos | Dr John Smith's TV. Every rank. (Buffer error) |
+
+The posts of 13 Dec 2pm and 10pm (81 and 100 views at the last review) were not re-read this time.
+
+### By model (17 posts with about a day of data or more)
+
+| Model | Posts | Mean views | Median | Notes |
+|---|---|---|---|---|
+| Case | 6 | 427 | 398 | The week's two best posts (Tom's gym-bag photo set 683, Sean's question 655) and Ben's 5 seconds (525); Victor (272) and Paul (189) missed. Its four videos average 410. |
+| Full Game | 4 | 356 | 405 | Three steady videos (446, 414, 396; mean 419), no hit and no miss; the doors photo set got 166. |
+| Broke to Rich | 7 | 321 | 200 | The room glow-up (647, and 18 likes, the most of the week), the stethoscope (497) and loading (457) did well; the pet (198) and pen (200 after a day) did not; both photo sets were the week's weakest (140, 106). Its five videos average 400. |
+
+### By format and slot (same 17 posts)
+
+| Group | Posts | Mean views | Median |
+|---|---|---|---|
+| Videos | 12 | 408 | 430 |
+| Photo sets | 5 | 266 | 166 |
+| 6am (all videos) | 6 | 382 | 421 |
+| 2pm (all photo sets) | 5 | 266 | 166 |
+| 10pm (all videos) | 6 | 434 | 456 |
+
+### What this says, and how sure it is
+
+- Views per post with a full day of data held at about 375 (360 to 380 in the three weeks before). The total fell because two photo sets were never posted and the newest numbers were a day old. Still under 20 posts, so these are leads, not rules.
+- The three models' videos are level: Full Game 419, Case 410, Broke to Rich 400. What separates posts is the hook, not the model.
+- A photo set was the best post of the week for the first time (Tom, 683 views, 7.8 s average watch, the longest of the week): a quote over a flat-lay of his gym bag. The other four photo sets got 106 to 236, so photo sets as a whole are still well behind videos (266 against 408).
+- Case quote videos work best when the viewer is asked to do something with the quote (answer his question 655, read it in 5 seconds 525) and less when the quote is only animated (one word at a time 272, dropped 189).
+- Broke to Rich: the continuous-shot room (647) beat every "one object at every rank" cut this week. Those cuts still work for a status object (stethoscope 497) and miss otherwise (pet 198, pen 200, after wallet 160 the week before).
+- Full Game as a game put to the viewer is steady at about 400 to 450 (wheel 446, 2 truths 396) but has not repeated "True or false?" (645).
+- Weakest model: Broke to Rich by mean (321), because of its two photo sets and two object cuts. It gives up one video slot to the Case extra above; a second extra is not planned because the models' videos are this close.
+- The extras from the 14 Dec review: the stethoscope video got 497 (above the model's video average); the Nina Castillo quote video had 181 views after about 17 hours.
+
+### Extras planned at the 14 Dec review (all done)
+
+| Slot (Sydney) | Replaces | Extra to make | Status |
+|---|---|---|---|
+| Fri 18 Dec, 10:00pm | Full Game video | Broke to Rich video in the style of "Dr John Smith's watch at every rank." (854 views) and "alarm at every rank" (551), with a new object. | Done: "Dr John Smith's stethoscope at every rank." (497 views) |
+| Sun 20 Dec, 6:00am | Full Game video | Case video in the style of "9 words. That's all you get." (556 views) and "She just skipped the whole line." (550). | Done: "Nina, 34, just said this. Now read it again." (Nina Castillo, 181 views after about 17 h) |
 
 ## Review of 7–13 Dec (metrics from Buffer, updated 2026-12-13 18:24 UTC)
 

@@ -1708,7 +1708,12 @@
   ],
   "hook": "Spin the wheel. What's your shift tonight? (the game as a prize wheel already spinning on the first frame: eight segments, the four ways to play twice over; the pointer clicks over the pegs, it slows and stops on Career with a TONIGHT: Career banner; then You got Career. Day 1. You're the Intern. with a counter running to 163 patients waiting; a second wheel of the 4 moves that the pointer steps through, Nobody tells you the diagnosis.; the 5 ranks as a staircase, Intern to ED Director; the wheel again with 4 ways to play. Pick yours tonight.; end card 163 patients are waiting. Which shift is yours?; music bright)",
   "script": "kit/variants/fullgame_29_wheel.py",
-  "buffer_id": "6b1b7bd6661563a3c28308cd"
+  "buffer_id": "6b1b7bd6661563a3c28308cd",
+  "views": 446,
+  "likes": 8,
+  "shares": 0,
+  "avg_watch_s": 4.1,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-14",
@@ -1725,7 +1730,12 @@
   ],
   "hook": "Dr John Smith's day off. Every rank. Which one do you take? (a question put to the viewer over a flat-lay: slide 1 shows five postcards on a desk numbered 1 to 5, Comment 1 to 5; slides 2 to 6 show one postcard per rank taped to that rank's surface with his hand-written line and the career card: Intern the couch, Resident a tent, Registrar the beach, Consultant the mountains, ED Director his own island; the last slide carries Play free at bedsidebay.com)",
   "script": "kit/variants/b2r_33_postcards_photos.py",
-  "buffer_id": "6b1b7bd7f8a960ad80e93dee"
+  "buffer_id": "6b1b7bd7f8a960ad80e93dee",
+  "views": 140,
+  "likes": 0,
+  "shares": 0,
+  "avg_watch_s": 2.7,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-14",
@@ -1738,7 +1748,12 @@
   "hook": "Paul, 58, just dropped this on you. (quote first and it lands: from the first frame the patient's exact words fall from the top of the screen one at a time as coloured blocks and bounce into place while the voice reads them, with a word counter, then That's all he said.; his card drops in: Paul Morgan, 58, Eye problem, Triage 3, Level: Easy; a patient chart whose Diagnosis row is padlocked, The diagnosis? Nobody tells you. YOU FIND IT.; the four moves fall into a numbered stack; end card Paul said everything. Your turn, doctor.; music tense)",
   "case_id": "paul-morgan",
   "script": "kit/variants/case_19_drop.py",
-  "buffer_id": "6b1b7bd804d05f6a736d0fe2"
+  "buffer_id": "6b1b7bd804d05f6a736d0fe2",
+  "views": 189,
+  "likes": 2,
+  "shares": 0,
+  "avg_watch_s": 2.8,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-15",
@@ -1750,7 +1765,12 @@
   ],
   "hook": "Dr John Smith's pet at every rank. (the climb told through who waits for him at home: the pet sits in the middle of the frame, the room behind it improves with every promotion and the career card climbs on every cut; Intern a goldfish in a jam jar on a crate, Resident a hamster running in its wheel, Registrar a cat on a cushion that ignores him, Consultant a dog that adores him, ED Director a horse on his own lawn; end card Start with a goldfish. Climb to a horse.; music upbeat)",
   "script": "kit/variants/b2r_34_pet.py",
-  "buffer_id": "6b1ccd836424bceeb2f8a21f"
+  "buffer_id": "6b1ccd836424bceeb2f8a21f",
+  "views": 198,
+  "likes": 2,
+  "shares": 0,
+  "avg_watch_s": 6.0,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-15",
@@ -1768,7 +1788,12 @@
   "hook": "Straight from the gym. Then Tom, 27, said this. (quote first over a flat-lay with a question for the viewer: slide 1 has his exact words on a big card above his gym things laid out top-down, towel, dumbbell, trainers, headphones, gym pass, and What do you ask him first?; slide 2 his chart on a clipboard with a padlocked Diagnosis row; slide 3 Tom told you two things, his quote split into cards 1 and 2, Comment 1 or 2; slide 4 the four moves; slide 5 Tom is still waiting. Your move, doctor.; slide 6 end card)",
   "case_id": "tom-silva",
   "script": "kit/variants/case_photos_12_gym_bag.py",
-  "buffer_id": "6b1ccd84e4127730e13ed8fe"
+  "buffer_id": "6b1ccd84e4127730e13ed8fe",
+  "views": 683,
+  "likes": 1,
+  "shares": 0,
+  "avg_watch_s": 7.8,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-15",
@@ -1780,7 +1805,12 @@
   ],
   "hook": "This is 1 patient. Easy, right? (one long zoom-out: opens tight on a single patient's face, then the camera pulls back without stopping while a counter races from 1 to 163 and the screen fills with a grid of 163 faces, All yours, Dr John Smith; back in on one face with the four moves popping out around it and Nobody tells you the diagnosis; the five ranks as a ladder he climbs, changing outfit at each rung; 4 ways to play, Start with Career; end card 163 patients are waiting. Start with one.; music tense)",
   "script": "kit/variants/fullgame_30_zoom_out.py",
-  "buffer_id": "6b1ccd85f30f22d706a6f314"
+  "buffer_id": "6b1ccd85f30f22d706a6f314",
+  "views": 414,
+  "likes": 3,
+  "shares": 0,
+  "avg_watch_s": 6.6,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-16",
@@ -1793,7 +1823,12 @@
   "hook": "Victor, 58. Triage 1. One word at a time. (quote first as kinetic type: from the first frame the patient's exact words hit the middle of the screen one giant word at a time inside pulsing red rings, a row of dots fills and the sentence builds on a card underneath with the current word lit, then a He's your patient now stamp; his chart slides in row by row and the Diagnosis row slams in padlocked, You find it.; the four moves on the clock; end card Victor is still waiting. Your move, doctor.; music tense; voice Kokoro am_michael, no Gemini key in this run)",
   "case_id": "victor-petrov",
   "script": "kit/variants/case_20_one_word.py",
-  "buffer_id": "6b1e1e494e5641fbcc9e39e6"
+  "buffer_id": "6b1e1e494e5641fbcc9e39e6",
+  "views": 272,
+  "likes": 5,
+  "shares": 0,
+  "avg_watch_s": 3.9,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-16",
@@ -1810,7 +1845,12 @@
   ],
   "hook": "4 doors. Pick one. Comment A, B, C or D. (a question put to the viewer: slide 1 a hospital corridor with four big coloured doors lettered A to D, one per way to play, Career, Quick shift, Case practice, First aid; slide 2 Behind every door: 163 patients, a door swung open on a crowd of faces; slide 3 Every patient: 4 moves. Nobody tells you the diagnosis.; slide 4 Door A goes up, 5 ranks with Dr John Smith on every step; slide 5 So, which door? with Dr John Smith in front of the doors, he picked A; slide 6 end card)",
   "script": "kit/variants/fullgame_31_doors_photos.py",
-  "buffer_id": "6b1e1e4a5764005428564a6d"
+  "buffer_id": "6b1e1e4a5764005428564a6d",
+  "views": 166,
+  "likes": 0,
+  "shares": 0,
+  "avg_watch_s": 3.6,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-16",
@@ -1822,7 +1862,12 @@
   ],
   "hook": "Watch this room. Don't blink. (a new treatment: one continuous shot of one room with no cuts; on every promotion the things around Dr John Smith are swapped in place one at a time with a pop, mattress to a real bed to a king bed, bare bulb to lampshade to chandelier, brick-wall window to city view to a floor-to-ceiling sunset, rent overdue to rent paid to art, noodle cup to plants, bare boards to rug to marble, the wall repainted, his outfit changing and the career card climbing; end card Start in the broke room. Climb to ED Director.; music bright; voice Kokoro am_michael, no Gemini key in this run)",
   "script": "kit/variants/b2r_35_room_glowup.py",
-  "buffer_id": "6b1e1e4b5764005428564a6e"
+  "buffer_id": "6b1e1e4b5764005428564a6e",
+  "views": 647,
+  "likes": 18,
+  "shares": 0,
+  "avg_watch_s": 6.1,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-17",
@@ -1835,7 +1880,12 @@
   "hook": "2 truths. 1 lie. Spot the lie. Comment 1, 2 or 3. (a game put to the viewer with something moving the whole time: three numbered statement cards deal in while a spotlight hops between them and three answer buttons pulse: 163 patients are waiting, You start as the ED Director, Nobody tells you the diagnosis; then card 2 shakes and is stamped LIE, You start as the Intern; Dr John Smith climbs a five-step staircase changing outfit on every step, 5 ranks to climb; The other two? True. with a counter running to 163 and the 4 moves; end card No lie: it's free to play.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
   "script": "kit/variants/fullgame_32_two_truths.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b1f71565f81751efe4ad234"
+  "buffer_id": "6b1f71565f81751efe4ad234",
+  "views": 396,
+  "likes": 2,
+  "shares": 0,
+  "avg_watch_s": 3.4,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-17",
@@ -1852,7 +1902,12 @@
   ],
   "hook": "Dr John Smith's birthday. Every rank. Which party do you want? (a question put to the viewer over a flat-lay: slide 1 shows five instant photos of his birthday cake on a desk numbered 1 to 5, Comment 1 to 5; slides 2 to 6 show one photo per rank taped to that rank's surface with his hand-written line and the career card: Intern one cupcake on a moving box, Resident a break room sheet cake, Registrar two tiers, Consultant three tiers with sparklers, ED Director five gold tiers, one per rank; the last slide carries Play free at bedsidebay.com)",
   "script": "kit/variants/b2r_36_birthday_photos.py",
-  "buffer_id": "6b1f7157bee0e9daae209819"
+  "buffer_id": "6b1f7157bee0e9daae209819",
+  "views": 106,
+  "likes": 0,
+  "shares": 0,
+  "avg_watch_s": 2.4,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-17",
@@ -1866,7 +1921,12 @@
   "case_id": "sean-murphy",
   "script": "kit/variants/case_21_asked.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b1f71585f81751efe4ad236"
+  "buffer_id": "6b1f71585f81751efe4ad236",
+  "views": 655,
+  "likes": 2,
+  "shares": 0,
+  "avg_watch_s": 5.5,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-18",
@@ -1879,7 +1939,12 @@
   "hook": "Rich doctor: loading... (a new treatment, not 'one thing at every rank': the climb as a loading bar on one screen that never cuts away; a big percentage and a striped progress bar creep up from 0%, an install checklist ticks off one line per rank, Intern mattress on the floor, Resident a real bed, Registrar first car, Consultant house keys, ED Director the mansion, Dr John Smith changes outfit beside it and the career card climbs; then it sticks: Stuck at 99%. One more shift.; ED Director. Loaded. with the bar gold and money falling; end card Your career is loading. Start as the Intern.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
   "script": "kit/variants/b2r_37_loading.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b20c100f0389ed5ed4370bc"
+  "buffer_id": "6b20c100f0389ed5ed4370bc",
+  "views": 457,
+  "likes": 3,
+  "shares": 0,
+  "avg_watch_s": 5.9,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-18",
@@ -1896,7 +1961,12 @@
   "hook": "Fill in the blank. Rita, 59, just told you: (a guessing game on the patient's own words: slide 1 has her exact quote on a big card with one word blanked out and three words to pick from, A shakes, B spins, C goes dark, Which word? Comment A, B or C; slide 2 the answer, B. Spins., her exact words with the word lit up and her patient card, That was the easy blank.; slide 3 her chart where one blank is still empty, Diagnosis, Nobody fills it in for you.; slide 4 To fill it in, you get 4 moves; slide 5 end card Fill in the last blank. Rita is in your ER.; second post for Rita Alvarez, first was 23 Nov)",
   "case_id": "rita-alvarez",
   "script": "kit/variants/case_photos_13_blank.py",
-  "buffer_id": "6b20c102832793e4d40fdfb7"
+  "buffer_id": "6b20c102832793e4d40fdfb7",
+  "views": 236,
+  "likes": 0,
+  "shares": 0,
+  "avg_watch_s": 3.9,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-18",
@@ -1909,7 +1979,12 @@
   "hook": "Dr John Smith's stethoscope at every rank. (planned extra from the 14 Dec review, replacing the Full Game slot, in the style of the watch and alarm videos: the stethoscope hangs on a wall peg and swings the whole time while he stands beside it, rank name as the headline and the career card climbing on every cut; Intern borrowed and held with tape with a BORROWED please return tag, Resident his own with his name on tape, Registrar steel and engraved, Consultant copper, very serious, ED Director gold, obviously; end card Start with a borrowed one. Climb to ED Director.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
   "script": "kit/variants/b2r_38_stethoscope.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b20c102f0389ed5ed4370bf"
+  "buffer_id": "6b20c102f0389ed5ed4370bf",
+  "views": 497,
+  "likes": 5,
+  "shares": 0,
+  "avg_watch_s": 6.1,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-19",
@@ -1923,7 +1998,12 @@
   "case_id": "ben-taylor",
   "script": "kit/variants/case_22_five_seconds.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b22135139263067903fbd21"
+  "buffer_id": "6b22135139263067903fbd21",
+  "views": 525,
+  "likes": 3,
+  "shares": 0,
+  "avg_watch_s": 6.5,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-19",
@@ -1940,7 +2020,8 @@
   ],
   "hook": "Day 1. Your pager won't stop. (the game arrives as four pages on a chunky illustrated pager, one per slide with a picture of what the page means underneath: slide 1 Dr John Smith, report to the ER, 4 pages, read them all; slide 2 Page 1: 163 patients waiting, a waiting room of faces; slide 3 Page 2: 4 moves per patient, Nobody tells you the diagnosis.; slide 4 Page 3: 5 ranks to climb, Dr John Smith on five steps; slide 5 Page 4: 4 ways to play, Which one first? Comment 1, 2, 3 or 4; slide 6 end card Answer the page.)",
   "script": "kit/variants/fullgame_33_pager_photos.py",
-  "buffer_id": "6b221352ff6a6920646c02ad"
+  "buffer_id": "6b221352ff6a6920646c02ad",
+  "note": "Buffer status error, not posted: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
  },
  {
   "date": "2026-12-19",
@@ -1953,7 +2034,12 @@
   "hook": "Dr John Smith's pen at every rank. (in the style of the watch, alarm and stethoscope videos with a new object and stage: the pen signs J. Smith on a form on a clipboard again on every cut while he stands beside it, rank name as the headline and the career card climbing; Intern a chewed stick pen borrowed from the front desk on a string, Resident a four-colour click pen that signs in four colours, Registrar steel with his name on it, Consultant a fountain pen that signs slowly, ED Director gold with its own case; end card Start with a borrowed pen. Climb to ED Director.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
   "script": "kit/variants/b2r_39_pen.py",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b221353ff6a6920646c02ae"
+  "buffer_id": "6b221353ff6a6920646c02ae",
+  "views": 200,
+  "likes": 1,
+  "shares": 0,
+  "avg_watch_s": 6.7,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-20",
@@ -1967,7 +2053,12 @@
   "script": "kit/variants/case_23_read_twice.py",
   "case_id": "nina-castillo",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b2608ca87352906befd40b0"
+  "buffer_id": "6b2608ca87352906befd40b0",
+  "views": 181,
+  "likes": 3,
+  "shares": 0,
+  "avg_watch_s": 4.4,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-20",
@@ -1984,7 +2075,8 @@
   ],
   "hook": "Dr John Smith's TV. Every rank. Which one are you watching on? (a question put to the viewer: slide 1 all five screens numbered, Comment 1 to 5; then one slide per rank: his phone on a noodle cup, a box TV found on the curb, a flat screen bought on sale, wall mounted with surround sound, a cinema in his house; last slide Play free at bedsidebay.com)",
   "script": "kit/variants/b2r_42_tv_photos.py",
-  "buffer_id": "6b2608ca87352906befd40b3"
+  "buffer_id": "6b2608ca87352906befd40b3",
+  "note": "Buffer status error, not posted: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
  },
  {
   "date": "2026-12-20",
@@ -1998,7 +2090,12 @@
   "script": "kit/variants/case_24_waves.py",
   "case_id": "mark-ellis",
   "voice": "kokoro am_michael",
-  "buffer_id": "6b2608cb26775268ff27ed8a"
+  "buffer_id": "6b2608cb26775268ff27ed8a",
+  "views": 11,
+  "likes": 0,
+  "shares": 0,
+  "avg_watch_s": 2.0,
+  "metrics_as_of": "2026-12-20T11:31Z"
  },
  {
   "date": "2026-12-21",
@@ -2028,7 +2125,8 @@
   "hook": "Nina, 30, just said this. You get ONE question. (a question put to the viewer: slide 1 her exact words in a speech bubble, What do you ask?; slide 2 everything you know so far, diagnosis blank; slide 3 the four moves, Talk is where you ask; slide 4 Dr John Smith's notepad with an empty line, Comment your ONE question; slide 5 end card Ask Nina yourself.)",
   "script": "kit/variants/case_photos_14_one_question.py",
   "case_id": "nina-kaur",
-  "buffer_id": "6b2608cc87352906befd40b6"
+  "buffer_id": "6b2608cc87352906befd40b6",
+  "note": "Buffer status error, not posted: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"
  },
  {
   "date": "2026-12-21",
@@ -2130,5 +2228,46 @@
   "case_id": "joan-harper",
   "voice": "kokoro am_michael",
   "buffer_id": "6b2758c2c7a6e541bd0cf75d"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-24/broke-to-rich-44-balcony-dont-blink.mp4"
+  ],
+  "hook": "Watch this balcony. Don't blink. (in the style of 'Watch this room. Don't blink.' (647 views) with a new setting, outdoors at night: one continuous shot of the fire escape outside his Day 1 room; on every promotion the things around him are swapped in place with a pop: milk crate to folding chair to sun lounger to hot tub, washing line to string lights to gold lanterns, brick wall to rooftops to skyline to the whole city below, rusty bars to a glass rail, noodle cup on a bucket to a bistro table to a fire pit, metal grate to timber deck to stone; rank name as the headline, career card climbing; end card Start on the fire escape. Climb to ED Director.; music upbeat; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/b2r_44_balcony.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b28ab811ade8fa540e57fe5"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "14:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-24/case-ethan-brooks-write-it-down.mp4"
+  ],
+  "hook": "Ethan, 19, just said this. Write it down. (quote first on the ward whiteboard: his exact words written across a big whiteboard by a marker while the voice reads them, the first word already on the board at 0 s; then That's all he said., his card sliding in under One sentence. Now it's your case., then Marker down. Your move. with the four moves as a 2x2 grid; end card Ethan is in your ER. What do you do first?; music tense; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_27_whiteboard.py",
+  "case_id": "ethan-brooks",
+  "voice": "kokoro am_michael",
+  "note": "Made as a video, not the day's photo set: TikTok photo posts sent through Buffer failed on 19, 20 and 21 Dec (see performance.md), so 24 Dec has three videos.",
+  "buffer_id": "6b28ab820a2e7b2b42bbe085"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "22:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-24/full-game-37-put-them-in-order.mp4"
+  ],
+  "hook": "Put them in order. ER edition. (a game put to the viewer in the style of True or false?, Higher or lower? and Odd one out. ER edition with a new mechanic: three shuffled stacks of rows with question marks and a timer, then the rows slide into the right order, turn teal and get numbered; the 4 moves Talk, Examine, Tests, Treat; the 5 ranks Intern to ED Director; smallest number first: 4 modes, 5 ranks, 163 patients; Dr John Smith hosts; end card 163 patients. 5 ranks. 4 modes. Start at number one: Intern.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/fullgame_37_in_order.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b28ab821ade8fa540e5848d"
  }
 ]
