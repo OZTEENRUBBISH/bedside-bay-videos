@@ -234,3 +234,43 @@ Still to do from the 14 Dec review: one more "Year 1 / Year 10? Swipe." photo se
 Sent posts 13 Dec 22:00 – 20 Dec 06:00 (Buffer metrics as reported at 16:44 Sydney, 20 Dec). Median of the 18 posts live 24 h or more = 192.5 views, bar 385.
 Over the bar: BTR "Dad said: it won't last a month." (535), Club "My stadium was half empty." (468), BTR "My friends laughed at my business plan." (404), all already followed up. Club "I slashed ticket prices. Mistake?" (398, new winner) → followed up by "I doubled the wage bill. Mistake?" (23 Dec 22:00 video, same upbeat style, clubmoney opener and "money decision + Mistake?" hook, in Club Owner's own rotation slot).
 Just under: Luxury photos "Year 1: a $5 lunch. Year 10? Swipe." (355). Next review: first run on or after Mon 21 Dec.
+
+## Review 2026-12-21 (Mon; weekly review)
+Sent posts 14 Dec 06:00 – 21 Dec 14:00, views as Buffer reported them at 16:44 Sydney, 21 Dec (metrics refreshed 20 Dec 12:26 UTC). Median of the 19 posts live 24 h or more = 194 views, so the winner bar is 388.
+
+| Rank | Posted (Sydney) | Model | Format | Hook | Views | Likes | Avg watch |
+|---|---|---|---|---|---|---|---|
+| 1 | 18 Dec 06:00 | Broke to Rich | video | Dad said: it won't last a month. | 535 | 7 | 4.34 s |
+| 2 | 14 Dec 06:00 | Broke to Rich | video | My friends laughed at my business plan. | 404 | 2 | 4 s |
+| 3 | 17 Dec 06:00 | Club Owner | video | I slashed ticket prices. Mistake? | 398 | 3 | 5.62 s |
+| 4 | 16 Dec 22:00 | Luxury Unlocks | photos | Year 1: a $5 lunch. Year 10? Swipe. | 355 | 1 | 6.68 s |
+| 5 | 16 Dec 06:00 | Broke to Rich | video | Age 21: I slept on the floor. | 326 | 8 | 5.22 s |
+| 6 | 20 Dec 06:00 | Broke to Rich | video | Age 22: I couldn't afford the bus. | 278 | 9 | 4.55 s |
+| 7 | 17 Dec 14:00 | Full Game | photos | Start: $2,000. End up owning? Swipe. | 272 | 0 | 3.43 s |
+| 8 | 18 Dec 14:00 | Club Owner | video | My club lost five in a row. | 262 | 1 | 4.58 s |
+| 9 | 18 Dec 22:00 | Luxury Unlocks | photos | Keep the supercars? Or swap? Swipe. | 203 | 1 | 3.88 s |
+| 10 | 15 Dec 22:00 | Club Owner | photos | My club: Season 1 vs Season 5. Swipe. | 194 | 0 | 14.42 s |
+| 11 | 15 Dec 06:00 | Job Offer | video | This job needed a private jet. | 183 | 0 | 2.91 s |
+| 12 | 19 Dec 22:00 | Club Owner | video | We won every game. I lost $61,000. | 171 | 1 | 3.32 s |
+| 13 | 19 Dec 14:00 | Broke to Rich | video | My teacher said: be realistic. | 148 | 2 | 4.07 s |
+| 14 | 19 Dec 06:00 | Job Offer | photos | Age 22: $3,800 a month. Age 31? Swipe. | 122 | 0 | 1.92 s |
+| 15 | 17 Dec 22:00 | Job Offer | video | CEO at 28. Here's how I got there. | 115 | 1 | 3.73 s |
+| 16 | 15 Dec 14:00 | Broke to Rich | video | I left a safe job for a cold garage. | 110 | 0 | 3.08 s |
+| 17 | 14 Dec 14:00 | The Numbers | photos | Where every $100 I make goes. Swipe. | 107 | 0 | 3.72 s |
+| 18 | 16 Dec 14:00 | The Numbers | video | I hired five people. Here's the real bill. | 80 | 0 | 3.2 s |
+| 19 | 20 Dec 22:00 | Luxury Unlocks | video | Our first date: noodles in this room. | 24 | 0 | 3.24 s |
+| 20 | 14 Dec 22:00 | Luxury Unlocks | video | My shares just made my first million. | 4 | 0 | 2.14 s |
+| – | 21 Dec 14:00 | Broke to Rich | video | Grandma said: keep your day job. | not yet refreshed |  |  |
+| – | 21 Dec 06:00 | Job Offer | video | Two job offers. Same morning. | not yet refreshed |  |  |
+
+(20 Dec 22:00 was live less than 24 h.) **Not published:** 20 Dec 14:00 The Numbers photo set "I cut my price in half. Mistake? Swipe." Buffer error: "TikTok is currently experiencing issues with publishing photo posts". Left as it is in Buffer, not recreated.
+
+Average views by model (posts live 24 h+): Broke to Rich 300 (6), Full Game 272 (1), Club Owner 256 (4), Luxury Unlocks 187 (3), Job Offer 140 (3), The Numbers 94 (2).
+
+Takeaways: Broke to Rich leads again, best when a named doubter (Dad, friends) or a small concrete hardship (floor, bus) opens the story; those posts also get the most likes. "Money decision + Mistake?" keeps working for the club (398, 5.6 s watch). The "Year 1 / Year 10? Swipe." photo set is still the best Luxury post (355, 6.7 s). The Numbers (dashboard explainers) and Job Offer are the weakest models; Full Game has one post only, so its average says little.
+
+Winners (≥ 388 views, live ≥ 24 h), all already followed up, so **no new winners**: BTR "Dad said: it won't last a month." (535 → 21 Dec 14:00), BTR "My friends laughed at my business plan." (404 → 22 Dec 06:00), Club "I slashed ticket prices. Mistake?" (398 → 23 Dec 22:00).
+
+24 Dec (rotation slots): BTR "Christmas Eve, broke. Noodles for one." (video), The Numbers "I switched off all my ads. Mistake?" (video, the money-decision hook on the weakest model), Luxury "Year 1: rent overdue. Year 10? Swipe." (photos; this is the Year 1 / Year 10 set still owed from the 14 Dec review).
+
+Weekly-review extras for the next 7 days: one more BTR story video (named doubter or small hardship) in a Job Offer slot from 25 Dec on, keeping one style-2 post that day; one more "money decision + Mistake?" hook for the club. Next review: first run on or after Mon 28 Dec.
