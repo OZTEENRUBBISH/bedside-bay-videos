@@ -70,7 +70,7 @@ The posts of 13 Dec 2pm and 10pm (81 and 100 views at the last review) were not 
 
 ### What this says, and how sure it is
 
-- Views per post with a full day of data held at about 375 (360 to 380 in the three weeks before). The total fell because two photo sets were never posted and the newest numbers were a day old. Still under 20 posts, so these are leads, not rules.
+- Views per post with a full day of data held at about 365 (360 to 380 in the three weeks before). The total fell because two photo sets were never posted and the newest numbers were a day old. Still under 20 posts, so these are leads, not rules.
 - The three models' videos are level: Full Game 419, Case 410, Broke to Rich 400. What separates posts is the hook, not the model.
 - A photo set was the best post of the week for the first time (Tom, 683 views, 7.8 s average watch, the longest of the week): a quote over a flat-lay of his gym bag. The other four photo sets got 106 to 236, so photo sets as a whole are still well behind videos (266 against 408).
 - Case quote videos work best when the viewer is asked to do something with the quote (answer his question 655, read it in 5 seconds 525) and less when the quote is only animated (one word at a time 272, dropped 189).
