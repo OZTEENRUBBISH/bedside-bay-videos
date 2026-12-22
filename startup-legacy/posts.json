@@ -3348,7 +3348,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 14.42,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-16",
@@ -3378,7 +3378,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 5.22,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-16",
@@ -3407,7 +3407,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 3.2,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-16",
@@ -3443,7 +3443,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 6.68,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-17",
@@ -3470,12 +3470,12 @@
   "follow_up_of": "6b179a0be9a01f6c1ca2aa7f",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
   "note": "Follow-up of winner 'I raised ticket prices. Mistake?' (472 views, 2.6x the 182 median of posts live 24 h+): same clubmoney opener, upbeat style and 'Mistake?' decision hook, reversed (prices cut), new clubs and lines. Took the Job Offer slot (rotation) so the day keeps a style-1 post in the middle and no model runs back to back.",
-  "views": 398,
+  "views": 454,
   "likes": 3,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 5.62,
-  "metrics_at": "2026-12-21",
+  "avg_watch_s": 5.53,
+  "metrics_at": "2026-12-21T11:27",
   "followed_up": "6b276c53544619e160e688f4"
  },
  {
@@ -3510,7 +3510,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 3.43,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-17",
@@ -3541,7 +3541,7 @@
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 3.73,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-18",
@@ -3566,12 +3566,12 @@
   "buffer_id": "6b20d53b54d6a426baa0c0ad",
   "caption": "Dad said my garage business wouldn't last a month. Eight years and one superyacht later, he says he always knew. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 535,
-  "likes": 7,
+  "views": 570,
+  "likes": 8,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 4.34,
-  "metrics_at": "2026-12-21",
+  "avg_watch_s": 4.51,
+  "metrics_at": "2026-12-21T11:27",
   "followed_up": "6b261bb6b69b913abba53d61"
  },
  {
@@ -3599,12 +3599,13 @@
   "follow_up_of": "6b1a3d4beaf8fcd7aca8b187",
   "note": "Follow-up of winner 'My stadium was half empty.' (466 views after 43 h, 2.5x the 187.5 median of posts live 24 h+): same stadium opener, bright style and problem-then-one-fix story, new fix (elite coach), scores and lines. Takes The Numbers slot (weakest model on 18 Dec's rotation, ~169 avg views).",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 262,
-  "likes": 1,
+  "views": 480,
+  "likes": 2,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 4.58,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 5.28,
+  "metrics_at": "2026-12-21T11:27",
+  "followed_up": "6b2a0f2db3fbd43a63b895de"
  },
  {
   "date": "2026-12-18",
@@ -3633,12 +3634,12 @@
   ],
   "buffer_id": "6b20d53deb329bc9ebc96c45",
   "caption": "You keep just one: the supercars, the gold watch, the private jet, the superyacht or the house. Which one and why? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #wouldyourather #simulationgame",
-  "views": 203,
+  "views": 204,
   "likes": 1,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 3.88,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 3.86,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-19",
@@ -3667,12 +3668,12 @@
   ],
   "buffer_id": "6b2226bc7015302f331f5ab5",
   "caption": "A phone got me the first job. A car got me the next one. Then a headhunter called about the CEO chair. What was your first pay? Free on the App Store: Startup Legacy. #career #salary #ceo #careergrowth #simulationgame",
-  "views": 122,
+  "views": 123,
   "likes": 0,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 1.92,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 1.9,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-19",
@@ -3704,7 +3705,7 @@
   "comments": 0,
   "shares": 2,
   "avg_watch_s": 4.07,
-  "metrics_at": "2026-12-21"
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-19",
@@ -3729,12 +3730,12 @@
   "buffer_id": "6b2226bdff6a69206471341a",
   "caption": "My club won every game and still lost money, because the wage bill was bigger than tickets, sponsors, merch and TV combined. Would you cut wages or sell the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 171,
-  "likes": 1,
+  "views": 336,
+  "likes": 3,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 3.32,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 4.11,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-20",
@@ -3759,12 +3760,12 @@
   "buffer_id": "6b2377f4df101201b0d745f5",
   "caption": "At 22 I couldn't afford the bus. A garage startup, a real office and a private jet later, the hard part is picking a supercar. How do you get to work? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 278,
-  "likes": 9,
+  "views": 329,
+  "likes": 10,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 4.55,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 4.47,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-20",
@@ -3820,12 +3821,12 @@
   "buffer_id": "6b2377f64de1011d29fdc199",
   "caption": "Our first date was noodles in one broke room. Ten years later there's a superyacht, a mansion and still noodles. Where was your first date? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 24,
-  "likes": 0,
+  "views": 143,
+  "likes": 2,
   "comments": 0,
   "shares": 0,
-  "avg_watch_s": 3.24,
-  "metrics_at": "2026-12-21"
+  "avg_watch_s": 4.08,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-21",
@@ -3849,7 +3850,13 @@
   ],
   "buffer_id": "6b261bb687352906be026268",
   "caption": "Two job offers on the same morning: the better pay needed a car I didn't have. I took the laptop job, kept climbing, and a headhunter brought the CEO role. Which offer would you take? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame",
-  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)"
+  "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
+  "views": 114,
+  "likes": 0,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 2.99,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-21",
@@ -3875,7 +3882,13 @@
   "caption": "Grandma said keep your day job. A garage, five hires and one big news day on the share market later, she flies private. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
   "follow_up_of": "6b20d53b54d6a426baa0c0ad",
-  "note": "Follow-up of winner \"Dad said: it won't last a month.\" (485 views after 35 h, 2.6x the 189.5 median); same upbeat family-doubter quote hook and garage opener, new headlines and a jet ending. Takes the day's Full Game slot (only style-1 slot that day; Full Game had one post this week)."
+  "note": "Follow-up of winner \"Dad said: it won't last a month.\" (485 views after 35 h, 2.6x the 189.5 median); same upbeat family-doubter quote hook and garage opener, new headlines and a jet ending. Takes the day's Full Game slot (only style-1 slot that day; Full Game had one post this week).",
+  "views": 195,
+  "likes": 3,
+  "comments": 0,
+  "shares": 0,
+  "avg_watch_s": 3.7,
+  "metrics_at": "2026-12-21T11:27"
  },
  {
   "date": "2026-12-21",
@@ -3933,7 +3946,8 @@
   "buffer_id": "6b261bb8d0c4ec9f2a3cef52",
   "caption": "My flatmates laughed at my $2,000 plan, then packed orders for pizza. Forty staff and one big share run later, the old flat would fit in my garage. Who laughed at you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "follow_up_of": "6b1b8e86d26164b7b9eb60db",
-  "note": "Follow-up of winner 'My friends laughed at my business plan.' (404 views after 131 h, 2.1x the median); same bright laughed-at hook and broke-room opener as a photo set, new headlines and ending. Sits in the day's own Broke to Rich slot."
+  "note": "Follow-up of winner 'My friends laughed at my business plan.' (404 views after 131 h, 2.1x the median); same bright laughed-at hook and broke-room opener as a photo set, new headlines and ending. Sits in the day's own Broke to Rich slot.",
+  "status": "error: TikTok photo publishing issue (Buffer), not published"
  },
  {
   "date": "2026-12-22",
@@ -4127,5 +4141,82 @@
   ],
   "buffer_id": "6b28bdc71ade8fa540eada02",
   "caption": "Year one the rent was overdue. Year ten: a house on the hill, a gold watch, a superyacht and a private jet. Which one would you buy first? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style_group": 1,
+  "style": "upbeat",
+  "spec": "specs/2026-12-25-0600-btr-uncle.json",
+  "files": [
+   "posts/2026-12-25/btr-uncle.mp4"
+  ],
+  "hook": "Christmas lunch. Uncle: \"Get a real job.\"",
+  "scenes": [
+   "broke",
+   "garage",
+   "office",
+   "cars",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b2a0f2cb3fbd43a63b8956c",
+  "caption": "Christmas lunch, and my uncle said get a real job. Forty garage orders, twelve staff and eight years later, lunch is on the superyacht. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)",
+  "weekly_review_extra": "2026-12-21 review: BTR doubter story in a Job Offer slot"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "style_group": 1,
+  "spec": "specs/2026-12-25-1400-game-didntknow.json",
+  "files": [
+   "posts/2026-12-25/game-didntknow/slide-1.jpg",
+   "posts/2026-12-25/game-didntknow/slide-2.jpg",
+   "posts/2026-12-25/game-didntknow/slide-3.jpg",
+   "posts/2026-12-25/game-didntknow/slide-4.jpg",
+   "posts/2026-12-25/game-didntknow/slide-5.jpg",
+   "posts/2026-12-25/game-didntknow/slide-6.jpg"
+  ],
+  "hook": "Pick 1 of 29 industries. Then what? Swipe.",
+  "scenes": [
+   "garage",
+   "unit",
+   "pricing",
+   "offer",
+   "jet",
+   "cta"
+  ],
+  "buffer_id": "6b2a0f2d57f52dcb110180b0",
+  "caption": "Pick one of 29 industries, set your prices, track cost per customer and lifetime value, get headhunted for CEO, then shop for a private jet. What would you start with? Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style_group": 2,
+  "style": "bright",
+  "spec": "specs/2026-12-25-2200-club-lastplace.json",
+  "files": [
+   "posts/2026-12-25/club-lastplace.mp4"
+  ],
+  "hook": "My club was dead last.",
+  "scenes": [
+   "stadium",
+   "clubmoney",
+   "stadium",
+   "club",
+   "trophy",
+   "cta"
+  ],
+  "buffer_id": "6b2a0f2db3fbd43a63b895de",
+  "caption": "Dead last, so I cut the wage bill and the ticket prices. The stadium filled up, we climbed to the top and the sponsors came back. Sell or fight? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)",
+  "follow_up_of": "6b20d53c54d6a426baa0c0af"
  }
 ]

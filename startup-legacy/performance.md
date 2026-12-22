@@ -274,3 +274,10 @@ Winners (≥ 388 views, live ≥ 24 h), all already followed up, so **no new win
 24 Dec (rotation slots): BTR "Christmas Eve, broke. Noodles for one." (video), The Numbers "I switched off all my ads. Mistake?" (video, the money-decision hook on the weakest model), Luxury "Year 1: rent overdue. Year 10? Swipe." (photos; this is the Year 1 / Year 10 set still owed from the 14 Dec review).
 
 Weekly-review extras for the next 7 days: one more BTR story video (named doubter or small hardship) in a Job Offer slot from 25 Dec on, keeping one style-2 post that day; one more "money decision + Mistake?" hook for the club. Next review: first run on or after Mon 28 Dec.
+
+### Daily check 2026-12-22 (16:44 Sydney)
+Metrics refreshed 21 Dec 11:27 UTC. Median views of the 18 sent posts in the last 7 days: 200 (2x = 400).
+New winner: Club Owner video "My club lost five in a row." (18 Dec 14:00, 480 views, 5.3 s avg watch) → follow-up "My club was dead last." (25 Dec 22:00, video, bright, losing-score stadium opener; the Club slot that day). Already followed up: BTR "Dad said: it won't last a month." (570), Club "I slashed ticket prices. Mistake?" (454).
+Also up since the review: Club "We won every game. I lost $61,000." 336, BTR "Age 22: I couldn't afford the bus." 329, Luxury "Our first date" 143, BTR "Grandma said" 195, Job Offer "Two job offers" 114.
+**Not published (photo error again):** 22 Dec 06:00 BTR photo set "My flatmates laughed at my $2,000 plan." and 21 Dec 22:00 Club photo set "Derby day" — Buffer: "TikTok is currently experiencing issues with publishing photo posts". Left in Buffer, not recreated. Queued photo sets at risk: 23 Dec 14:00, 24 Dec 22:00, 25 Dec 14:00.
+25 Dec: 06:00 BTR video "Christmas lunch. Uncle: Get a real job." (weekly-review extra in the Job Offer slot), 14:00 Full Game photos "Pick 1 of 29 industries. Then what? Swipe.", 22:00 Club follow-up video. Still owed from the 21 Dec review: one more "money decision + Mistake?" club hook. Next review: first run on or after Mon 28 Dec.
