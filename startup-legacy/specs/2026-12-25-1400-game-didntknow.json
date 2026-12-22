@@ -1,0 +1,13 @@
+{
+ "model": "Full Game",
+ "format": "photos",
+ "scenes": [
+  {"scene": "garage", "dur": 3, "head": ["Pick 1 of 29 industries.", "Then what? Swipe."], "hud": [0, 2000, 0, 2000], "photo_t": 2.4},
+  {"scene": "unit", "dur": 3, "head": ["Track cost per customer", "and lifetime value"], "hud": [1, 64000, 1, 64000], "photo_t": 2.6},
+  {"scene": "pricing", "dur": 3, "head": ["Set your own prices.", "Watch demand move."], "hud": [2, 520000, 2, 520000], "photo_t": 2.6},
+  {"scene": "offer", "dur": 3, "head": ["Get headhunted", "for the CEO job"], "hud": [3, 4800000, 3, 4800000], "photo_t": 2.6},
+  {"scene": "jet", "dur": 3, "head": ["Then the shop:", "a private jet"], "hud": [4, 26000000, 4, 26000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Pick one of 29 industries, set your prices, track cost per customer and lifetime value, get headhunted for CEO, then shop for a private jet. What would you start with? Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame"
+}

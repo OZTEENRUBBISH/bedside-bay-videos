@@ -1,0 +1,14 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "broke", "dur": 3.1, "head": ["Christmas lunch. Uncle:", "\"Get a real job.\""], "hud": [0, 2000, 0, 2000], "xmas": {"tree": [420, 1172, 0.42], "lights": true}, "voice": "Christmas lunch. My uncle said, get a real job."},
+  {"scene": "garage", "dur": 3.0, "head": ["Year 1: forty orders.", "He laughed again."], "hud": [0, 2000, 1, 38000], "toasts": [[0.7, 2.4, "New order", "+$85"]], "voice": "Year one. Forty orders. He laughed again."},
+  {"scene": "office", "dur": 3.1, "head": ["Year 3: twelve staff.", "He went quiet."], "hud": [1, 38000, 2, 1100000], "voice": "Year three. Twelve staff. He went quiet."},
+  {"scene": "cars", "dur": 3.0, "head": ["Year 5: he asked", "for a lift. Daily."], "hud": [2, 1100000, 3, 7300000], "voice": "Year five. He asked for a lift. Daily."},
+  {"scene": "yacht", "dur": 3.2, "head": ["Year 8: Christmas lunch", "on my superyacht."], "hud": [3, 7300000, 4, 33000000], "voice": "Year eight. Christmas lunch, on my superyacht."},
+  {"scene": "cta", "dur": 3.4, "voice": "Who doubted you? Startup Legacy."}
+ ],
+ "caption": "Christmas lunch, and my uncle said get a real job. Forty garage orders, twelve staff and eight years later, lunch is on the superyacht. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}
