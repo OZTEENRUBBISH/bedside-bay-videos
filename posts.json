@@ -2269,5 +2269,49 @@
   "script": "kit/variants/fullgame_37_in_order.py",
   "voice": "kokoro am_michael",
   "buffer_id": "6b28ab821ade8fa540e5848d"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "06:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-25/case-kai-tanaka-now-look-up.mp4"
+  ],
+  "hook": "Kai, 26, just said this. Now look up. (quote first, and his own words are the gimmick: his exact words on a big card over a sunset screen with a large eye reading them; the eye looks up and the card slides into two copies, Look up. Now there are two. What do you do first?; then his chart with the diagnosis padlocked and the 4 moves; end card Kai is seeing double. Find out why.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_28_look_up.py",
+  "case_id": "kai-tanaka",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b29fc3e63db521ce120d30c"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-25/full-game-38-recipe-1.jpg",
+   "posts/2026-12-25/full-game-38-recipe-2.jpg",
+   "posts/2026-12-25/full-game-38-recipe-3.jpg",
+   "posts/2026-12-25/full-game-38-recipe-4.jpg",
+   "posts/2026-12-25/full-game-38-recipe-5.jpg",
+   "posts/2026-12-25/full-game-38-recipe-6.jpg"
+  ],
+  "hook": "How to make an ED Director. (the game as a recipe card on a kitchen counter, one step per slide: cover, 4 steps; step 1 take 1 broke Intern, Dr John Smith with $2,000; step 2 add 163 patients; step 3 mix in 4 moves; step 4 let it rise, 5 ranks; last slide Ready to cook? Which step would you burn? Comment 1, 2, 3 or 4, Play free at bedsidebay.com). First photo set since photo posts started working again (the 22 Dec fine print set was sent).",
+  "script": "kit/variants/fullgame_38_recipe_photos.py",
+  "buffer_id": "6b29fc3f8ce2727aa11e0cbd"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "22:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "files": [
+   "posts/2026-12-25/broke-to-rich-45-watch-this-tree.mp4"
+  ],
+  "hook": "Watch this tree. Don't blink. (one continuous shot in the style of Watch this room / this balcony, set for 25 December: the corner of Dr John Smith's living room, where a twig in a mug becomes a small tree, a tree with lights, a tree with a star and a gold tree, the gifts pile up, the bare bulb becomes a paper chain, lights and gold lanterns and the cracked wall becomes an arched window with snow; end card Start with a twig in a mug.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/b2r_45_tree.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b29fc3f8ce2727aa11e0cbf"
  }
 ]
