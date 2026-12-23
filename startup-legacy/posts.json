@@ -4241,5 +4241,78 @@
   "caption": "Dead last, so I cut the wage bill and the ticket prices. The stadium filled up, we climbed to the top and the sponsors came back. Sell or fight? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
   "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)",
   "follow_up_of": "6b20d53c54d6a426baa0c0af"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "06:00",
+  "model": "Broke to Rich",
+  "format": "video",
+  "style_group": 1,
+  "style": "tense",
+  "spec": "specs/2026-12-26-0600-btr-quit.json",
+  "files": [
+   "posts/2026-12-26/btr-quit.mp4"
+  ],
+  "hook": "I quit my job with $2,000 saved.",
+  "scenes": [
+   "broke",
+   "garage",
+   "trading",
+   "office",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b2b60d426d3a0dbe56c06ca",
+  "caption": "I quit my job with $2,000 saved and my first sale came from my mum. Shares that jumped on the news, forty staff and nine years later, it's the house on the hill. Would you quit? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "14:00",
+  "model": "The Numbers",
+  "format": "photos",
+  "style_group": 2,
+  "spec": "specs/2026-12-26-1400-num-wheregoes.json",
+  "files": [
+   "posts/2026-12-26/num-wheregoes/slide-1.jpg",
+   "posts/2026-12-26/num-wheregoes/slide-2.jpg",
+   "posts/2026-12-26/num-wheregoes/slide-3.jpg",
+   "posts/2026-12-26/num-wheregoes/slide-4.jpg",
+   "posts/2026-12-26/num-wheregoes/slide-5.jpg"
+  ],
+  "hook": "Where $91,140 a month goes. Swipe.",
+  "scenes": [
+   "pnl",
+   "office",
+   "marketing",
+   "pricing",
+   "cta"
+  ],
+  "buffer_id": "6b2b60d50e2d6912ecd75f56",
+  "caption": "Where $91,140 a month goes: stock, wages plus 12% super, rent, $20,000 of ads and tax. What's left is $10,670. What would you cut first? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #profit #simulationgame"
+ },
+ {
+  "date": "2026-12-26",
+  "slot": "22:00",
+  "model": "Luxury Unlocks",
+  "format": "video",
+  "style_group": 1,
+  "style": "upbeat",
+  "spec": "specs/2026-12-26-2200-lux-dayinlife.json",
+  "files": [
+   "posts/2026-12-26/lux-dayinlife.mp4"
+  ],
+  "hook": "A rich day in my life. 6am: gold watch.",
+  "scenes": [
+   "watch",
+   "jet",
+   "cars",
+   "yacht",
+   "mansion",
+   "cta"
+  ],
+  "buffer_id": "6b2b60d626d3a0dbe56c077a",
+  "caption": "A rich day in my life: gold watch at 6, a meeting in another city by private jet, a supercar after lunch and sunset on the superyacht. How would you spend yours? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #dayinmylife #entrepreneur #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)"
  }
 ]
