@@ -1,0 +1,89 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {
+   "scene": "watch",
+   "dur": 3.1,
+   "head": [
+    "A rich day in my life.",
+    "6am: gold watch."
+   ],
+   "hud": [
+    4,
+    30000000,
+    4,
+    30000000
+   ],
+   "voice": "A rich day in my life. Six. The gold watch."
+  },
+  {
+   "scene": "jet",
+   "dur": 3.0,
+   "head": [
+    "9am: a meeting",
+    "in another city."
+   ],
+   "hud": [
+    4,
+    30000000,
+    4,
+    30000000
+   ],
+   "voice": "Nine. A meeting in another city."
+  },
+  {
+   "scene": "cars",
+   "dur": 3.0,
+   "head": [
+    "1pm: pick a supercar.",
+    "Any of them."
+   ],
+   "hud": [
+    4,
+    30000000,
+    4,
+    30000000
+   ],
+   "voice": "One. Pick a supercar. Any of them."
+  },
+  {
+   "scene": "yacht",
+   "dur": 3.0,
+   "head": [
+    "6pm: sunset",
+    "on the superyacht."
+   ],
+   "hud": [
+    4,
+    30000000,
+    4,
+    30000000
+   ],
+   "voice": "Six. Sunset on the superyacht."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.0,
+   "head": [
+    "10pm: home.",
+    "The house on the hill."
+   ],
+   "car_in": false,
+   "hud": [
+    4,
+    30000000,
+    4,
+    30000000
+   ],
+   "voice": "Ten. Home. The house on the hill."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Startup Legacy. Free on the App Store."
+  }
+ ],
+ "caption": "A rich day in my life: gold watch at 6, a meeting in another city by private jet, a supercar after lunch and sunset on the superyacht. How would you spend yours? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #dayinmylife #entrepreneur #simulationgame"
+}

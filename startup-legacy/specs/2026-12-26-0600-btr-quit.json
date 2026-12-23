@@ -1,0 +1,96 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3.1,
+   "head": [
+    "I quit my job",
+    "with $2,000 saved."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "voice": "I quit my job, with two thousand dollars saved."
+  },
+  {
+   "scene": "garage",
+   "dur": 3.0,
+   "head": [
+    "Month 1: one sale.",
+    "It was my mum."
+   ],
+   "hud": [
+    0,
+    2000,
+    1,
+    2085
+   ],
+   "toasts": [
+    [
+     0.7,
+     2.4,
+     "New order",
+     "+$85"
+    ]
+   ],
+   "voice": "Month one. One sale. It was my mum."
+  },
+  {
+   "scene": "trading",
+   "dur": 3.1,
+   "head": [
+    "Year 2: my shares",
+    "jumped on the news."
+   ],
+   "hud": [
+    1,
+    40000,
+    2,
+    610000
+   ],
+   "voice": "Year two. My shares jumped on the news."
+  },
+  {
+   "scene": "office",
+   "dur": 3.1,
+   "head": [
+    "Year 4: forty staff.",
+    "My old boss applied."
+   ],
+   "hud": [
+    2,
+    610000,
+    3,
+    4200000
+   ],
+   "voice": "Year four. Forty staff. My old boss applied."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.1,
+   "head": [
+    "Year 9: the house",
+    "on the hill."
+   ],
+   "hud": [
+    3,
+    4200000,
+    4,
+    28000000
+   ],
+   "voice": "Year nine. The house on the hill."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Would you quit? Startup Legacy."
+  }
+ ],
+ "caption": "I quit my job with $2,000 saved and my first sale came from my mum. Shares that jumped on the news, forty staff and nine years later, it's the house on the hill. Would you quit? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}
