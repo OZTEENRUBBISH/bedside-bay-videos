@@ -1,0 +1,14 @@
+{
+ "model": "Job Offer",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {"scene": "offer", "dur": 3, "head": ["Every job offer", "had a catch. Swipe."], "args": {"title": "Junior Sales Rep", "pay": "$3,400 / month", "who": "Requires: a phone", "tag_": "CATCH #1"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["$8,600 a month.", "Catch: a laptop."], "args": {"title": "Marketing Manager", "pay": "$8,600 / month", "who": "Requires: a laptop", "tag_": "CATCH #2"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["$19,200 a month.", "Catch: own a car."], "args": {"title": "Head of Sales", "pay": "$19,200 / month", "who": "Requires: a car", "tag_": "CATCH #3"}, "photo_t": 1.0},
+  {"scene": "offer", "dur": 3, "head": ["The CEO offer.", "Catch: a private jet."], "args": {"title": "Chief Executive Officer", "pay": "$52,000 / month", "who": "Requires: private jet", "tag_": "CATCH #4"}, "photo_t": 1.0},
+  {"scene": "jet", "dur": 3, "head": ["So I bought", "the jet."], "hud": [4, 24000000, 4, 24000000], "photo_t": 2.6},
+  {"scene": "cta", "dur": 3, "photo_t": 2.5}
+ ],
+ "caption": "Every offer came with a catch: a phone, a laptop, a car, and for the CEO job, a private jet. Which catch would you take on? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame"
+}

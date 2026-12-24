@@ -1,0 +1,14 @@
+{
+ "model": "Full Game",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {"scene": "broke", "dur": 3.0, "head": ["Day 1: $2,000.", "Pick 1 of 29 industries."], "hud": [0, 2000, 0, 2000], "voice": "Day one. Two thousand dollars."},
+  {"scene": "marketing", "dur": 3.1, "head": ["Day 30: you set", "the ad spend."], "hud": [1, 2000, 1, 38000], "voice": "Day thirty. You set the ad spend."},
+  {"scene": "office", "dur": 3.1, "head": ["Day 200: hire staff.", "Wages plus super."], "hud": [1, 38000, 2, 410000], "voice": "Day two hundred. You hire staff."},
+  {"scene": "trading", "dur": 3.1, "head": ["Day 500: shares", "react to the news."], "hud": [2, 410000, 3, 3900000], "voice": "Day five hundred. Shares react to the news."},
+  {"scene": "yacht", "dur": 3.1, "head": ["Day 1,000: a superyacht", "from the shop."], "hud": [3, 3900000, 4, 21000000], "voice": "Day one thousand. A superyacht."},
+  {"scene": "cta", "dur": 3.4, "voice": "Where's your day one? Startup Legacy."}
+ ],
+ "caption": "Day 1: $2,000 and 29 industries. Day 30: your ad spend. Day 200: your staff. Day 500: shares that react to news. Day 1,000: a superyacht from the shop. Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame"
+}

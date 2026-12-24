@@ -1,0 +1,169 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "upbeat",
+ "scenes": [
+  {
+   "scene": "pnl",
+   "dur": 3.3,
+   "head": [
+    "Sold out every game.",
+    "Lost $42,000."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Tickets",
+      96000
+     ],
+     [
+      "Sponsors",
+      104000
+     ],
+     [
+      "Merch",
+      38000
+     ],
+     [
+      "TV rights",
+      60000
+     ],
+     [
+      "Wage bill",
+      -340000
+     ]
+    ]
+   },
+   "hud": [
+    3,
+    4300000,
+    3,
+    4258000
+   ],
+   "voice": "Sold out every game. Lost forty two grand."
+  },
+  {
+   "scene": "stadium",
+   "dur": 3.0,
+   "head": [
+    "A packed stadium.",
+    "Twelve-dollar tickets."
+   ],
+   "args": {
+    "score": [
+     2,
+     0
+    ],
+    "opp": "Sandrevale"
+   },
+   "hud": [
+    3,
+    4258000,
+    3,
+    4200000
+   ],
+   "voice": "Packed stadium. Twelve dollar tickets."
+  },
+  {
+   "scene": "clubmoney",
+   "dur": 3.1,
+   "head": [
+    "So I raised",
+    "the ticket price."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Ticket price",
+      "$12",
+      "$26",
+      0.25,
+      0.55
+     ],
+     [
+      "Wage bill",
+      "$340k",
+      "$340k",
+      0.7,
+      0.7
+     ],
+     [
+      "Coach",
+      "Good",
+      "Good",
+      0.6,
+      0.6
+     ]
+    ],
+    "badge": "Ticket price: +$14"
+   },
+   "hud": [
+    3,
+    4200000,
+    3,
+    4200000
+   ],
+   "voice": "So I raised the ticket price."
+  },
+  {
+   "scene": "pnl",
+   "dur": 3.2,
+   "head": [
+    "Next month:",
+    "$48,000 profit."
+   ],
+   "args": {
+    "rows": [
+     [
+      "Tickets",
+      186000
+     ],
+     [
+      "Sponsors",
+      104000
+     ],
+     [
+      "Merch",
+      38000
+     ],
+     [
+      "TV rights",
+      60000
+     ],
+     [
+      "Wage bill",
+      -340000
+     ]
+    ]
+   },
+   "hud": [
+    3,
+    4200000,
+    3,
+    4248000
+   ],
+   "voice": "Next month, forty eight grand profit."
+  },
+  {
+   "scene": "club",
+   "dur": 3.1,
+   "head": [
+    "Still sold out.",
+    "Now top of the table."
+   ],
+   "hud": [
+    3,
+    4248000,
+    3,
+    4600000
+   ],
+   "voice": "Still sold out. Now top of the table."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Cheap seats or profit? Startup Legacy."
+  }
+ ],
+ "caption": "Every home game sold out and the club still lost $42,000, because the tickets were too cheap. I raised the price, the seats stayed full and we went top. Cheap seats or profit? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #tickets #simulationgame"
+}
