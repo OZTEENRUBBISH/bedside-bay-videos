@@ -1,11 +1,11 @@
-"""Case variant 29 — "<Name>, <age>, just said this. Were you listening?" Quote first, then a quiz on the patient's own
+"""Case variant 30 — "<Name>, <age>, just said this. Were you listening?" Quote first, then a quiz on the patient's own
 words (planned extra from the 21 Dec review, in the style of "Sean, 45, just asked you a question." and "You get 5
 seconds."): from the very first frame the exact words fill a speech bubble, word by word with the voice. Then the
 bubble is gone and two quick questions test whether the viewer listened, three answer buttons each and a timer; every
 right answer is a word from the quote itself (cases.json). Then "You listened. Now find out why." with the four moves,
 and the end card. Never states or hints at the diagnosis: the quiz only repeats what the patient said.
 Music: upbeat.
-Video: python3 case_29_listening.py <case-id> <out.mp4>      Preview: ... <case-id> preview <sheet.jpg>
+Video: python3 case_30_listening.py <case-id> <out.mp4>      Preview: ... <case-id> preview <sheet.jpg>
 One frame: ... <case-id> frame <scene> <t> <out.jpg>           Voice check: ... <case-id> phonemes"""
 from case_parts import *
 
