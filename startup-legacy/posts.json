@@ -3570,7 +3570,7 @@
   "buffer_id": "6b20d53b54d6a426baa0c0ad",
   "caption": "Dad said my garage business wouldn't last a month. Eight years and one superyacht later, he says he always knew. Who doubted you? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 639,
+  "views": 653,
   "likes": 8,
   "comments": 0,
   "shares": 0,
@@ -3604,7 +3604,7 @@
   "follow_up_of": "6b1a3d4beaf8fcd7aca8b187",
   "note": "Follow-up of winner 'My stadium was half empty.' (466 views after 43 h, 2.5x the 187.5 median of posts live 24 h+): same stadium opener, bright style and problem-then-one-fix story, new fix (elite coach), scores and lines. Takes The Numbers slot (weakest model on 18 Dec's rotation, ~169 avg views).",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 764,
+  "views": 765,
   "likes": 9,
   "comments": 0,
   "shares": 0,
@@ -3640,7 +3640,7 @@
   ],
   "buffer_id": "6b20d53deb329bc9ebc96c45",
   "caption": "You keep just one: the supercars, the gold watch, the private jet, the superyacht or the house. Which one and why? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #supercars #wouldyourather #simulationgame",
-  "views": 206,
+  "views": 207,
   "likes": 1,
   "comments": 0,
   "shares": 0,
@@ -3739,13 +3739,14 @@
   "buffer_id": "6b2226bdff6a69206471341a",
   "caption": "My club won every game and still lost money, because the wage bill was bigger than tickets, sponsors, merch and TV combined. Would you cut wages or sell the club? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #underdog #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 374,
+  "views": 448,
   "likes": 4,
   "comments": 0,
   "shares": 0,
   "avg_watch_s": 4.11,
   "metrics_at": "2026-12-21T11:27",
-  "views_checked": "2026-12-23"
+  "views_checked": "2026-12-23",
+  "followed_up": "6b2cb258a67e7d5caa72773c"
  },
  {
   "date": "2026-12-20",
@@ -3832,7 +3833,7 @@
   "buffer_id": "6b2377f64de1011d29fdc199",
   "caption": "Our first date was noodles in one broke room. Ten years later there's a superyacht, a mansion and still noodles. Where was your first date? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 145,
+  "views": 146,
   "likes": 2,
   "comments": 0,
   "shares": 0,
@@ -3863,7 +3864,7 @@
   "buffer_id": "6b261bb687352906be026268",
   "caption": "Two job offers on the same morning: the better pay needed a car I didn't have. I took the laptop job, kept climbing, and a headhunter brought the CEO role. Which offer would you take? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 124,
+  "views": 128,
   "likes": 0,
   "comments": 0,
   "shares": 0,
@@ -3986,7 +3987,7 @@
   "buffer_id": "6b261bb8a35e6e409da2ae86",
   "caption": "Month one I lost $4,100 and everyone said stop the ads. The unit economics said keep going: break-even in month 7, profit by month 12. Would you have stopped? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #marketing #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 147,
+  "views": 219,
   "views_checked": "2026-12-23",
   "likes": 2
  },
@@ -4013,7 +4014,7 @@
   "buffer_id": "6b261bb94d1fecd24a8be4f0",
   "caption": "Everything I bought after the startup took off, ranked: gold watch, supercars, the house, the private jet and the superyacht at number one. What's your number one? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #ranking #simulationgame",
   "voice": "kokoro am_michael (no Gemini key in ~/.gemini_tts_key this run)",
-  "views": 98,
+  "views": 186,
   "views_checked": "2026-12-23"
  },
  {
@@ -4037,7 +4038,7 @@
   ],
   "buffer_id": "6b276c52ba690c34a1224e80",
   "voice": "kokoro am_michael (no Gemini key on this run)",
-  "views": 0,
+  "views": 93,
   "views_checked": "2026-12-23"
  },
  {
@@ -4064,7 +4065,7 @@
    "cta"
   ],
   "buffer_id": "6b276c53ba690c34a1224e81",
-  "views": 0,
+  "views": 108,
   "views_checked": "2026-12-23"
  },
  {
@@ -4314,5 +4315,83 @@
   "buffer_id": "6b2b60d626d3a0dbe56c077a",
   "caption": "A rich day in my life: gold watch at 6, a meeting in another city by private jet, a supercar after lunch and sunset on the superyacht. How would you spend yours? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #dayinmylife #entrepreneur #simulationgame",
   "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "06:00",
+  "model": "Job Offer",
+  "format": "photos",
+  "style_group": 2,
+  "style": "bright",
+  "spec": "specs/2026-12-27-0600-offer-catch.json",
+  "files": [
+   "posts/2026-12-27/offer-catch/slide-1.jpg",
+   "posts/2026-12-27/offer-catch/slide-2.jpg",
+   "posts/2026-12-27/offer-catch/slide-3.jpg",
+   "posts/2026-12-27/offer-catch/slide-4.jpg",
+   "posts/2026-12-27/offer-catch/slide-5.jpg",
+   "posts/2026-12-27/offer-catch/slide-6.jpg"
+  ],
+  "hook": "Every job offer had a catch. Swipe.",
+  "scenes": [
+   "offer",
+   "offer",
+   "offer",
+   "offer",
+   "jet",
+   "cta"
+  ],
+  "buffer_id": "6b2cb257f4651c6202d9259f",
+  "caption": "Every offer came with a catch: a phone, a laptop, a car, and for the CEO job, a private jet. Which catch would you take on? Free on the App Store: Startup Legacy. #career #jobs #ceo #careergoals #simulationgame",
+  "note": "photo set moved to 06:00 so the 22:00 club follow-up could stay a video like its winner"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "14:00",
+  "model": "Full Game",
+  "format": "video",
+  "style_group": 1,
+  "style": "upbeat",
+  "spec": "specs/2026-12-27-1400-game-day1000.json",
+  "files": [
+   "posts/2026-12-27/game-day1000.mp4"
+  ],
+  "hook": "Day 1: $2,000. Pick 1 of 29 industries.",
+  "scenes": [
+   "broke",
+   "marketing",
+   "office",
+   "trading",
+   "yacht",
+   "cta"
+  ],
+  "buffer_id": "6b2cb25819ced2050a95532e",
+  "caption": "Day 1: $2,000 and 29 industries. Day 30: your ad spend. Day 200: your staff. Day 500: shares that react to news. Day 1,000: a superyacht from the shop. Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "22:00",
+  "model": "Club Owner",
+  "format": "video",
+  "style_group": 2,
+  "style": "upbeat",
+  "spec": "specs/2026-12-27-2200-club-soldout.json",
+  "files": [
+   "posts/2026-12-27/club-soldout.mp4"
+  ],
+  "hook": "Sold out every game. Lost $42,000.",
+  "scenes": [
+   "pnl",
+   "stadium",
+   "clubmoney",
+   "pnl",
+   "club",
+   "cta"
+  ],
+  "buffer_id": "6b2cb258a67e7d5caa72773c",
+  "caption": "Every home game sold out and the club still lost $42,000, because the tickets were too cheap. I raised the price, the seats stayed full and we went top. Cheap seats or profit? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #tickets #simulationgame",
+  "voice": "Kokoro am_michael (fallback: no Gemini key file in this run)",
+  "follow_up_of": "6b2226bdff6a69206471341a"
  }
 ]

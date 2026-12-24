@@ -281,3 +281,10 @@ New winner: Club Owner video "My club lost five in a row." (18 Dec 14:00, 480 vi
 Also up since the review: Club "We won every game. I lost $61,000." 336, BTR "Age 22: I couldn't afford the bus." 329, Luxury "Our first date" 143, BTR "Grandma said" 195, Job Offer "Two job offers" 114.
 **Not published (photo error again):** 22 Dec 06:00 BTR photo set "My flatmates laughed at my $2,000 plan." and 21 Dec 22:00 Club photo set "Derby day" — Buffer: "TikTok is currently experiencing issues with publishing photo posts". Left in Buffer, not recreated. Queued photo sets at risk: 23 Dec 14:00, 24 Dec 22:00, 25 Dec 14:00.
 25 Dec: 06:00 BTR video "Christmas lunch. Uncle: Get a real job." (weekly-review extra in the Job Offer slot), 14:00 Full Game photos "Pick 1 of 29 industries. Then what? Swipe.", 22:00 Club follow-up video. Still owed from the 21 Dec review: one more "money decision + Mistake?" club hook. Next review: first run on or after Mon 28 Dec.
+
+### Daily check 2026-12-24 (16:44 Sydney)
+Metrics refreshed 23 Dec 09:29 UTC. Median views of the 15 posts with refreshed metrics in the last 7 days: 186 (2x = 372).
+New winner: Club Owner video "We won every game. I lost $61,000." (19 Dec 22:00, 448 views, 4.6 s avg watch) → follow-up "Sold out every game. Lost $42,000." (27 Dec 22:00, video, upbeat, P&L-loss opener; the Club slot that day). Already followed up: Club "My club lost five in a row." (765), BTR "Dad said: it won't last a month." (653).
+Also: BTR "Grandma said" 337, BTR "Age 22: the bus" 330, Numbers "Month 1: I lost $4,100" 219, Full Game photos "4 ways to get rich" 108, Job Offer "Rating my job offers" 93 (Job Offer still the weakest model).
+No new photo errors since 22 Dec; the 23 Dec photo set published fine.
+27 Dec: 06:00 Job Offer photos "Every job offer had a catch. Swipe." (photo set moved from 22:00 to 06:00 so the club follow-up stays a video), 14:00 Full Game video "Day 1 to Day 1,000", 22:00 Club follow-up video. Next review: first run on or after Mon 28 Dec.
