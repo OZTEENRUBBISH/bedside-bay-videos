@@ -288,3 +288,9 @@ New winner: Club Owner video "We won every game. I lost $61,000." (19 Dec 22:00,
 Also: BTR "Grandma said" 337, BTR "Age 22: the bus" 330, Numbers "Month 1: I lost $4,100" 219, Full Game photos "4 ways to get rich" 108, Job Offer "Rating my job offers" 93 (Job Offer still the weakest model).
 No new photo errors since 22 Dec; the 23 Dec photo set published fine.
 27 Dec: 06:00 Job Offer photos "Every job offer had a catch. Swipe." (photo set moved from 22:00 to 06:00 so the club follow-up stays a video), 14:00 Full Game video "Day 1 to Day 1,000", 22:00 Club follow-up video. Next review: first run on or after Mon 28 Dec.
+
+### Daily check 2026-12-25 (16:44 Sydney)
+Metrics refreshed 24 Dec 08:30 UTC. Median views of the 15 posts with refreshed metrics in the last 7 days: 168 (2x = 336).
+New winners: BTR video "Age 22: I couldn't afford the bus." (20 Dec 06:00, 357 views, 11 likes, 4.4 s avg watch) → follow-up "Age 21: I cut my own hair." (28 Dec 06:00, video, bright, age-timeline hook on the broke-room opener; the BTR slot that day). BTR "Grandma said: keep your day job." (21 Dec 14:00, 337, itself a follow-up) also clears 2x but only 28 Dec had free slots and the limit is one follow-up a day: **still owed**, for the next run (29 Dec or later). Already followed up: Club "We won every game. I lost $61,000." (455).
+Also: Luxury "Ranking what I bought" 272, Numbers "Month 1: I lost $4,100" 237, Club "I doubled the wage bill. Mistake?" 205, Full Game photos "4 ways" 168, BTR "Christmas Eve" 162 (5.8 s avg watch, best hold this week), Numbers "I switched off all my ads" 97, Job Offer "Rating my job offers" 96.
+28 Dec: 06:00 BTR follow-up video, 14:00 The Numbers video "Busy every day. Still broke." (price test), 22:00 Luxury photos "I swore I'd never buy these. Swipe." (photo set moved from 06:00 to 22:00 so the follow-up stays a video). Voice: Kokoro am_michael (no Gemini key file in this run). Next review: first run on or after Mon 28 Dec.
