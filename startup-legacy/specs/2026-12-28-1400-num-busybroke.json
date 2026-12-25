@@ -1,0 +1,151 @@
+{
+ "model": "The Numbers",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "pnl",
+   "dur": 3.3,
+   "head": [
+    "Busy every day.",
+    "Still broke."
+   ],
+   "hud": [
+    1,
+    30000,
+    1,
+    30640
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      38000
+     ],
+     [
+      "Cost of goods",
+      -15200
+     ],
+     [
+      "Wages + super",
+      -15800
+     ],
+     [
+      "Rent",
+      -3000
+     ],
+     [
+      "Marketing",
+      -2400
+     ],
+     [
+      "Tax",
+      -960
+     ]
+    ]
+   },
+   "voice": "Busy every day. Still broke."
+  },
+  {
+   "scene": "pricing",
+   "dur": 3.1,
+   "head": [
+    "So I tested",
+    "a higher price."
+   ],
+   "hud": [
+    1,
+    30640,
+    1,
+    30640
+   ],
+   "voice": "So I tested a higher price."
+  },
+  {
+   "scene": "unit",
+   "dur": 3.3,
+   "head": [
+    "Fewer customers.",
+    "Each one worth more."
+   ],
+   "hud": [
+    1,
+    30640,
+    1,
+    30640
+   ],
+   "args": {
+    "cac": "$42",
+    "ltv": "$610",
+    "payback": "1.8 months",
+    "ratio": "14.5x",
+    "foot": "Every $1 of ads brings back $14.50"
+   },
+   "voice": "Fewer customers. Each one worth more."
+  },
+  {
+   "scene": "pnl",
+   "dur": 3.3,
+   "head": [
+    "Same shop. New price.",
+    "Profit: $9,800."
+   ],
+   "hud": [
+    1,
+    30640,
+    2,
+    40440
+   ],
+   "args": {
+    "rows": [
+     [
+      "Revenue",
+      46500
+     ],
+     [
+      "Cost of goods",
+      -9300
+     ],
+     [
+      "Wages + super",
+      -15800
+     ],
+     [
+      "Rent",
+      -3000
+     ],
+     [
+      "Marketing",
+      -2400
+     ],
+     [
+      "Tax",
+      -6200
+     ]
+    ]
+   },
+   "voice": "New price. Profit, nine thousand eight hundred."
+  },
+  {
+   "scene": "office",
+   "dur": 3.0,
+   "head": [
+    "Less rush.",
+    "More money."
+   ],
+   "hud": [
+    2,
+    40440,
+    2,
+    52000
+   ],
+   "voice": "Less rush. More money."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Would you raise your price? Startup Legacy."
+  }
+ ],
+ "caption": "I was busy every day and still broke. A price test cost me some customers, but each one was worth more and profit jumped. Would you raise your price? Free on the App Store: Startup Legacy. #entrepreneur #business #smallbusiness #pricing #simulationgame"
+}

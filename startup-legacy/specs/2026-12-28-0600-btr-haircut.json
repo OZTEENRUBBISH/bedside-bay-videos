@@ -1,0 +1,96 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "broke",
+   "dur": 3.1,
+   "head": [
+    "Age 21: I cut",
+    "my own hair."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "voice": "Age twenty one. I cut my own hair."
+  },
+  {
+   "scene": "garage",
+   "dur": 3.3,
+   "head": [
+    "Age 23: first order.",
+    "Still my own barber."
+   ],
+   "hud": [
+    0,
+    2000,
+    1,
+    24000
+   ],
+   "toasts": [
+    [
+     0.8,
+     2.4,
+     "First order",
+     "+$90"
+    ]
+   ],
+   "voice": "Age twenty three. First order. Still my own barber."
+  },
+  {
+   "scene": "trading",
+   "dur": 3.1,
+   "head": [
+    "Age 25: my shares",
+    "jumped on the news."
+   ],
+   "hud": [
+    1,
+    24000,
+    2,
+    780000
+   ],
+   "voice": "Age twenty five. My shares jumped on the news."
+  },
+  {
+   "scene": "office",
+   "dur": 3.1,
+   "head": [
+    "Age 28: a barber",
+    "comes to my office."
+   ],
+   "hud": [
+    2,
+    780000,
+    3,
+    9400000
+   ],
+   "voice": "Age twenty eight. A barber comes to my office."
+  },
+  {
+   "scene": "yacht",
+   "dur": 3.1,
+   "head": [
+    "Age 32: haircuts on",
+    "my superyacht."
+   ],
+   "hud": [
+    3,
+    9400000,
+    4,
+    41000000
+   ],
+   "voice": "Age thirty two. Haircuts on my superyacht."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Startup Legacy. Free on the App Store."
+  }
+ ],
+ "caption": "At 21 I cut my own hair. A garage startup, shares that jumped on the news and eleven years later, the barber comes to the superyacht. What did you do yourself to save money? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

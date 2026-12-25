@@ -1,0 +1,89 @@
+{
+ "model": "Luxury Unlocks",
+ "format": "photos",
+ "style": "bright",
+ "scenes": [
+  {
+   "scene": "yacht",
+   "dur": 3,
+   "head": [
+    "I swore I'd never",
+    "buy these. Swipe."
+   ],
+   "hud": [
+    4,
+    52000000,
+    4,
+    52000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "jet",
+   "dur": 3,
+   "head": [
+    "A private jet?",
+    "\"Too flashy.\""
+   ],
+   "hud": [
+    4,
+    52000000,
+    4,
+    52000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "watch",
+   "dur": 3,
+   "head": [
+    "A gold watch?",
+    "\"I have a phone.\""
+   ],
+   "hud": [
+    4,
+    52000000,
+    4,
+    52000000
+   ],
+   "photo_t": 2.2
+  },
+  {
+   "scene": "cars",
+   "dur": 3,
+   "head": [
+    "Supercars?",
+    "\"A waste of money.\""
+   ],
+   "hud": [
+    4,
+    52000000,
+    4,
+    52000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "mansion",
+   "car_in": false,
+   "dur": 3,
+   "head": [
+    "The house?",
+    "I caved first."
+   ],
+   "hud": [
+    4,
+    52000000,
+    4,
+    52000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "I swore I'd never buy a superyacht, a private jet, a gold watch or a supercar. The house is where I caved first. Which one would you cave on? Free on the App Store: Startup Legacy. #luxurylifestyle #richlife #superyacht #entrepreneur #simulationgame"
+}
