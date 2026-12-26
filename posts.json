@@ -2446,5 +2446,49 @@
   "script": "kit/variants/b2r_47_keyhole.py",
   "voice": "kokoro am_michael",
   "buffer_id": "6b2df0a49150bd720a19e46a"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "06:00",
+  "model": "Full Game",
+  "format": "video",
+  "files": [
+   "posts/2026-12-29/full-game-42-unscramble.mp4"
+  ],
+  "hook": "Unscramble. ER edition. (a word game put to the viewer in the style of True or false?, Odd one out, What comes next? and Match them up with a new mechanic: three rounds of jumbled letter tiles over empty slots with a hint and a timer, then the letters drop into the slots: round 1 a move, EXAMINE; round 2 a rank, REGISTRAR; round 3 a mode, CAREER; end card 163 patients. 5 ranks. 4 modes. No letters missing.; music bright; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/fullgame_42_unscramble.py",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2f41df20526577bba136d6"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "14:00",
+  "model": "Broke to Rich",
+  "format": "photos",
+  "files": [
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-1.jpg",
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-2.jpg",
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-3.jpg",
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-4.jpg",
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-5.jpg",
+   "posts/2026-12-29/broke-to-rich-48-mail-every-rank-6.jpg"
+  ],
+  "hook": "Dr John Smith's mail. Every rank. Which pile would you open first? Comment 1 to 5. (a question put to the viewer over five doormats seen from above on the hallway floor, a new setting: cover with all five numbered, then one slide per rank with him and the career card: Intern final notice, rent due and a pizza flyer; Resident first payslip and a bill stamped PAID; Registrar a parcel, a postcard and a magazine; Consultant an invitation and a thank-you card; ED Director a gold-sealed letter and a gift box; mail and bank amounts after $2,000 illustrative)",
+  "script": "kit/variants/b2r_48_mail_photos.py",
+  "buffer_id": "6b2f41e09150bd720a8712c6"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "22:00",
+  "model": "Case",
+  "format": "video",
+  "files": [
+   "posts/2026-12-29/case-graham-peters-how-worried.mp4"
+  ],
+  "hook": "Graham, 62, just said this. How worried are you? 1 to 10. (quote first and a rating put to the viewer, a new mechanic: his exact words on a big card from the first frame over a 1-to-10 dial with a swinging needle, then Comment your number.; then Locked in your number? Here is his chart. with his card and Triage 2. Level: Medium.; then Your move, doctor. The diagnosis? Hidden. with the four moves; end card Graham is in your ER. How worried now?; first patient of the third round; music tense; voice Kokoro am_michael, the Gemini key file was not on the machine)",
+  "script": "kit/variants/case_32_worried.py",
+  "case_id": "graham-peters",
+  "voice": "kokoro am_michael",
+  "buffer_id": "6b2f41e09150bd720a8712c7"
  }
 ]
