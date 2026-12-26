@@ -1,0 +1,89 @@
+{
+ "model": "Broke to Rich",
+ "format": "video",
+ "style": "upbeat",
+ "follow_up_of": "6b261bb6b69b913abba53d61",
+ "scenes": [
+  {
+   "scene": "garage",
+   "dur": 3.0,
+   "head": [
+    "My boss said:",
+    "you'll be back."
+   ],
+   "hud": [
+    0,
+    2000,
+    0,
+    2000
+   ],
+   "voice": "My old boss said, you'll be back in a month."
+  },
+  {
+   "scene": "office",
+   "dur": 3.0,
+   "head": [
+    "Year 2: ten staff.",
+    "I never went back."
+   ],
+   "hud": [
+    1,
+    60000,
+    2,
+    720000
+   ],
+   "voice": "Year two. Ten staff. I never went back."
+  },
+  {
+   "scene": "trading",
+   "dur": 3.1,
+   "head": [
+    "Year 5: one news day.",
+    "My shares doubled."
+   ],
+   "hud": [
+    2,
+    720000,
+    3,
+    6100000
+   ],
+   "voice": "Year five. One news day. My shares doubled."
+  },
+  {
+   "scene": "mansion",
+   "dur": 3.0,
+   "head": [
+    "Year 7: the house",
+    "on the hill."
+   ],
+   "hud": [
+    3,
+    6100000,
+    3,
+    11500000
+   ],
+   "voice": "Year seven. The house on the hill."
+  },
+  {
+   "scene": "yacht",
+   "dur": 3.1,
+   "head": [
+    "Year 10: he asked",
+    "me for a job."
+   ],
+   "hud": [
+    3,
+    11500000,
+    4,
+    34000000
+   ],
+   "voice": "Year ten. He asked me for a job."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Who said you'd fail? Startup Legacy."
+  }
+ ],
+ "caption": "My old boss said I'd be back in a month. Ten staff, one big news day on the share market and ten years later, he asked me for a job. Who said you'd fail? Free on the App Store: Startup Legacy. #entrepreneur #startup #brokentorich #motivation #simulationgame"
+}

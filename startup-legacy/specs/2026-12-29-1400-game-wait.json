@@ -1,0 +1,94 @@
+{
+ "model": "Full Game",
+ "format": "photos",
+ "scenes": [
+  {
+   "scene": "stadium",
+   "dur": 3,
+   "args": {
+    "score": [
+     2,
+     1
+    ],
+    "opp": "Brammerholt"
+   },
+   "head": [
+    "Wait, this is a",
+    "business game? Swipe."
+   ],
+   "hud": [
+    3,
+    5400000,
+    3,
+    5400000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "trading",
+   "dur": 3,
+   "head": [
+    "A share market that",
+    "reacts to the news"
+   ],
+   "hud": [
+    2,
+    640000,
+    2,
+    640000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "office",
+   "dur": 3,
+   "head": [
+    "Buy film studios, phone",
+    "companies and insurers"
+   ],
+   "hud": [
+    3,
+    4800000,
+    3,
+    4800000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "yacht",
+   "dur": 3,
+   "head": [
+    "A superyacht and a",
+    "private jet in the shop"
+   ],
+   "hud": [
+    4,
+    21000000,
+    4,
+    21000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "mansion",
+   "dur": 3,
+   "head": [
+    "And a full life report",
+    "at the very end"
+   ],
+   "hud": [
+    4,
+    38000000,
+    4,
+    38000000
+   ],
+   "photo_t": 2.6
+  },
+  {
+   "scene": "cta",
+   "dur": 3,
+   "photo_t": 2.5
+  }
+ ],
+ "caption": "It's a business game, but you can also buy a sports club, trade shares that react to news, buy film studios, phone companies and insurers, shop for a superyacht and get a full life report at the end. Which would you try first? Free on the App Store: Startup Legacy. #businessgame #tycoon #mobilegames #entrepreneur #simulationgame"
+}

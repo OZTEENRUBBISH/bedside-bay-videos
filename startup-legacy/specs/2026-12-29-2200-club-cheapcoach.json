@@ -1,0 +1,154 @@
+{
+ "model": "Club Owner",
+ "format": "video",
+ "style": "tense",
+ "scenes": [
+  {
+   "scene": "clubmoney",
+   "dur": 3.2,
+   "args": {
+    "rows": [
+     [
+      "Coach",
+      "Elite",
+      "Cheapest",
+      1.0,
+      0.1
+     ],
+     [
+      "Wage bill",
+      "$240k",
+      "$240k",
+      0.55,
+      0.55
+     ],
+     [
+      "Ticket price",
+      "$28",
+      "$28",
+      0.5,
+      0.5
+     ]
+    ],
+    "badge": "Saved: $90k"
+   },
+   "head": [
+    "I hired the cheapest",
+    "coach. Mistake?"
+   ],
+   "hud": [
+    3,
+    6200000,
+    3,
+    6300000
+   ],
+   "voice": "I hired the cheapest coach. Smart?"
+  },
+  {
+   "scene": "stadium",
+   "dur": 3.0,
+   "args": {
+    "score": [
+     0,
+     3
+    ],
+    "opp": "Corvenhall"
+   },
+   "head": [
+    "Game one:",
+    "lost 0-3."
+   ],
+   "hud": [
+    3,
+    6300000,
+    3,
+    6000000
+   ],
+   "voice": "Game one. Lost three nil."
+  },
+  {
+   "scene": "stadium",
+   "dur": 3.1,
+   "args": {
+    "score": [
+     1,
+     2
+    ],
+    "opp": "Sandrevale"
+   },
+   "head": [
+    "Four losses in a row.",
+    "The fans stayed home."
+   ],
+   "hud": [
+    3,
+    6000000,
+    3,
+    5100000
+   ],
+   "voice": "Four losses in a row. The fans stayed home."
+  },
+  {
+   "scene": "clubmoney",
+   "dur": 3.1,
+   "args": {
+    "rows": [
+     [
+      "Coach",
+      "Cheapest",
+      "Elite",
+      0.1,
+      1.0
+     ],
+     [
+      "Wage bill",
+      "$240k",
+      "$330k",
+      0.55,
+      0.8
+     ],
+     [
+      "Ticket price",
+      "$28",
+      "$28",
+      0.5,
+      0.5
+     ]
+    ],
+    "badge": "Coach: elite"
+   },
+   "head": [
+    "So I paid up",
+    "for an elite coach."
+   ],
+   "hud": [
+    3,
+    5100000,
+    3,
+    4900000
+   ],
+   "voice": "So I paid up for an elite coach."
+  },
+  {
+   "scene": "trophy",
+   "dur": 3.0,
+   "head": [
+    "Eight wins in a row.",
+    "League title."
+   ],
+   "hud": [
+    3,
+    4900000,
+    4,
+    9200000
+   ],
+   "voice": "Eight wins in a row. League title."
+  },
+  {
+   "scene": "cta",
+   "dur": 3.4,
+   "voice": "Cheap or elite? Startup Legacy."
+  }
+ ],
+ "caption": "I hired the cheapest coach to save money and lost four in a row. Fans and sponsors walked, so I paid up for an elite coach and we won the league. Cheap or elite? Free on the App Store: Startup Legacy. #football #clubowner #sportsbusiness #coach #simulationgame"
+}
